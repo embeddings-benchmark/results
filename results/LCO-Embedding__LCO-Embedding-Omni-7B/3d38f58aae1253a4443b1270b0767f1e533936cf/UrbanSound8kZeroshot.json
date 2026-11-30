@@ -1,19 +1,66 @@
 {
-  "dataset_revision": "8aa9177a0c5a6949ee4ee4b7fcabb01dfd4ae466",
+  "dataset_revision": "5b3867ddd7583a24871acdf6eb5494696ddd4cbc",
   "task_name": "UrbanSound8kZeroshot",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.30",
   "scores": {
     "train": [
       {
-        "accuracy": 0.673828,
-        "main_score": 0.673828,
+        "accuracy": 0.683105,
+        "f1": 0.675596,
+        "f1_weighted": 0.66458,
+        "precision": 0.759067,
+        "precision_weighted": 0.769975,
+        "recall": 0.702631,
+        "recall_weighted": 0.683105,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.683105,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 200.42352271080017,
-  "kg_co2_emissions": null
+  "evaluation_time": 96.12962412298657,
+  "kg_co2_emissions": null,
+  "date": 1793444933.754251,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.0300808399915695e-06,
+      "end": 0.10870964406058192,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.10872202401515096,
+      "end": 0.3502680780366063,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.3529227119870484,
+      "end": 4.763450738042593,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 4.763770429068245,
+      "end": 93.13931715802755,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 93.13937354902737,
+      "end": 93.14669368800242,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

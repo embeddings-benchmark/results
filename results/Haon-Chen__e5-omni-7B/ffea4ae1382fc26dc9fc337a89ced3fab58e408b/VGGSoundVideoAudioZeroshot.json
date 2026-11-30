@@ -1,21 +1,66 @@
 {
   "dataset_revision": "a994211ca0996558ff6cbd6977b4c1749f49c889",
   "task_name": "VGGSoundVideoAudioZeroshot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.45176,
-        "main_score": 0.45176,
+        "accuracy": 0.471076,
+        "f1": 0.460477,
+        "f1_weighted": 0.460477,
+        "precision": 0.555843,
+        "precision_weighted": 0.555843,
+        "recall": 0.471076,
+        "recall_weighted": 0.471076,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.471076,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 11214.696547746658,
+  "evaluation_time": 10112.849537552014,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793786665.980556,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.350004696287215e-06,
+      "end": 0.03544440900441259,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.035453609001706354,
+      "end": 0.03546278900466859,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.04905265099660028,
+      "end": 2.0561479489988415,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 2.0562794400029816,
+      "end": 10108.075307976003,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 10108.075339757008,
+      "end": 10108.127639547005,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
