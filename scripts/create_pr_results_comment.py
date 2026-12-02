@@ -129,6 +129,13 @@ def create_comparison_table(
     df = results.to_dataframe(include_model_revision=True)
     if "is_public" in df.columns:
         df.drop(columns=["is_public"], inplace=True)
+    if isinstance(df.columns, pd.MultiIndex) and "experiment_id" in df.columns.names:
+        # The submitted variant was selected above; keep the report's existing
+        # model/revision columns across both MTEB dataframe APIs.
+        columns = df.columns.droplevel("experiment_id")
+        if not columns.is_unique:
+            raise ValueError("Multiple experiment variants remain in one comparison table")
+        df.columns = columns
     new_df_columns = []
     columns_to_merge = defaultdict(list)
     new_model_revisions = []

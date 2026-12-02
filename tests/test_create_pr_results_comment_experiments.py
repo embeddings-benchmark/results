@@ -3,19 +3,38 @@ from pathlib import Path
 import importlib.util
 
 import mteb
+import pandas as pd
 import pytest
 from mteb.cache import ResultCache
 from mteb.results import TaskResult
 
 
-@pytest.fixture
-def comment(tmp_path, monkeypatch):
+@pytest.fixture(params=["legacy", "experiment_columns"])
+def comment(tmp_path, monkeypatch, request):
     path = Path(__file__).parents[1] / "scripts/create_pr_results_comment.py"
     spec = importlib.util.spec_from_file_location("pr_results_comment_test", path)
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     monkeypatch.setattr(module, "repo_path", tmp_path)
     monkeypatch.setattr(module, "cache", ResultCache(tmp_path))
+    to_dataframe = module.BenchmarkResults.to_dataframe
+
+    def dataframe_api(results, *args, **kwargs):
+        frame = to_dataframe(results, *args, **kwargs)
+        if kwargs.get("include_model_revision") and kwargs.get("format", "wide") == "wide":
+            assert isinstance(frame.columns, pd.MultiIndex)
+            if request.param == "legacy" and "experiment_id" in frame.columns.names:
+                columns = frame.columns.droplevel("experiment_id")
+                assert columns.is_unique
+                frame.columns = columns
+            elif request.param == "experiment_columns" and "experiment_id" not in frame.columns.names:
+                frame.columns = pd.MultiIndex.from_tuples(
+                    [(*column, "fixture-experiment") for column in frame.columns],
+                    names=[*frame.columns.names, "experiment_id"],
+                )
+        return frame
+
+    monkeypatch.setattr(module.BenchmarkResults, "to_dataframe", dataframe_api)
     return module
 
 
