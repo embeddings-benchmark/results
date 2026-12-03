@@ -1,7 +1,7 @@
 {
   "dataset_revision": "b78e18688c3d012a33dc3676597c1d1b2243ce1c",
   "task_name": "LeCaRDv2",
-  "mteb_version": "2.20.11",
+  "mteb_version": "2.26.27",
   "scores": {
     "test": [
       {
@@ -158,39 +158,46 @@
         "languages": [
           "zho-Hans"
         ],
-        "mteb_version": "2.20.11"
+        "mteb_version": "2.26.27"
       }
     ]
   },
-  "evaluation_time": 816.1828493848443,
+  "evaluation_time": 818.1644284650683,
   "kg_co2_emissions": null,
-  "date": 1792960614.258464,
+  "date": 1796308108.060732,
   "evaluation_phases": [
     {
       "name": "Data loading",
-      "start": 3.684312105178833e-06,
-      "end": 7.9848684668540955,
+      "start": 4.202127456665039e-06,
+      "end": 7.896770339459181,
       "split": "",
       "subset": ""
     },
     {
       "name": "Dataset transform",
-      "start": 7.98487563803792,
-      "end": 7.984878093004227,
+      "start": 7.896778911352158,
+      "end": 7.896779917180538,
       "split": "",
       "subset": ""
     },
     {
-      "name": "Encoding queries and documents",
-      "start": 7.987227588891983,
-      "end": 816.0735244527459,
+      "name": "Encoding queries",
+      "start": 7.922149635851383,
+      "end": 30.512422800064087,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Searching corpus",
+      "start": 30.51360822468996,
+      "end": 818.029137801379,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Scoring",
-      "start": 816.0735415704548,
-      "end": 816.1772393770516,
+      "start": 818.0515603385866,
+      "end": 818.1585361175239,
       "split": "test",
       "subset": "default"
     }

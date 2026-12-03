@@ -1,7 +1,7 @@
 {
   "dataset_revision": "f69691c650464e62546d7f2a4536f8f87c891e38",
   "task_name": "LegalBenchCorporateLobbying",
-  "mteb_version": "2.20.11",
+  "mteb_version": "2.26.27",
   "scores": {
     "test": [
       {
@@ -122,9 +122,9 @@
         "nauc_precision_at_100_max": 0.861111,
         "nauc_precision_at_100_std": -0.075864,
         "nauc_precision_at_100_diff1": 0.934641,
-        "nauc_precision_at_1000_max": 1.0,
-        "nauc_precision_at_1000_std": 1.0,
-        "nauc_precision_at_1000_diff1": 1.0,
+        "nauc_precision_at_1000_max": NaN,
+        "nauc_precision_at_1000_std": NaN,
+        "nauc_precision_at_1000_diff1": NaN,
         "nauc_mrr_at_1_max": 0.563658,
         "nauc_mrr_at_1_std": 0.062227,
         "nauc_mrr_at_1_diff1": 0.915364,
@@ -158,39 +158,46 @@
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.20.11"
+        "mteb_version": "2.26.27"
       }
     ]
   },
-  "evaluation_time": 8.831154484301805,
+  "evaluation_time": 9.067510347813368,
   "kg_co2_emissions": null,
-  "date": 1792960633.130348,
+  "date": 1796308126.8073,
   "evaluation_phases": [
     {
       "name": "Data loading",
-      "start": 3.1329691410064697e-06,
-      "end": 6.664992090314627,
+      "start": 3.1106173992156982e-06,
+      "end": 6.4726239666342735,
       "split": "",
       "subset": ""
     },
     {
       "name": "Dataset transform",
-      "start": 6.664999220520258,
-      "end": 6.6650003008544445,
+      "start": 6.47263215854764,
+      "end": 6.472634695470333,
       "split": "",
       "subset": ""
     },
     {
-      "name": "Encoding queries and documents",
-      "start": 6.66819192096591,
-      "end": 8.75581819564104,
+      "name": "Encoding queries",
+      "start": 6.5195194110274315,
+      "end": 7.728832062333822,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Searching corpus",
+      "start": 7.7308740466833115,
+      "end": 8.974258482456207,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Scoring",
-      "start": 8.755832370370626,
-      "end": 8.826448991894722,
+      "start": 8.984453096985817,
+      "end": 9.062193613499403,
       "split": "test",
       "subset": "default"
     }

@@ -1,7 +1,7 @@
 {
   "dataset_revision": "3bb1a05c66872889662af04c5691c14489cebd72",
   "task_name": "LegalSummarization",
-  "mteb_version": "2.20.11",
+  "mteb_version": "2.26.27",
   "scores": {
     "test": [
       {
@@ -158,39 +158,46 @@
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.20.11"
+        "mteb_version": "2.26.27"
       }
     ]
   },
-  "evaluation_time": 8.84825111925602,
+  "evaluation_time": 8.788003209978342,
   "kg_co2_emissions": null,
-  "date": 1792957489.662669,
+  "date": 1796304973.37473,
   "evaluation_phases": [
     {
       "name": "Data loading",
-      "start": 2.0936131477355957e-06,
-      "end": 6.6147501319646835,
+      "start": 2.0228326320648193e-06,
+      "end": 6.342537876218557,
       "split": "",
       "subset": ""
     },
     {
       "name": "Dataset transform",
-      "start": 6.61475757136941,
-      "end": 6.614758841693401,
+      "start": 6.342547167092562,
+      "end": 6.3425485119223595,
       "split": "",
       "subset": ""
     },
     {
-      "name": "Encoding queries and documents",
-      "start": 6.617771148681641,
-      "end": 8.762078694999218,
+      "name": "Encoding queries",
+      "start": 6.383054040372372,
+      "end": 7.302400171756744,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Searching corpus",
+      "start": 7.304237816482782,
+      "end": 8.686854232102633,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Scoring",
-      "start": 8.762094475328922,
-      "end": 8.843645632266998,
+      "start": 8.700400926172733,
+      "end": 8.782842833548784,
       "split": "test",
       "subset": "default"
     }

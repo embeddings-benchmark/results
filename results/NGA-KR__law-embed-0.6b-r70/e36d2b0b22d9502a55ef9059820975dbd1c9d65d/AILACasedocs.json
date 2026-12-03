@@ -1,7 +1,7 @@
 {
   "dataset_revision": "4106e6bcc72e0698d714ea8b101355e3e238431a",
   "task_name": "AILACasedocs",
-  "mteb_version": "2.20.11",
+  "mteb_version": "2.26.27",
   "scores": {
     "test": [
       {
@@ -158,39 +158,46 @@
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.20.11"
+        "mteb_version": "2.26.27"
       }
     ]
   },
-  "evaluation_time": 60.42913419753313,
+  "evaluation_time": 68.45278944820166,
   "kg_co2_emissions": null,
-  "date": 1792957471.453574,
+  "date": 1796304954.963825,
   "evaluation_phases": [
     {
       "name": "Data loading",
-      "start": 1.2680888175964355e-05,
-      "end": 7.711732774972916,
+      "start": 6.616115570068359e-06,
+      "end": 9.067357175052166,
       "split": "",
       "subset": ""
     },
     {
       "name": "Dataset transform",
-      "start": 7.711743742227554,
-      "end": 7.711745135486126,
+      "start": 9.067367661744356,
+      "end": 9.067369095981121,
       "split": "",
       "subset": ""
     },
     {
-      "name": "Encoding queries and documents",
-      "start": 7.739803869277239,
-      "end": 60.398561023175716,
+      "name": "Encoding queries",
+      "start": 9.077884383499622,
+      "end": 16.190090615302324,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Searching corpus",
+      "start": 16.191036608070135,
+      "end": 68.41568448022008,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Scoring",
-      "start": 60.398572493344545,
-      "end": 60.425899628549814,
+      "start": 68.41628935188055,
+      "end": 68.44899639114738,
       "split": "test",
       "subset": "default"
     }
