@@ -1,36 +1,82 @@
 {
   "dataset_revision": "e7a26af6f3ae46b30dde8737f02c07b1505bcc73",
   "task_name": "MedrxivClusteringP2P.v2",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.354154,
-            0.349085,
-            0.353159,
-            0.36279,
-            0.342873,
-            0.341606,
-            0.358891,
-            0.34938,
-            0.360771,
-            0.3558
+            0.342924,
+            0.365002,
+            0.347944,
+            0.344561,
+            0.348908,
+            0.350386,
+            0.365022,
+            0.341738,
+            0.353837,
+            0.357097
           ]
         },
-        "v_measure": 0.352851,
-        "v_measure_std": 0.006788,
-        "main_score": 0.352851,
+        "v_measure": 0.351742,
+        "v_measure_std": 0.007993,
+        "ami_scores": {
+          "Level 0": [
+            0.328841,
+            0.351091,
+            0.333867,
+            0.330281,
+            0.334645,
+            0.336284,
+            0.351405,
+            0.327661,
+            0.34029,
+            0.342921
+          ]
+        },
+        "ami": 0.337729,
+        "ami_std": 0.008133,
+        "main_score": 0.351742,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 438.5178470611572,
+  "evaluation_time": 122.39918192400364,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793394309.442053,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.220004823058844e-06,
+      "end": 1.0450103369657882,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.0450250069843605,
+      "end": 1.5035501340171322,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 1.5099809789680876,
+      "end": 70.13480727298884,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 70.18441338697448,
+      "end": 122.35780051798793,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

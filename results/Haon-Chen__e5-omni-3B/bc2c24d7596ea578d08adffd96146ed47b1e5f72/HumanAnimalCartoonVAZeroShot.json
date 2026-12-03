@@ -1,21 +1,66 @@
 {
   "dataset_revision": "d38566c4bb055c7325314d3e46610792c2799c4b",
   "task_name": "HumanAnimalCartoonVAZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.854037,
-        "main_score": 0.854037,
+        "accuracy": 0.869565,
+        "f1": 0.870117,
+        "f1_weighted": 0.869841,
+        "precision": 0.893086,
+        "precision_weighted": 0.890353,
+        "recall": 0.867562,
+        "recall_weighted": 0.869565,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.869565,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 515.769609451294,
+  "evaluation_time": 126.88582060404588,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793337778.991016,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 7.920025382190943e-06,
+      "end": 0.01007755397586152,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.010085134010296315,
+      "end": 0.010092373995576054,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.014798093994613737,
+      "end": 3.2402860120055266,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 3.240528794005513,
+      "end": 126.56840338802431,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 126.56843498797389,
+      "end": 126.57839282101486,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

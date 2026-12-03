@@ -1,56 +1,50 @@
 {
   "dataset_revision": "2d33d00400099b87bfec8b04f2876fb10ca07487",
   "task_name": "FGVCAircraftZeroShot",
-  "mteb_version": "2.15.4",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.692469,
-        "main_score": 0.692469,
+        "accuracy": 0.692769,
+        "f1": 0.667293,
+        "f1_weighted": 0.667711,
+        "precision": 0.735578,
+        "precision_weighted": 0.735596,
+        "recall": 0.692184,
+        "recall_weighted": 0.692769,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.692769,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.15.4"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 2468.83377086799,
+  "evaluation_time": 978.7337960230652,
   "kg_co2_emissions": null,
-  "date": 1781745399.980764,
+  "date": 1793452855.581021,
   "evaluation_phases": [
     {
-      "name": "Data loading",
-      "start": 3.007997293025255e-06,
-      "end": 4.477169101010077,
-      "split": "",
-      "subset": ""
-    },
-    {
-      "name": "Dataset transform",
-      "start": 4.477176621003309,
-      "end": 4.477932560999761,
-      "split": "",
-      "subset": ""
-    },
-    {
       "name": "Encoding labels",
-      "start": 4.479620154001168,
-      "end": 6.906807780003874,
+      "start": 3.79001721739769e-06,
+      "end": 0.6260099379578605,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Encoding samples",
-      "start": 6.907008053007303,
-      "end": 2468.758067035,
+      "start": 0.6265657909680158,
+      "end": 977.3114546970464,
       "split": "test",
       "subset": "default"
     },
     {
       "name": "Scoring",
-      "start": 2468.758081307009,
-      "end": 2468.7664517250087,
+      "start": 977.3114881069632,
+      "end": 977.3238451429643,
       "split": "test",
       "subset": "default"
     }
