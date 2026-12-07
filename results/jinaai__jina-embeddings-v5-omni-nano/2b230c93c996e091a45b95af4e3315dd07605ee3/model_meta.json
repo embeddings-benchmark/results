@@ -1,8 +1,8 @@
 {
     "loader_kwargs": {
         "trust_remote_code": true,
-        "fps": 2.0,
-        "max_frames": 64,
+        "fps": null,
+        "num_frames": 32,
         "target_sampling_rate": 16000,
         "max_samples": 480000,
         "model_prompts": {
@@ -26,7 +26,8 @@
             "Compositionality": "clustering",
             "AudioPairClassification": "retrieval",
             "ImageClustering": "text-matching"
-        }
+        },
+        "device": "cuda"
     },
     "name": "jinaai/jina-embeddings-v5-omni-nano",
     "revision": "2b230c93c996e091a45b95af4e3315dd07605ee3",
@@ -137,10 +138,10 @@
     "model_type": [
         "dense"
     ],
-    "citation": "@misc{akram2026jinaembeddingsv5texttasktargetedembeddingdistillation,\n      title={jina-embeddings-v5-text: Task-Targeted Embedding Distillation},\n      author={Mohammad Kalim Akram and Saba Sturua and Nastia Havriushenko and Quentin Herreros and Michael G\u00fcnther and Maximilian Werk and Han Xiao},\n      year={2026},\n      eprint={2602.15547},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2602.15547},\n}",
+    "citation": "@misc{akram_jina-embeddings-v5-text_2026,\n      title={jina-embeddings-v5-text: Task-Targeted Embedding Distillation},\n      author={Mohammad Kalim Akram and Saba Sturua and Nastia Havriushenko and Quentin Herreros and Michael G\u00fcnther and Maximilian Werk and Han Xiao},\n      year={2026},\n      eprint={2602.15547},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2602.15547},\n}",
     "contacts": null,
     "experiment_kwargs": null,
-    "output_dtypes": null,
+    "output_dtypes": "float32",
     "extra_requirements_groups": [
         "peft"
     ],
