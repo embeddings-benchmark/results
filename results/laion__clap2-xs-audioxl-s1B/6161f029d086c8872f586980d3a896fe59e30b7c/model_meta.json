@@ -1,0 +1,45 @@
+{
+    "loader_kwargs": {},
+    "name": "laion/clap2-xs-audioxl-s1B",
+    "revision": "6161f029d086c8872f586980d3a896fe59e30b7c",
+    "release_date": "2026-11-05",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 48307585,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 16083200,
+    "memory_usage_mb": 184.0,
+    "max_tokens": 256.0,
+    "embed_dim": 320,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/LAION-AI/clap2",
+    "public_training_data": "https://huggingface.co/datasets/laion/laion-audio-xl",
+    "framework": [
+        "PyTorch",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/laion/clap2-xs-audioxl-s1B",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "audio",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@misc{wijngaard_laion-audio-xl_2026,\n  title={LAION-Audio-XL: A Web-Scale Corpus and Scaling Studies for Contrastive Language-Audio Pretraining},\n  author={Gijs Wijngaard and Felix F\u00f6rster and Ross Wightman and Marianna Nezhurina and Christoph Schuhmann and Jenia Jitsev and A. Sophia Koepke},\n  year={2026},\n  eprint={2611.11592},\n  archivePrefix={arXiv},\n  primaryClass={cs.SD},\n  url={https://arxiv.org/abs/2611.11592}\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "clap2"
+    ],
+    "loader": "Clap2Encoder",
+    "is_cross_encoder": false
+}
