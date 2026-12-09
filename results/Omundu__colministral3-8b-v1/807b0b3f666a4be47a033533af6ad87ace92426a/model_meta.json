@@ -1,0 +1,79 @@
+{
+    "loader_kwargs": {},
+    "name": "Omundu/colministral3-8b-v1",
+    "revision": "807b0b3f666a4be47a033533af6ad87ace92426a",
+    "release_date": "2026-12-09",
+    "languages": [
+        "eng-Latn",
+        "fra-Latn",
+        "spa-Latn",
+        "deu-Latn",
+        "ita-Latn"
+    ],
+    "n_parameters": 8382466368,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 536870912,
+    "memory_usage_mb": 16808.0,
+    "max_tokens": 256.0,
+    "embed_dim": 320,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/omundu-ai/colministral3-v1",
+    "public_training_data": "https://huggingface.co/datasets/Omundu/colministral3-train-v1",
+    "framework": [
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/Omundu/colministral3-8b-v1",
+    "similarity_fn_name": "MaxSim",
+    "use_instructions": true,
+    "training_datasets": [
+        "racineai/VDR_Hydrogen",
+        "VisRAGRetPlotQA",
+        "VidoreArxivQARetrieval",
+        "VisRAGRetMPDocVQA",
+        "JinaVDRPlotQARetrieval",
+        "VisRAGRetSlideVQA",
+        "VDRMultilingualRetrieval",
+        "VidoreInfoVQARetrieval",
+        "racineai/VDR_Nuclear",
+        "racineai/VDR_Nato",
+        "NTT-hil-insight/OpenDocVQA",
+        "racineai/VDR_Geotechnie",
+        "VidoreDocVQARetrieval",
+        "AHS-uni/dude-qa",
+        "RealMMRAGFinReportRetrieval",
+        "vidore/vdsid_french",
+        "VisRAGRetArxivQA",
+        "VisRAGRetInfoVQA",
+        "VisRAGRetChartQA",
+        "lbourdois/VQA-Marsouuu-central-banks-and-monetary-authorities-reports-clean",
+        "racineai/VDR_Renewable_Regulation",
+        "VidoreTatdqaRetrieval",
+        "JinaVDRTableVQARetrieval",
+        "JinaVDRChartQARetrieval",
+        "openbmb/VisRAG-Ret-Train-Synthetic-data",
+        "DocReRank/FinHNQue-FinanceHardNegativeQueries",
+        "VidoreTabfquadRetrieval",
+        "cmarkea/doc-vqa"
+    ],
+    "adapted_from": "mistralai/Ministral-3-8B-Instruct-2512",
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text"
+    ],
+    "model_type": [
+        "late-interaction"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "transformers-v5"
+    ],
+    "loader": "ColMinistral3Wrapper",
+    "is_cross_encoder": false
+}
