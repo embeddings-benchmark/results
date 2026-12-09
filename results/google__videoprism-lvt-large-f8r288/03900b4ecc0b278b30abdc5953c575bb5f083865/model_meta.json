@@ -1,0 +1,49 @@
+{
+    "loader_kwargs": {
+        "num_frames": 8,
+        "device": "cuda"
+    },
+    "name": "google/videoprism-lvt-large-f8r288",
+    "revision": "03900b4ecc0b278b30abdc5953c575bb5f083865",
+    "release_date": "2025-07-16",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 579877120,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 32768000,
+    "memory_usage_mb": 2212.0,
+    "max_tokens": 64.0,
+    "embed_dim": 1024,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/google/videoprism-lvt-large-f8r288",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "video",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@inproceedings{zhao_videoprism_2024,\n  archiveprefix = {arXiv},\n  eprint = {2402.13217},\n  title = {{VideoPrism}: A Foundational Visual Encoder for Video Understanding},\n  author = {Long Zhao and Nitesh B. Gundavarapu and Liangzhe Yuan and Hao Zhou and Shen Yan and Jennifer J. Sun and Luke Friedman and Rui Qian and Tobias Weyand and Yue Zhao and Rachel Hornung and Florian Schroff and Ming-Hsuan Yang and David A. Ross and Huisheng Wang and Hartwig Adam and Mikhail Sirotenko and Ting Liu and Boqing Gong},\n  booktitle = {International Conference on Machine Learning (ICML)},\n  year = {2024},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "image",
+        "videoprism"
+    ],
+    "loader": "VideoPrismClipWrapper",
+    "is_cross_encoder": false
+}
