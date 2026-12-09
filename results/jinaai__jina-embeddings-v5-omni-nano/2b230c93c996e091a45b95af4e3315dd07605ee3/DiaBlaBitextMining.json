@@ -1,35 +1,82 @@
 {
   "dataset_revision": "c458e9bf4306d6380604462926a38c34861b4d3b",
   "task_name": "DiaBlaBitextMining",
-  "mteb_version": "2.3.11",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
-        "precision": 0.828978,
-        "recall": 0.862561,
-        "f1": 0.838549,
-        "accuracy": 0.862561,
-        "main_score": 0.838549,
+        "precision": 0.829722,
+        "recall": 0.862909,
+        "f1": 0.839156,
+        "accuracy": 0.862909,
+        "main_score": 0.839156,
         "hf_subset": "fr-en",
         "languages": [
           "fra-Latn",
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       },
       {
-        "precision": 0.828978,
-        "recall": 0.862561,
-        "f1": 0.838549,
-        "accuracy": 0.862561,
-        "main_score": 0.838549,
+        "precision": 0.829722,
+        "recall": 0.862909,
+        "f1": 0.839156,
+        "accuracy": 0.862909,
+        "main_score": 0.839156,
         "hf_subset": "en-fr",
         "languages": [
           "eng-Latn",
           "fra-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 14.965397357940674,
-  "kg_co2_emissions": null
+  "evaluation_time": 52.67922882293351,
+  "kg_co2_emissions": null,
+  "date": 1793755647.51343,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 1.7599668353796005e-06,
+      "end": 14.178141369950026,
+      "split": "test",
+      "subset": "fr-en"
+    },
+    {
+      "name": "Encoding",
+      "start": 14.377599723869935,
+      "end": 28.611342151882127,
+      "split": "test",
+      "subset": "fr-en"
+    },
+    {
+      "name": "Scoring",
+      "start": 28.61179692391306,
+      "end": 28.729004957014695,
+      "split": "test",
+      "subset": "fr-en"
+    },
+    {
+      "name": "Encoding",
+      "start": 29.00704042101279,
+      "end": 40.48329616803676,
+      "split": "test",
+      "subset": "en-fr"
+    },
+    {
+      "name": "Encoding",
+      "start": 40.68276866688393,
+      "end": 52.01729537989013,
+      "split": "test",
+      "subset": "en-fr"
+    },
+    {
+      "name": "Scoring",
+      "start": 52.01770660094917,
+      "end": 52.358482578070834,
+      "split": "test",
+      "subset": "en-fr"
+    }
+  ]
 }

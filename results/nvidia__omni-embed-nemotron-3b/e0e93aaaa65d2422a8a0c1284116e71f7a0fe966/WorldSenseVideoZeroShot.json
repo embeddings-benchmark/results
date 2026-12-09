@@ -1,21 +1,52 @@
 {
   "dataset_revision": "10c7ce0eb32d620f1f685bfedde2724066068a1c",
   "task_name": "WorldSenseVideoZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "accuracy": 0.507163,
+        "f1": 0.393617,
+        "f1_weighted": 0.462564,
+        "precision": 0.460401,
+        "precision_weighted": 0.5178,
+        "recall": 0.448746,
+        "recall_weighted": 0.507163,
+        "ap": null,
+        "ap_weighted": null,
         "main_score": 0.507163,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 1734.2113244533539,
+  "evaluation_time": 660.413156378956,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1795755085.290032,
+  "evaluation_phases": [
+    {
+      "name": "Encoding labels",
+      "start": 3.3279648050665855e-06,
+      "end": 0.6929227450164035,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 0.6930455249967054,
+      "end": 660.089045088971,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 660.0890675199917,
+      "end": 660.095458286989,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

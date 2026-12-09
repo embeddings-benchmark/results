@@ -1,24 +1,54 @@
 {
   "dataset_revision": "16b4f3ff0eba385e23756afc3fdefc460a5c3444",
   "task_name": "ImageNetDog15Clustering",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
-        "v_measure": 0.821025,
-        "nmi": 0.821025,
-        "ari": 0.703562,
-        "cluster_accuracy": 0.736059,
-        "main_score": 0.821025,
+        "v_measure": 0.871441,
+        "nmi": 0.871441,
+        "ari": 0.797902,
+        "cluster_accuracy": 0.842937,
+        "main_score": 0.871441,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 57.025147914886475,
+  "evaluation_time": 5.355989354196936,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793732962.002482,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.055917426943779e-06,
+      "end": 1.0321414470672607,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.0321504389867187,
+      "end": 1.0321518790442497,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 1.0420519548933953,
+      "end": 5.130464616930112,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 5.130895806942135,
+      "end": 5.299617520999163,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

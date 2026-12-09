@@ -1,44 +1,90 @@
 {
   "dataset_revision": "e036defee8f190911de6fc825a944b928c8cda53",
   "task_name": "STSB",
-  "mteb_version": "2.12.16",
+  "mteb_version": "2.26.32",
   "scores": {
     "validation": [
       {
-        "pearson": 0.853754,
-        "spearman": 0.85565,
-        "cosine_pearson": 0.853754,
-        "cosine_spearman": 0.855652,
-        "manhattan_pearson": 0.85215,
-        "manhattan_spearman": 0.858704,
-        "euclidean_pearson": 0.85278,
-        "euclidean_spearman": 0.858639,
-        "main_score": 0.855652,
+        "pearson": 0.853731,
+        "spearman": 0.855639,
+        "cosine_pearson": 0.853731,
+        "cosine_spearman": 0.855638,
+        "manhattan_pearson": 0.852083,
+        "manhattan_spearman": 0.858584,
+        "euclidean_pearson": 0.852735,
+        "euclidean_spearman": 0.858512,
+        "main_score": 0.855638,
         "hf_subset": "default",
         "languages": [
           "cmn-Hans"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ],
     "test": [
       {
-        "pearson": 0.815514,
-        "spearman": 0.815334,
-        "cosine_pearson": 0.815514,
-        "cosine_spearman": 0.81533,
-        "manhattan_pearson": 0.809842,
-        "manhattan_spearman": 0.819138,
-        "euclidean_pearson": 0.811234,
-        "euclidean_spearman": 0.820585,
-        "main_score": 0.81533,
+        "pearson": 0.815498,
+        "spearman": 0.815244,
+        "cosine_pearson": 0.815498,
+        "cosine_spearman": 0.81524,
+        "manhattan_pearson": 0.809799,
+        "manhattan_spearman": 0.819114,
+        "euclidean_pearson": 0.811215,
+        "euclidean_spearman": 0.820508,
+        "main_score": 0.81524,
         "hf_subset": "default",
         "languages": [
           "cmn-Hans"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 11.430435419082642,
+  "evaluation_time": 8.021959883975796,
   "kg_co2_emissions": null,
-  "date": 1776181126.687878
+  "date": 1793756235.53625,
+  "evaluation_phases": [
+    {
+      "name": "Encoding samples 1",
+      "start": 5.824025720357895e-06,
+      "end": 2.7776529690017924,
+      "split": "validation",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 2.7777806450612843,
+      "end": 4.541405828087591,
+      "split": "validation",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 4.541544385021552,
+      "end": 4.571003282093443,
+      "split": "validation",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 4.647832615068182,
+      "end": 6.304190938011743,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 6.304330614046194,
+      "end": 7.924220025073737,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 7.924324790015817,
+      "end": 7.947462743031792,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

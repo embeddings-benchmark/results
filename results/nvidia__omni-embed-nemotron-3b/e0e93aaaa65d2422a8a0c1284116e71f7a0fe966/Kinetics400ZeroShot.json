@@ -1,21 +1,52 @@
 {
   "dataset_revision": "e5b93b6eae80b8c9e9c88a381baae84d29b34fd2",
   "task_name": "Kinetics400ZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
-        "accuracy": 0.358949,
-        "main_score": 0.358949,
+        "accuracy": 0.587234,
+        "f1": 0.561287,
+        "f1_weighted": 0.561253,
+        "precision": 0.641002,
+        "precision_weighted": 0.640974,
+        "recall": 0.587201,
+        "recall_weighted": 0.587234,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.587234,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 2546.2117347717285,
+  "evaluation_time": 1583.0734460569947,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1795739777.107946,
+  "evaluation_phases": [
+    {
+      "name": "Encoding labels",
+      "start": 4.863999492954463e-06,
+      "end": 4.567002691997914,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 4.56712374399649,
+      "end": 1581.968653390999,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 1581.968680621998,
+      "end": 1581.9809087699978,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

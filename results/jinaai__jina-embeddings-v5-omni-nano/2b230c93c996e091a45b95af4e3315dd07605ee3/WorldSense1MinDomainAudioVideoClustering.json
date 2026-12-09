@@ -1,36 +1,68 @@
 {
   "dataset_revision": "10c7ce0eb32d620f1f685bfedde2724066068a1c",
   "task_name": "WorldSense1MinDomainAudioVideoClustering",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.286352,
-            0.319801,
-            0.322391,
-            0.278564,
-            0.293679,
-            0.317047,
-            0.294615,
-            0.326145,
-            0.293254,
-            0.307321
+            0.283215,
+            0.301076,
+            0.307914,
+            0.280384,
+            0.310256,
+            0.285769,
+            0.280301,
+            0.287312,
+            0.300999,
+            0.291253
           ]
         },
-        "v_measure": 0.303917,
-        "v_measure_std": 0.0159,
-        "main_score": 0.303917,
+        "v_measure": 0.292848,
+        "v_measure_std": 0.010738,
+        "ami_scores": {
+          "Level 0": [
+            0.282654,
+            0.300538,
+            0.307386,
+            0.279825,
+            0.309724,
+            0.285206,
+            0.279743,
+            0.286753,
+            0.300467,
+            0.290685
+          ]
+        },
+        "ami": 0.292298,
+        "ami_std": 0.010751,
+        "main_score": 0.292848,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 606.8859932422638,
+  "evaluation_time": 460.244447883917,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793756699.702356,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 2.784072421491146e-06,
+      "end": 459.4805605200818,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 459.4915087490808,
+      "end": 460.20576719008386,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

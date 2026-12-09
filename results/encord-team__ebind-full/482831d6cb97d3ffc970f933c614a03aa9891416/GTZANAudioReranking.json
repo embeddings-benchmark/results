@@ -1,7 +1,7 @@
 {
   "dataset_revision": "e6cf8c1771177dbf88550dbdd8c867d676d15119",
   "task_name": "GTZANAudioReranking",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
@@ -158,11 +158,55 @@
         "languages": [
           "zxx-Zxxx"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 601.1201822757721,
+  "evaluation_time": 54.994748207973316,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793732422.282839,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 9.567011147737503e-06,
+      "end": 5.158466406050138,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 5.158478085999377,
+      "end": 5.158479398000054,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding queries",
+      "start": 5.176893383963034,
+      "end": 9.05145430797711,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding corpus",
+      "start": 9.059885804075748,
+      "end": 50.21503943903372,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Computing similarity",
+      "start": 50.215052686980926,
+      "end": 54.90788232698105,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 54.908333769999444,
+      "end": 54.95900484302547,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
