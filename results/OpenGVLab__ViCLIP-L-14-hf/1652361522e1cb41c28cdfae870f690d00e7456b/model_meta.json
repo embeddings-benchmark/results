@@ -1,0 +1,50 @@
+{
+    "loader_kwargs": {
+        "num_frames": 8,
+        "device": "cuda"
+    },
+    "name": "OpenGVLab/ViCLIP-L-14-hf",
+    "revision": "1652361522e1cb41c28cdfae870f690d00e7456b",
+    "release_date": "2024-09-17",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 427616513,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 2162688,
+    "memory_usage_mb": 1632.0,
+    "max_tokens": 32.0,
+    "embed_dim": 768,
+    "license": "cc-by-nc-sa-4.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/OpenGVLab/InternVideo/tree/main/Data/InternVid",
+    "public_training_data": "https://huggingface.co/datasets/OpenGVLab/InternVid",
+    "framework": [
+        "PyTorch",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/OpenGVLab/ViCLIP-L-14-hf",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "video",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@inproceedings{wang_internvid_2024,\n  archiveprefix = {arXiv},\n  author = {Yi Wang and Yinan He and Yizhuo Li and Kunchang Li and Jiashuo Yu and Xin Ma and Xinhao Li and Guo Chen and Xinyuan Chen and Yaohui Wang and Ping Luo and Ziwei Liu and Yali Wang and Limin Wang and Yu Qiao},\n  booktitle = {The Twelfth International Conference on Learning Representations},\n  eprint = {2307.06942},\n  title = {InternVid: A Large-scale Video-Text Dataset for Multimodal Understanding and Generation},\n  url = {https://openreview.net/forum?id=MLBdiWu4Fw},\n  year = {2024},\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "image",
+        "video",
+        "viclip"
+    ],
+    "loader": "ViCLIPWrapper",
+    "is_cross_encoder": false
+}
