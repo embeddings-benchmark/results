@@ -1,20 +1,128 @@
 {
   "dataset_revision": "96d47458fb2f40713997b0ea271688c02bac840b",
   "task_name": "VOC2007",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.753967,
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.575929,
+            "lrap": 0.75523,
+            "f1": 0.826286,
+            "hamming": 0.741889
+          },
+          {
+            "accuracy": 0.585824,
+            "lrap": 0.760879,
+            "f1": 0.82394,
+            "hamming": 0.746486
+          },
+          {
+            "accuracy": 0.55311,
+            "lrap": 0.746695,
+            "f1": 0.821862,
+            "hamming": 0.73197
+          },
+          {
+            "accuracy": 0.568659,
+            "lrap": 0.755724,
+            "f1": 0.829081,
+            "hamming": 0.741226
+          },
+          {
+            "accuracy": 0.603595,
+            "lrap": 0.775657,
+            "f1": 0.835564,
+            "hamming": 0.762513
+          }
+        ],
+        "accuracy": 0.577423,
+        "lrap": 0.758837,
+        "f1": 0.827347,
+        "hamming": 0.744817,
+        "main_score": 0.758837,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 784.9911320729998,
   "kg_co2_emissions": null,
-  "date": 1795322072.241
+  "date": 1796987947.21963,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 1.4913999990540106e-05,
+      "end": 10.219403537999995,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 10.219419005999981,
+      "end": 10.219421326000003,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 12.436235514000003,
+      "end": 95.20751863800001,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 95.20945168899999,
+      "end": 779.5084677320001,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (0/5)",
+      "start": 779.5821439409999,
+      "end": 780.6979318199999,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (1/5)",
+      "start": 780.6979535149999,
+      "end": 781.7789433959999,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (2/5)",
+      "start": 781.778965088,
+      "end": 782.8702115430001,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (3/5)",
+      "start": 782.8702328699999,
+      "end": 783.930028605,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (4/5)",
+      "start": 783.930050532,
+      "end": 784.982100192,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 779.58213331,
+      "end": 784.9821083039999,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

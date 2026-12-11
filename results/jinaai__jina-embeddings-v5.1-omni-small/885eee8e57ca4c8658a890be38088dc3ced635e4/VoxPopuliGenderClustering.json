@@ -1,11 +1,43 @@
 {
   "dataset_revision": "310a01e178584866d5d15f89541da9fac235df7d",
   "task_name": "VoxPopuliGenderClustering",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "train": [
       {
-        "main_score": 0.000212,
+        "v_measures": {
+          "Level 0": [
+            0.000113,
+            0.00038,
+            0.000377,
+            2.2e-05,
+            1.3e-05,
+            1e-06,
+            0.0,
+            1.8e-05,
+            0.001605,
+            6e-06
+          ]
+        },
+        "v_measure": 0.000254,
+        "v_measure_std": 0.000473,
+        "ami_scores": {
+          "Level 0": [
+            6.8e-05,
+            0.000336,
+            0.000333,
+            -2.7e-05,
+            -3.7e-05,
+            -4.8e-05,
+            -4.9e-05,
+            -2.6e-05,
+            0.001561,
+            -4.4e-05
+          ]
+        },
+        "ami": 0.000207,
+        "ami_std": 0.000474,
+        "main_score": 0.000254,
         "hf_subset": "default",
         "languages": [
           "eng-Latn",
@@ -14,11 +46,41 @@
           "pol-Latn",
           "deu-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 54.21984224347398,
   "kg_co2_emissions": null,
-  "date": 1795184266.144
+  "date": 1796987933.447169,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 8.509960025548935e-06,
+      "end": 0.008185998070985079,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.008194117806851864,
+      "end": 0.28544548200443387,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 0.2865466088987887,
+      "end": 53.04748508706689,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 53.0516380420886,
+      "end": 54.21327486215159,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }
