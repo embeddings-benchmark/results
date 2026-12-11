@@ -1,20 +1,158 @@
 {
   "dataset_revision": "ac5511f885f65fb75d31a9d8810a8440913f7721",
   "task_name": "CIFAR100",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.83846,
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.8377,
+            "f1": 0.834177,
+            "f1_weighted": 0.834177,
+            "precision": 0.840825,
+            "precision_weighted": 0.840825,
+            "recall": 0.8377,
+            "recall_weighted": 0.8377,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.8373,
+            "f1": 0.832689,
+            "f1_weighted": 0.832689,
+            "precision": 0.839363,
+            "precision_weighted": 0.839363,
+            "recall": 0.8373,
+            "recall_weighted": 0.8373,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.8397,
+            "f1": 0.836444,
+            "f1_weighted": 0.836444,
+            "precision": 0.842511,
+            "precision_weighted": 0.842511,
+            "recall": 0.8397,
+            "recall_weighted": 0.8397,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.8382,
+            "f1": 0.834856,
+            "f1_weighted": 0.834856,
+            "precision": 0.841111,
+            "precision_weighted": 0.841111,
+            "recall": 0.8382,
+            "recall_weighted": 0.8382,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.8384,
+            "f1": 0.833498,
+            "f1_weighted": 0.833498,
+            "precision": 0.840263,
+            "precision_weighted": 0.840263,
+            "recall": 0.8384,
+            "recall_weighted": 0.8384,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.83826,
+        "f1": 0.834333,
+        "f1_weighted": 0.834333,
+        "precision": 0.840815,
+        "precision_weighted": 0.840815,
+        "recall": 0.83826,
+        "recall_weighted": 0.83826,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.83826,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 2583.4000749399997,
   "kg_co2_emissions": null,
-  "date": 1795322072.241
+  "date": 1796989454.460742,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 1.2226000023929373e-05,
+      "end": 9.411516568000025,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 9.411533324000004,
+      "end": 9.411535769000011,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 133.459795773,
+      "end": 1172.157279562,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 1172.160501019,
+      "end": 2553.356109838,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (0/5)",
+      "start": 2553.3582720599998,
+      "end": 2559.4169053,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (1/5)",
+      "start": 2559.418901357,
+      "end": 2565.3124802909997,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (2/5)",
+      "start": 2565.314648926,
+      "end": 2571.43005512,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (3/5)",
+      "start": 2571.432021529,
+      "end": 2577.263937121,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (4/5)",
+      "start": 2577.266084859,
+      "end": 2583.388866636,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 2553.356134845,
+      "end": 2583.388875916,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
