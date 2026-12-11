@@ -31,8 +31,9 @@ def main():
         load_experiments=LoadExperimentEnum.MATCH_NAME,
     )
 
+    logger.info("Finished loading results. Converting to a dataset")
     ds = all_results._to_dataset()
-    logger.info("  %d rows", len(ds))
+    logger.info("Converted %d rows. Starting upload to %s", len(ds), DEFAULT_REPO_ID)
     ds.push_to_hub(DEFAULT_REPO_ID)
 
 

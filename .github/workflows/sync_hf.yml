@@ -1,7 +1,7 @@
 name: Sync leaderboard parquet to Hugging Face hub
 on:
   push:
-    branches: [main]
+    branches: [main, investigate_sync_hf]
   # to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -28,4 +28,11 @@ jobs:
       - name: Build and push leaderboard parquet
         env:
           HF_OIDC_RESOURCE: datasets/mteb/results
-        run: uv run --no-sync python scripts/push_leaderboard_parquet.py
+        run: |
+          while true; do
+            awk '/^MemAvailable:/ { printf "Runner memory available: %.0f MiB\n", $2 / 1024 }' /proc/meminfo
+            sleep 15
+          done &
+          monitor_pid=$!
+          trap 'kill "$monitor_pid" 2>/dev/null || true' EXIT
+          uv run --no-sync python scripts/push_leaderboard_parquet.py
