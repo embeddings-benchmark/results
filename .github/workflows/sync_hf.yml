@@ -5,9 +5,16 @@ on:
   # to run this workflow manually from the Actions tab
   workflow_dispatch:
 
+# Each run rebuilds the whole dataset from main, so a newer push supersedes older runs.
+concurrency:
+  group: sync-hf-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   sync-to-hub:
     runs-on: ubuntu-latest
+    # typically finishes in ~8 min; a hung/OOM-killed runner otherwise burns 50 min
+    timeout-minutes: 20
     permissions:
       id-token: write
       contents: read
@@ -31,7 +38,7 @@ jobs:
         run: |
           while true; do
             awk '/^MemAvailable:/ { printf "Runner memory available: %.0f MiB\n", $2 / 1024 }' /proc/meminfo
-            sleep 15
+            sleep 5
           done &
           monitor_pid=$!
           trap 'kill "$monitor_pid" 2>/dev/null || true' EXIT
