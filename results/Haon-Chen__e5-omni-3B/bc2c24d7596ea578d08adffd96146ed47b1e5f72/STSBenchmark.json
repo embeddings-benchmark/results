@@ -1,28 +1,65 @@
 {
   "dataset_revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831",
   "task_name": "STSBenchmark",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "pearson": 0.73487,
-        "spearman": 0.772861,
-        "cosine_pearson": 0.73487,
-        "cosine_spearman": 0.772862,
-        "manhattan_pearson": 0.759907,
-        "manhattan_spearman": 0.762043,
-        "euclidean_pearson": 0.771897,
-        "euclidean_spearman": 0.772953,
-        "main_score": 0.772862,
+        "pearson": 0.734931,
+        "spearman": 0.77315,
+        "cosine_pearson": 0.734931,
+        "cosine_spearman": 0.77315,
+        "manhattan_pearson": 0.760015,
+        "manhattan_spearman": 0.76219,
+        "euclidean_pearson": 0.772,
+        "euclidean_spearman": 0.773212,
+        "main_score": 0.77315,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 18.943536043167114,
+  "evaluation_time": 6.909898568992503,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793468663.391029,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.65104016661644e-06,
+      "end": 0.16983477002941072,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.16984631004743278,
+      "end": 0.1698484200751409,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.18790260807145387,
+      "end": 3.4909775510895997,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 3.4910380210494623,
+      "end": 6.851451699039899,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 6.8515059490455315,
+      "end": 6.890011501032859,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

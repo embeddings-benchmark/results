@@ -1,21 +1,66 @@
 {
   "dataset_revision": "a7be893c873e39341a96753e99bfd7b7025aaaf9",
   "task_name": "Kinetics600VAZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.4316,
-        "main_score": 0.4316,
+        "accuracy": 0.486424,
+        "f1": 0.484686,
+        "f1_weighted": 0.48469,
+        "precision": 0.647922,
+        "precision_weighted": 0.648065,
+        "recall": 0.48645,
+        "recall_weighted": 0.486424,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.486424,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 8580.986120223999,
+  "evaluation_time": 6509.753590720007,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793773117.979812,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 8.109986083582044e-06,
+      "end": 0.05728410999290645,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.0572998299903702,
+      "end": 0.05731660999299493,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.07455786698847078,
+      "end": 5.228276087989798,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 5.228459568999824,
+      "end": 6505.04346322699,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 6505.04349830799,
+      "end": 6505.237458494987,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

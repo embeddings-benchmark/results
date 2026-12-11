@@ -1,50 +1,87 @@
 {
   "dataset_revision": "487f8f9d0f43331c8bee469746e84e665e733dff",
   "task_name": "MELDVAPairClassification",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "similarity_accuracy": 0.541992,
+        "similarity_accuracy": 0.533691,
         "similarity_f1": 0.667318,
         "similarity_precision": 0.500733,
         "similarity_recall": 1.0,
-        "similarity_ap": 0.543169,
-        "cosine_accuracy": 0.541992,
+        "similarity_ap": 0.539572,
+        "cosine_accuracy": 0.533691,
         "cosine_f1": 0.667318,
         "cosine_precision": 0.500733,
         "cosine_recall": 1.0,
-        "cosine_ap": 0.543169,
-        "manhattan_accuracy": 0.541016,
-        "manhattan_f1": 0.667101,
-        "manhattan_precision": 0.500489,
+        "cosine_ap": 0.539571,
+        "manhattan_accuracy": 0.537598,
+        "manhattan_f1": 0.667318,
+        "manhattan_precision": 0.500733,
         "manhattan_recall": 1.0,
-        "manhattan_ap": 0.542072,
-        "euclidean_accuracy": 0.542969,
+        "manhattan_ap": 0.53925,
+        "euclidean_accuracy": 0.533691,
         "euclidean_f1": 0.667318,
         "euclidean_precision": 0.500733,
         "euclidean_recall": 1.0,
-        "euclidean_ap": 0.542994,
-        "dot_accuracy": 0.541504,
+        "euclidean_ap": 0.539533,
+        "dot_accuracy": 0.537598,
         "dot_f1": 0.667318,
         "dot_precision": 0.500733,
         "dot_recall": 1.0,
-        "dot_ap": 0.543408,
-        "max_accuracy": 0.542969,
+        "dot_ap": 0.540229,
+        "max_accuracy": 0.537598,
         "max_f1": 0.667318,
         "max_precision": 0.500733,
         "max_recall": 1.0,
-        "max_ap": 0.543408,
-        "main_score": 0.543408,
+        "max_ap": 0.540229,
+        "main_score": 0.540229,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 2730.8910236358643,
+  "evaluation_time": 582.3424536600942,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793486160.93417,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.9800222516059875e-06,
+      "end": 1.4747979850508273,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.474808605038561,
+      "end": 1.4748103050515056,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 1.4774132570018992,
+      "end": 265.9672417710535,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 265.96731308300514,
+      "end": 582.1515828400152,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 582.1516399910906,
+      "end": 582.2468510080362,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

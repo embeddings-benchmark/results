@@ -1,21 +1,66 @@
 {
   "dataset_revision": "d5491b288ab76356a5f3cbc634f1dc38e23da2b8",
   "task_name": "SpeechCommandsZeroshotv0.02",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.970545,
-        "main_score": 0.970545,
+        "accuracy": 0.970299,
+        "f1": 0.971569,
+        "f1_weighted": 0.971414,
+        "precision": 0.975909,
+        "precision_weighted": 0.975795,
+        "recall": 0.970462,
+        "recall_weighted": 0.970299,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.970299,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 955.350426197052,
+  "evaluation_time": 141.6975953229703,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793338185.923919,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 1.604994758963585e-05,
+      "end": 0.24760258093010634,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.2476175510091707,
+      "end": 0.24924966297112405,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.25177624193020165,
+      "end": 4.772263695951551,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 4.772512467927299,
+      "end": 139.97308551892638,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 139.97313377901446,
+      "end": 139.9839965099236,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
