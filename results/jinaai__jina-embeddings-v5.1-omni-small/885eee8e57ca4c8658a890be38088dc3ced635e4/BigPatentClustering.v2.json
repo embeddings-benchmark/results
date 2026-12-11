@@ -1,20 +1,68 @@
 {
   "dataset_revision": "58a863a958586a5d6ba51088b94ac74a46aa864f",
   "task_name": "BigPatentClustering.v2",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.394688,
+        "v_measures": {
+          "Level 0": [
+            0.486412,
+            0.430042,
+            0.483866,
+            0.468498,
+            0.475659,
+            0.470502,
+            0.405589,
+            0.417849,
+            0.467779,
+            0.390941
+          ]
+        },
+        "v_measure": 0.449714,
+        "v_measure_std": 0.033319,
+        "ami_scores": {
+          "Level 0": [
+            0.486015,
+            0.429606,
+            0.483458,
+            0.468094,
+            0.475262,
+            0.470089,
+            0.405138,
+            0.417395,
+            0.467369,
+            0.390472
+          ]
+        },
+        "ami": 0.44929,
+        "ami_std": 0.033343,
+        "main_score": 0.449714,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 125.54517960300001,
   "kg_co2_emissions": null,
-  "date": 1795300463.689
+  "date": 1796992214.01295,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 1.4507999992474652e-05,
+      "end": 122.16944934700001,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 122.17421833700001,
+      "end": 125.530363454,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
