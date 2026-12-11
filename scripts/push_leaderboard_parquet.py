@@ -144,6 +144,7 @@ def build_leaderboard_frame(all_results: BenchmarkResults) -> pl.DataFrame:
     model_results = all_results.model_results
     model_results.reverse()  # pop() below releases models in the original order
     is_public: dict[str, bool] = {}
+    language_ids: dict[tuple[str, ...], int] = {}
     frames = []
     while model_results:
         model_result = model_results.pop()
@@ -159,9 +160,11 @@ def build_leaderboard_frame(all_results: BenchmarkResults) -> pl.DataFrame:
         )
         trained_on_tasks = _training_datasets_cached(model_name) or frozenset()
 
-        cols: dict[str, list] = {
-            k: [] for k in ("task_name", "split", "language", "subset", "score")
-        }
+        task_names: list[str] = []
+        splits: list[str] = []
+        languages: list[int] = []
+        subsets: list[str] = []
+        scores: list[float | None] = []
         public: list[bool] = []
         trained: list[bool] = []
         for task_result in model_result.task_results:
@@ -169,15 +172,20 @@ def build_leaderboard_frame(all_results: BenchmarkResults) -> pl.DataFrame:
             if task_name not in is_public:
                 task = _TASKS_REGISTRY.get(task_name)
                 is_public[task_name] = task.metadata.is_public if task else True
-            for split, scores_list in task_result.scores.items():
-                for item in scores_list:
-                    cols["task_name"].append(task_name)
-                    cols["split"].append(split)
-                    cols["language"].append(item.get("languages", ["Unknown"]))
-                    cols["subset"].append(item.get("hf_subset", "default"))
-                    cols["score"].append(item.get("main_score", None))
-                    public.append(is_public[task_name])
-                    trained.append(task_name in trained_on_tasks)
+            for split, items in task_result.scores.items():
+                n_items = len(items)
+                task_names += [task_name] * n_items
+                splits += [split] * n_items
+                public += [is_public[task_name]] * n_items
+                trained += [task_name in trained_on_tasks] * n_items
+                subsets += [item.get("hf_subset", "default") for item in items]
+                scores += [item.get("main_score", None) for item in items]
+                languages += [
+                    language_ids.setdefault(
+                        tuple(item.get("languages", ("Unknown",))), len(language_ids)
+                    )
+                    for item in items
+                ]
         n = len(public)
         if n:
             frames.append(
@@ -185,19 +193,30 @@ def build_leaderboard_frame(all_results: BenchmarkResults) -> pl.DataFrame:
                     {
                         "model_name": [model_name] * n,
                         "model_revision": [model_result.model_revision] * n,
-                        **cols,
+                        "task_name": task_names,
+                        "split": splits,
+                        "language": languages,
+                        "subset": subsets,
+                        "score": scores,
                         "experiments": [experiments] * n,
                         "_experiment_id": [experiment_id] * n,
                         "is_public": public,
                         "trained_on": trained,
                     },
-                    schema=SCHEMA,
+                    schema={**SCHEMA, "language": pl.UInt32},
                 )
             )
         del model_result
     if not frames:
         raise RuntimeError("No results found to push")
-    return pl.concat(frames)
+    df = pl.concat(frames)
+    del frames
+    # Only a few distinct language lists exist. Building a list column from 9M python lists
+    # is very slow in polars, so rows hold an id which is expanded in one vectorized step.
+    lookup = pl.Series(
+        "language", [list(langs) for langs in language_ids], dtype=pl.List(pl.String)
+    )
+    return df.with_columns(lookup.gather(df["language"]).alias("language"))
 
 
 def main():
