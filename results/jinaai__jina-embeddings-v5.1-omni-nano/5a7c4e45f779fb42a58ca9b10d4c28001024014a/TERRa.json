@@ -1,20 +1,87 @@
 {
-  "dataset_revision": "7b58f24536063837d644aab9a023c62199b2a612",
+  "dataset_revision": "48312c334eb916d88481dc4a41bd0d8b2fa0d576",
   "task_name": "TERRa",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "dev": [
       {
-        "main_score": 0.642932,
+        "similarity_accuracy": 0.644951,
+        "similarity_f1": 0.681614,
+        "similarity_precision": 0.518771,
+        "similarity_recall": 0.993464,
+        "similarity_ap": 0.643239,
+        "cosine_accuracy": 0.644951,
+        "cosine_f1": 0.681614,
+        "cosine_precision": 0.518771,
+        "cosine_recall": 0.993464,
+        "cosine_ap": 0.643239,
+        "manhattan_accuracy": 0.644951,
+        "manhattan_f1": 0.682578,
+        "manhattan_precision": 0.537594,
+        "manhattan_recall": 0.934641,
+        "manhattan_ap": 0.641765,
+        "euclidean_accuracy": 0.641694,
+        "euclidean_f1": 0.681614,
+        "euclidean_precision": 0.518771,
+        "euclidean_recall": 0.993464,
+        "euclidean_ap": 0.643128,
+        "dot_accuracy": 0.644951,
+        "dot_f1": 0.680089,
+        "dot_precision": 0.517007,
+        "dot_recall": 0.993464,
+        "dot_ap": 0.641107,
+        "max_accuracy": 0.644951,
+        "max_f1": 0.682578,
+        "max_precision": 0.537594,
+        "max_recall": 0.993464,
+        "max_ap": 0.643239,
+        "main_score": 0.643239,
         "hf_subset": "default",
         "languages": [
           "rus-Cyrl"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 3.9958113469999716,
   "kg_co2_emissions": null,
-  "date": 1795182837.816
+  "date": 1796952767.190597,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.840000085299835e-06,
+      "end": 1.7360238080000272,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.7360353270000815,
+      "end": 1.736037159000034,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 1.7370723640000278,
+      "end": 2.972195114000101,
+      "split": "dev",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 2.972216116000027,
+      "end": 3.9665952380000817,
+      "split": "dev",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 3.9666377310001053,
+      "end": 3.97193561600011,
+      "split": "dev",
+      "subset": "default"
+    }
+  ]
 }

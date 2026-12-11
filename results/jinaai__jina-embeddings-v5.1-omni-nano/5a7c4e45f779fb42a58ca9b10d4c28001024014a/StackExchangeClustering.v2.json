@@ -1,20 +1,82 @@
 {
   "dataset_revision": "6cbc1f7b2bc0622f2e39d2c77fa502909748c259",
   "task_name": "StackExchangeClustering.v2",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.694541,
+        "v_measures": {
+          "Level 0": [
+            0.68759,
+            0.695281,
+            0.692187,
+            0.68993,
+            0.691802,
+            0.699645,
+            0.691685,
+            0.686768,
+            0.69083,
+            0.689295
+          ]
+        },
+        "v_measure": 0.691501,
+        "v_measure_std": 0.003559,
+        "ami_scores": {
+          "Level 0": [
+            0.654788,
+            0.662984,
+            0.659671,
+            0.658216,
+            0.659551,
+            0.668229,
+            0.658796,
+            0.654148,
+            0.658169,
+            0.656804
+          ]
+        },
+        "ami": 0.659136,
+        "ami_std": 0.003861,
+        "main_score": 0.691501,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 59.063396447999935,
   "kg_co2_emissions": null,
-  "date": 1795182837.816
+  "date": 1796955897.023197,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.870999982311332e-06,
+      "end": 3.4386417079999774,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 3.438655318999963,
+      "end": 42.24043827699995,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 42.244050762999905,
+      "end": 50.48628406299997,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 50.58954137799992,
+      "end": 59.052921872999946,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

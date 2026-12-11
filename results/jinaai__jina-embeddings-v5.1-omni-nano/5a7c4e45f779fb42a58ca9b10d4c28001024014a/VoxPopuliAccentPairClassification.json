@@ -1,20 +1,87 @@
 {
   "dataset_revision": "ac4587795abbac156982e41775e1428f5933a32e",
   "task_name": "VoxPopuliAccentPairClassification",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.501051,
+        "similarity_accuracy": 0.512537,
+        "similarity_f1": 0.666427,
+        "similarity_precision": 0.49973,
+        "similarity_recall": 1.0,
+        "similarity_ap": 0.511146,
+        "cosine_accuracy": 0.512537,
+        "cosine_f1": 0.666427,
+        "cosine_precision": 0.49973,
+        "cosine_recall": 1.0,
+        "cosine_ap": 0.511146,
+        "manhattan_accuracy": 0.511459,
+        "manhattan_f1": 0.666427,
+        "manhattan_precision": 0.49973,
+        "manhattan_recall": 1.0,
+        "manhattan_ap": 0.510874,
+        "euclidean_accuracy": 0.512402,
+        "euclidean_f1": 0.666427,
+        "euclidean_precision": 0.49973,
+        "euclidean_recall": 1.0,
+        "euclidean_ap": 0.511168,
+        "dot_accuracy": 0.511324,
+        "dot_f1": 0.666427,
+        "dot_precision": 0.49973,
+        "dot_recall": 1.0,
+        "dot_ap": 0.510962,
+        "max_accuracy": 0.512537,
+        "max_f1": 0.666427,
+        "max_precision": 0.49973,
+        "max_recall": 1.0,
+        "max_ap": 0.511168,
+        "main_score": 0.511168,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 1027.198093668092,
   "kg_co2_emissions": null,
-  "date": 1795070754.703
+  "date": 1796954257.104719,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 9.729992598295212e-06,
+      "end": 0.048816220834851265,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.04882806120440364,
+      "end": 0.048829460982233286,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.05056884791702032,
+      "end": 523.869388340041,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 523.8694544010796,
+      "end": 1027.0127951898612,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 1027.0128323212266,
+      "end": 1027.0832205880433,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

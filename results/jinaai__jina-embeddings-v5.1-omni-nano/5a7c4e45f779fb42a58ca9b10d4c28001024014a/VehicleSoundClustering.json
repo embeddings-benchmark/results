@@ -1,20 +1,82 @@
 {
   "dataset_revision": "5f905f9544d0c78b607639662c88c2ddd1216384",
   "task_name": "VehicleSoundClustering",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.040935,
+        "v_measures": {
+          "Level 0": [
+            0.039129,
+            0.154398,
+            0.067285,
+            0.112419,
+            0.02514,
+            0.02466,
+            0.119547,
+            0.018876,
+            0.13226,
+            0.150403
+          ]
+        },
+        "v_measure": 0.084412,
+        "v_measure_std": 0.052233,
+        "ami_scores": {
+          "Level 0": [
+            0.038991,
+            0.15427,
+            0.067155,
+            0.112287,
+            0.025003,
+            0.024523,
+            0.119417,
+            0.018726,
+            0.132133,
+            0.150279
+          ]
+        },
+        "ami": 0.084278,
+        "ami_std": 0.05224,
+        "main_score": 0.084412,
         "hf_subset": "default",
         "languages": [
           "zxx-Zxxx"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 198.765202306211,
   "kg_co2_emissions": null,
-  "date": 1795070754.703
+  "date": 1796956507.623896,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.000270903110504e-06,
+      "end": 0.008828678168356419,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.008834218140691519,
+      "end": 0.00883545819669962,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 0.00985597399994731,
+      "end": 196.46951441606507,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 196.48161519505084,
+      "end": 198.75964152021334,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

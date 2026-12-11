@@ -1,20 +1,106 @@
 {
   "dataset_revision": "b73bd54100e5abfa6e3a23dcafb46fe4d2438dc3",
   "task_name": "ArXivHierarchicalClusteringS2S",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.611326,
+        "v_measures": {
+          "Level 0": [
+            0.642325,
+            0.641548,
+            0.615732,
+            0.622162,
+            0.612754,
+            0.624318,
+            0.647085,
+            0.652988,
+            0.683038,
+            0.642188
+          ],
+          "Level 1": [
+            0.57712,
+            0.567531,
+            0.589931,
+            0.604523,
+            0.588789,
+            0.584777,
+            0.587038,
+            0.579511,
+            0.584264,
+            0.596177
+          ]
+        },
+        "v_measure": 0.61219,
+        "v_measure_std": 0.030533,
+        "ami_scores": {
+          "Level 0": [
+            0.641335,
+            0.640561,
+            0.614683,
+            0.621103,
+            0.611667,
+            0.623293,
+            0.646098,
+            0.652016,
+            0.68218,
+            0.641195
+          ],
+          "Level 1": [
+            0.572882,
+            0.563149,
+            0.585832,
+            0.600531,
+            0.584661,
+            0.580648,
+            0.582974,
+            0.575333,
+            0.58012,
+            0.592146
+          ]
+        },
+        "ami": 0.60962,
+        "ami_std": 0.031924,
+        "main_score": 0.61219,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 33.545780249871314,
   "kg_co2_emissions": null,
-  "date": 1795182837.816
+  "date": 1796955166.421569,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 8.099712431430817e-06,
+      "end": 0.008873787708580494,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.008883408736437559,
+      "end": 17.75812433473766,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 17.762562573887408,
+      "end": 18.014598911628127,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 18.01706399070099,
+      "end": 33.53972245566547,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

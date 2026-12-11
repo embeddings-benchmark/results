@@ -1,20 +1,66 @@
 {
   "dataset_revision": "69a62dd171e24a133d193073e73fda4dbb823266",
   "task_name": "CIFAR10ZeroShot",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.9167,
+        "accuracy": 0.9169,
+        "f1": 0.916971,
+        "f1_weighted": 0.916971,
+        "precision": 0.918794,
+        "precision_weighted": 0.918794,
+        "recall": 0.9169,
+        "recall_weighted": 0.9169,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.9169,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 633.7100808269997,
   "kg_co2_emissions": null,
-  "date": 1795258123.53
+  "date": 1796954902.937139,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.1590003497258294e-06,
+      "end": 0.3282171959999687,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.3282270800000333,
+      "end": 0.32966514200006714,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.33216625300019587,
+      "end": 0.4858418829999209,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 0.4873244580003302,
+      "end": 628.8480546360001,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 628.848079117,
+      "end": 628.8548284389999,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

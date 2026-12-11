@@ -1,20 +1,82 @@
 {
   "dataset_revision": "e7a26af6f3ae46b30dde8737f02c07b1505bcc73",
   "task_name": "MedrxivClusteringP2P.v2",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.424849,
+        "v_measures": {
+          "Level 0": [
+            0.428921,
+            0.424709,
+            0.419937,
+            0.422472,
+            0.435146,
+            0.419048,
+            0.419916,
+            0.422912,
+            0.421556,
+            0.423604
+          ]
+        },
+        "v_measure": 0.423822,
+        "v_measure_std": 0.004647,
+        "ami_scores": {
+          "Level 0": [
+            0.415406,
+            0.411105,
+            0.406263,
+            0.40893,
+            0.421838,
+            0.405502,
+            0.406302,
+            0.409356,
+            0.408219,
+            0.410109
+          ]
+        },
+        "ami": 0.410303,
+        "ami_std": 0.004715,
+        "main_score": 0.423822,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 21.298716334160417,
   "kg_co2_emissions": null,
-  "date": 1795182837.816
+  "date": 1796955132.864609,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.0801394283771515e-06,
+      "end": 0.007457396015524864,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.007463076151907444,
+      "end": 2.5906222541816533,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 2.5950237424112856,
+      "end": 11.186362026259303,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 11.212175847962499,
+      "end": 21.290358463302255,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

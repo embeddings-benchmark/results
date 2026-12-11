@@ -1,20 +1,82 @@
 {
   "dataset_revision": "f5dbc242e11dd8e24def4c4268607a49e02946dc",
   "task_name": "BiorxivClusteringP2P.v2",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.465756,
+        "v_measures": {
+          "Level 0": [
+            0.470424,
+            0.465225,
+            0.455237,
+            0.459637,
+            0.473805,
+            0.46652,
+            0.476413,
+            0.456201,
+            0.48394,
+            0.460796
+          ]
+        },
+        "v_measure": 0.46682,
+        "v_measure_std": 0.008856,
+        "ami_scores": {
+          "Level 0": [
+            0.467237,
+            0.462045,
+            0.451986,
+            0.45636,
+            0.470696,
+            0.463308,
+            0.473247,
+            0.452979,
+            0.480798,
+            0.457593
+          ]
+        },
+        "ami": 0.463625,
+        "ami_std": 0.008894,
+        "main_score": 0.46682,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 23.559253667000007,
   "kg_co2_emissions": null,
-  "date": 1795182837.816
+  "date": 1796952630.376768,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.552999934683612e-06,
+      "end": 2.656451674999971,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 2.6564623870000332,
+      "end": 2.6564744270000347,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 2.6643822920000275,
+      "end": 19.211330783999983,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 19.307183699999996,
+      "end": 23.550138404999984,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
