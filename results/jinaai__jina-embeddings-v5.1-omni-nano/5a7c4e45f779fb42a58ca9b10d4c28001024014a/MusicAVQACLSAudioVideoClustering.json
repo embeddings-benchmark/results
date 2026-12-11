@@ -1,20 +1,82 @@
 {
   "dataset_revision": "29f50ae80ad4e8c1cfdbc0148aefe6fe050833dd",
   "task_name": "MusicAVQACLSAudioVideoClustering",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.464029,
+        "v_measures": {
+          "Level 0": [
+            0.461405,
+            0.451447,
+            0.453915,
+            0.473468,
+            0.466447,
+            0.464915,
+            0.462492,
+            0.470608,
+            0.460646,
+            0.454405
+          ]
+        },
+        "v_measure": 0.461975,
+        "v_measure_std": 0.006861,
+        "ami_scores": {
+          "Level 0": [
+            0.458885,
+            0.448916,
+            0.451365,
+            0.471045,
+            0.463965,
+            0.462439,
+            0.46,
+            0.468158,
+            0.458139,
+            0.451879
+          ]
+        },
+        "ami": 0.459479,
+        "ami_std": 0.006896,
+        "main_score": 0.461975,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 4649.330967532001,
   "kg_co2_emissions": null,
-  "date": 1795139304.288
+  "date": 1796970537.244926,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 1.5633999964848044e-05,
+      "end": 186.744450132,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 186.74446792599997,
+      "end": 186.751981559,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 186.76033054199996,
+      "end": 4646.814533684001,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 4646.8412649130005,
+      "end": 4649.32141305,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
