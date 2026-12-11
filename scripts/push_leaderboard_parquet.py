@@ -1,15 +1,19 @@
 #!/usr/bin/env python
-"""Build the leaderboard dataset from all results and push it to the Hub.
+"""Build the leaderboard dataset from all results and push it to the Hugging Face Hub.
 
-Memory is the bottleneck here: converting everything in one go (pandas -> polars ->
-datasets) holds several copies of ~8M rows in RAM on top of the loaded results and
-used to get the runner OOM-killed. Instead the results are converted in small chunks,
-each chunk is written to a parquet shard on disk and released, and the Hub dataset is
-built memory-mapped from those shards.
+This used to call ``BenchmarkResults._to_dataset()``, which goes
+python lists -> pandas -> polars -> ``Dataset.from_polars`` for ~8M rows. Together with the
+loaded results this needed more than the ~14 GB of a GitHub runner, so the runner got
+OOM-killed and the job hung for 50 minutes.
+
+Here the rows are built directly as compact polars frames (one per model, categorical
+columns) while the loaded results are released model by model. The frame is then written to
+parquet and loaded memory-mapped, so nothing is expanded to full strings in RAM.
 """
 from __future__ import annotations
 
 import gc
+import json
 import logging
 import resource
 import tempfile
@@ -17,8 +21,15 @@ from pathlib import Path
 
 import polars as pl
 from datasets import load_dataset
+from mteb.benchmarks._create_table import _training_datasets_cached
 from mteb.cache import LoadExperimentEnum, ResultCache
+from mteb.get_tasks import _TASKS_REGISTRY
+from mteb.models.model_implementations import MODEL_REGISTRY
 from mteb.results import BenchmarkResults
+from mteb.results.benchmark_results import (
+    _has_meaningful_value,
+    _serialize_experiment_kwargs_to_name,
+)
 
 logging.basicConfig(
     level=logging.INFO,
@@ -27,87 +38,110 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 DEFAULT_REPO_ID = "mteb/results"
-MODELS_PER_CHUNK = 25
+
+_CAT = pl.Categorical
+SCHEMA = {
+    "model_name": _CAT,
+    "model_revision": _CAT,
+    "task_name": _CAT,
+    "split": _CAT,
+    "language": pl.List(pl.String),
+    "subset": _CAT,
+    "score": pl.Float64,
+    # free-form experiment kwargs, kept as an opaque JSON string
+    "experiments": _CAT,
+    "_experiment_id": _CAT,
+    "is_public": pl.Boolean,
+    "trained_on": pl.Boolean,
+}
 
 
 def _peak_rss_mib() -> float:
     return resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 1024
 
 
-def _write_shards(all_results: BenchmarkResults, out_dir: Path) -> int:
-    """Convert results chunk by chunk to parquet shards, freeing models as we go."""
+def _experiment_kwargs(model_result) -> dict | None:
+    """Experiment kwargs of a model (same logic as ``BenchmarkResults._build_pre_agg_df``)."""
+    meta = model_result.model_meta
+    if meta is None or not meta.experiment_kwargs:
+        return None
+    # Historical model_meta.json may predate the meaningful-value filter
+    exp_kwargs = {
+        k: v for k, v in meta.experiment_kwargs.items() if _has_meaningful_value(v)
+    } or None
+    if not exp_kwargs:
+        return None
+    default_meta = MODEL_REGISTRY.get(model_result.model_name)
+    for field, value in (
+        ("model_type", meta.model_type),
+        ("embed_dim", meta.embed_dim),
+        ("output_dtypes", meta.output_dtypes),
+    ):
+        default_value = getattr(default_meta, field) if default_meta is not None else None
+        if value != default_value and _has_meaningful_value(value):
+            exp_kwargs[field] = value
+    return exp_kwargs
+
+
+def build_leaderboard_frame(all_results: BenchmarkResults) -> pl.DataFrame:
+    """One row per model/task/split/subset. Consumes (empties) ``all_results``."""
     model_results = all_results.model_results
-    # Pop from the back so that the loaded results are released while converting.
-    model_results.reverse()
-    n_shards = 0
+    model_results.reverse()  # pop() below releases models in the original order
+    is_public: dict[str, bool] = {}
+    frames = []
     while model_results:
-        chunk = [
-            model_results.pop() for _ in range(min(MODELS_PER_CHUNK, len(model_results)))
-        ]
-        # model_construct skips pydantic validation (which would copy the models)
-        df = BenchmarkResults.model_construct(model_results=chunk)._build_pre_agg_df(
-            include_model_revision=True
+        model_result = model_results.pop()
+        model_name = model_result.model_name
+        exp_kwargs = _experiment_kwargs(model_result)
+        experiments = (
+            json.dumps(exp_kwargs, sort_keys=True, default=str) if exp_kwargs else None
         )
-        del chunk
-        if df is not None and not df.empty:
-            # string columns (not categoricals) so all shards share one schema
-            pl_df = pl.from_pandas(df).with_columns(pl.col(pl.Categorical).cast(pl.String))
-            pl_df.write_parquet(out_dir / f"shard-{n_shards:05d}.parquet")
-            n_shards += 1
-            del pl_df
-        del df
-        gc.collect()
-        logger.info(
-            "Wrote shard %d, %d models left (peak RSS %.0f MiB)",
-            n_shards,
-            len(model_results),
-            _peak_rss_mib(),
+        experiment_id = (
+            model_result.experiment_name
+            or _serialize_experiment_kwargs_to_name(exp_kwargs)
+            or ""
         )
-    return n_shards
+        trained_on_tasks = _training_datasets_cached(model_name) or frozenset()
 
-
-def _unify_shard_schemas(shard_dir: Path) -> None:
-    """Rewrite shards so that all of them share one schema.
-
-    ``experiments`` holds the experiment kwargs of a model, whose keys differ between
-    models. Polars infers a struct per chunk (or null/string if no model in the chunk has
-    experiments), so the shard schemas have to be merged into the union struct.
-    """
-    shards = sorted(shard_dir.glob("*.parquet"))
-
-    def _empty(schema: pl.Schema) -> pl.DataFrame:
-        # an all-null column is written as String; Null merges into any other dtype
-        return pl.DataFrame(
-            schema={
-                name: pl.Null if name == "experiments" and dtype == pl.String else dtype
-                for name, dtype in schema.items()
-            }
-        )
-
-    try:
-        unified = pl.concat(
-            [_empty(pl.read_parquet_schema(f)) for f in shards], how="diagonal_relaxed"
-        )
-    except pl.exceptions.PolarsError as e:
-        # experiment kwargs are free-form dicts: the same key may have different types
-        # in different models, which can't be merged into one struct
-        logger.warning("Can't merge experiments structs (%s); storing them as JSON", e)
-        for f in shards:
-            df = pl.read_parquet(f)
-            if df.schema["experiments"] != pl.String:
-                df = df.with_columns(pl.col("experiments").struct.json_encode())
-            df.write_parquet(f)
-        return
-    if unified.schema["experiments"] == pl.Null:
-        unified = unified.with_columns(pl.col("experiments").cast(pl.String))
-    logger.info("Unified experiments dtype: %s", unified.schema["experiments"])
-    for f in shards:
-        df = pl.read_parquet(f)
-        if df.schema["experiments"] == pl.String and unified.schema["experiments"] != pl.String:
-            df = df.with_columns(pl.col("experiments").cast(pl.Null))
-        df = pl.concat([unified, df], how="diagonal_relaxed").select(unified.columns)
-        df.write_parquet(f)
-        del df
+        cols: dict[str, list] = {
+            k: [] for k in ("task_name", "split", "language", "subset", "score")
+        }
+        public: list[bool] = []
+        trained: list[bool] = []
+        for task_result in model_result.task_results:
+            task_name = task_result.task_name
+            if task_name not in is_public:
+                task = _TASKS_REGISTRY.get(task_name)
+                is_public[task_name] = task.metadata.is_public if task else True
+            for split, scores_list in task_result.scores.items():
+                for item in scores_list:
+                    cols["task_name"].append(task_name)
+                    cols["split"].append(split)
+                    cols["language"].append(item.get("languages", ["Unknown"]))
+                    cols["subset"].append(item.get("hf_subset", "default"))
+                    cols["score"].append(item.get("main_score", None))
+                    public.append(is_public[task_name])
+                    trained.append(task_name in trained_on_tasks)
+        n = len(public)
+        if n:
+            frames.append(
+                pl.DataFrame(
+                    {
+                        "model_name": [model_name] * n,
+                        "model_revision": [model_result.model_revision] * n,
+                        **cols,
+                        "experiments": [experiments] * n,
+                        "_experiment_id": [experiment_id] * n,
+                        "is_public": public,
+                        "trained_on": trained,
+                    },
+                    schema=SCHEMA,
+                )
+            )
+        del model_result
+    if not frames:
+        raise RuntimeError("No results found to push")
+    return pl.concat(frames)
 
 
 def main():
@@ -125,21 +159,25 @@ def main():
     )
     logger.info("Finished loading results (peak RSS %.0f MiB)", _peak_rss_mib())
 
-    with tempfile.TemporaryDirectory() as tmp:
-        shard_dir = Path(tmp)
-        n_shards = _write_shards(all_results, shard_dir)
-        del all_results
-        if n_shards == 0:
-            raise RuntimeError("No results found to push")
-        _unify_shard_schemas(shard_dir)
+    df = build_leaderboard_frame(all_results)
+    del all_results
+    gc.collect()
+    logger.info("Built %d rows (peak RSS %.0f MiB)", len(df), _peak_rss_mib())
 
+    with tempfile.TemporaryDirectory() as tmp:
+        path = Path(tmp) / "leaderboard.parquet"
+        df.write_parquet(path)
+        del df
+        gc.collect()
         ds = load_dataset(
-            "parquet",
-            data_files=str(shard_dir / "*.parquet"),
-            split="train",
-            cache_dir=str(shard_dir / "cache"),
+            "parquet", data_files=str(path), split="train", cache_dir=str(Path(tmp) / "cache")
         )
-        logger.info("Built %d rows. Starting upload to %s", len(ds), DEFAULT_REPO_ID)
+        logger.info(
+            "Starting upload of %d rows to %s (peak RSS %.0f MiB)",
+            len(ds),
+            DEFAULT_REPO_ID,
+            _peak_rss_mib(),
+        )
         ds.push_to_hub(DEFAULT_REPO_ID)
 
 
