@@ -1,20 +1,54 @@
 {
   "dataset_revision": "6ee8458695d029cc225d046deb33342dfca9d4ce",
   "task_name": "ImageNet10Clustering",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.937395,
+        "v_measure": 0.936908,
+        "nmi": 0.936908,
+        "ari": 0.858044,
+        "cluster_accuracy": 0.850615,
+        "main_score": 0.936908,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 889.2741830945015,
   "kg_co2_emissions": null,
-  "date": 1795322072.241
+  "date": 1796995494.684184,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.869885742664337e-06,
+      "end": 0.052903035655617714,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.052910605911165476,
+      "end": 0.052914266008883715,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 0.05517627066001296,
+      "end": 888.5842944597825,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 888.5846318956465,
+      "end": 888.9034957648255,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

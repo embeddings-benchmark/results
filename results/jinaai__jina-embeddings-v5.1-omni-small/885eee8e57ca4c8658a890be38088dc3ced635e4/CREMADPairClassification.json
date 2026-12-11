@@ -1,20 +1,87 @@
 {
   "dataset_revision": "20701cbd51bf282719674c9f38ec91e698b62e48",
   "task_name": "CREMADPairClassification",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.562162,
+        "similarity_accuracy": 0.553985,
+        "similarity_f1": 0.666786,
+        "similarity_precision": 0.500135,
+        "similarity_recall": 1.0,
+        "similarity_ap": 0.554537,
+        "cosine_accuracy": 0.553985,
+        "cosine_f1": 0.666786,
+        "cosine_precision": 0.500135,
+        "cosine_recall": 1.0,
+        "cosine_ap": 0.554537,
+        "manhattan_accuracy": 0.549138,
+        "manhattan_f1": 0.666787,
+        "manhattan_precision": 0.501015,
+        "manhattan_recall": 0.9965,
+        "manhattan_ap": 0.55417,
+        "euclidean_accuracy": 0.553581,
+        "euclidean_f1": 0.666846,
+        "euclidean_precision": 0.500202,
+        "euclidean_recall": 1.0,
+        "euclidean_ap": 0.554412,
+        "dot_accuracy": 0.554793,
+        "dot_f1": 0.666786,
+        "dot_precision": 0.500135,
+        "dot_recall": 1.0,
+        "dot_ap": 0.554501,
+        "max_accuracy": 0.554793,
+        "max_f1": 0.666846,
+        "max_precision": 0.501015,
+        "max_recall": 1.0,
+        "max_ap": 0.554537,
+        "main_score": 0.554537,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 1291.8674524449743,
   "kg_co2_emissions": null,
-  "date": 1795184266.144
+  "date": 1796997148.816672,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 8.33999365568161e-06,
+      "end": 0.03245012601837516,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.03246312588453293,
+      "end": 0.032464475836604834,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.0349754448980093,
+      "end": 652.1608112747781,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 652.1609193370678,
+      "end": 1291.668545850087,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 1291.6685734400526,
+      "end": 1291.7504746490158,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
