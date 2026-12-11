@@ -1,0 +1,55 @@
+{
+    "loader_kwargs": {},
+    "name": "ThakiCloud/SKILLRET-Edge-109M",
+    "revision": "e5a2bee6f8dde4ca8840dae2d26f94859947077a",
+    "release_date": "2026-09-11",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 109482240,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 23440896,
+    "memory_usage_mb": 418.0,
+    "max_tokens": 256.0,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": "https://huggingface.co/datasets/ThakiCloud/SKILLRET",
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/ThakiCloud/SKILLRET-Edge-109M",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "NQ",
+        "FEVER-NL",
+        "FEVER",
+        "HotpotQA-NL",
+        "NQ-NL",
+        "HotpotQAHardNegatives",
+        "NQ-PL",
+        "FEVERHardNegatives",
+        "NQHardNegatives",
+        "HotpotQA-PL",
+        "HotpotQA"
+    ],
+    "adapted_from": "Snowflake/snowflake-arctic-embed-m",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@article{han2026ptqembedders,\n  title   = {Where Post-Training Quantization Breaks Text Embedders: A Measured Map Across Four Embedder Families},\n  author  = {Han, Hyojung},\n  journal = {arXiv preprint arXiv:2609.16391},\n  year    = {2026}\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
