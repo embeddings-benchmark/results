@@ -1,20 +1,82 @@
 {
   "dataset_revision": "6c0bf58845b1acccefc450b131c304378c1e38d5",
   "task_name": "MELDEmotionAudioVideoClustering",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.011878,
+        "v_measures": {
+          "Level 0": [
+            0.010724,
+            0.013383,
+            0.018719,
+            0.01154,
+            0.009872,
+            0.012759,
+            0.013254,
+            0.018892,
+            0.009983,
+            0.011809
+          ]
+        },
+        "v_measure": 0.013094,
+        "v_measure_std": 0.003086,
+        "ami_scores": {
+          "Level 0": [
+            0.010265,
+            0.01292,
+            0.01825,
+            0.01107,
+            0.009395,
+            0.012278,
+            0.012776,
+            0.018392,
+            0.009486,
+            0.011321
+          ]
+        },
+        "ami": 0.012615,
+        "ami_std": 0.003084,
+        "main_score": 0.013094,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 1079.6563848797232,
   "kg_co2_emissions": null,
-  "date": 1795221736.225
+  "date": 1797000732.613074,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 8.089933544397354e-06,
+      "end": 0.025921623688191175,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.02593135368078947,
+      "end": 29.029243762604892,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 29.031702670734376,
+      "end": 1078.0098431808874,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 1078.0375267625786,
+      "end": 1079.6480122287758,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
