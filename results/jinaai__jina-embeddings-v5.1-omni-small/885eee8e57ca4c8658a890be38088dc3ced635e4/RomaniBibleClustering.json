@@ -1,20 +1,100 @@
 {
-  "dataset_revision": "97fae0e80a8d275bc685dcb3da08972af542ad6e",
+  "dataset_revision": "53db5afec1fe573b334cb6f1c8ee64a0849b3ce5",
   "task_name": "RomaniBibleClustering",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.409202,
+        "v_measure": 0.413475,
+        "v_measure_std": 0.011758,
+        "v_measures": [
+          0.408048,
+          0.43379,
+          0.406126,
+          0.405936
+        ],
+        "main_score": 0.413475,
         "hf_subset": "default",
         "languages": [
           "rom-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 30.304140738000115,
   "kg_co2_emissions": null,
-  "date": 1795300463.689
+  "date": 1796983423.600601,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.007999900248251e-06,
+      "end": 2.529560720999825,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 2.529571419999911,
+      "end": 2.529573214000038,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 2.5814487650000046,
+      "end": 9.191604568999992,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 9.191857340999832,
+      "end": 9.491063090999887,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding",
+      "start": 9.549851570999863,
+      "end": 16.36661292199983,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 16.366884823999953,
+      "end": 16.61509084599993,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding",
+      "start": 16.674151362999964,
+      "end": 23.253005049999956,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 23.253219811999998,
+      "end": 23.488769431000037,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding",
+      "start": 23.547645557999886,
+      "end": 30.01716321799995,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 30.017377963999934,
+      "end": 30.284926366000036,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

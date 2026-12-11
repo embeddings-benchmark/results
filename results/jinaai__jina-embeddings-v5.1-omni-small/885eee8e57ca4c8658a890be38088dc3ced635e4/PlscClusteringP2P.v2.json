@@ -1,20 +1,82 @@
 {
-  "dataset_revision": "8436dd4c05222778013d6642ee2f3fa1722bca9b",
+  "dataset_revision": "82128bcad8e4713bcaf0449ed7e02109aa00ca0c",
   "task_name": "PlscClusteringP2P.v2",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.790839,
+        "v_measures": {
+          "Level 0": [
+            0.71637,
+            0.749139,
+            0.743835,
+            0.748479,
+            0.750474,
+            0.736825,
+            0.764786,
+            0.736427,
+            0.735358,
+            0.745035
+          ]
+        },
+        "v_measure": 0.742673,
+        "v_measure_std": 0.012045,
+        "ami_scores": {
+          "Level 0": [
+            0.713635,
+            0.746729,
+            0.741379,
+            0.746048,
+            0.748097,
+            0.73433,
+            0.762507,
+            0.733891,
+            0.732803,
+            0.742571
+          ]
+        },
+        "ami": 0.740199,
+        "ami_std": 0.012159,
+        "main_score": 0.742673,
         "hf_subset": "default",
         "languages": [
           "pol-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 4.257571951951832,
   "kg_co2_emissions": null,
-  "date": 1795300463.689
+  "date": 1796981611.033565,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 8.01030546426773e-06,
+      "end": 0.006606653332710266,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.006614493206143379,
+      "end": 0.006615843158215284,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 0.008590094279497862,
+      "end": 1.1557036261074245,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 1.1575917261652648,
+      "end": 4.25121552310884,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

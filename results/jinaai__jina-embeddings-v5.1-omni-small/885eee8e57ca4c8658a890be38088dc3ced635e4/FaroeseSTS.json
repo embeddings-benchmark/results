@@ -1,20 +1,65 @@
 {
-  "dataset_revision": "8cb36efa69428b3dc290e1125995a999963163c5",
+  "dataset_revision": "06d4ff0e5366136f3bdce1307b7d220674c45a13",
   "task_name": "FaroeseSTS",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "train": [
       {
-        "main_score": 0.788071,
+        "pearson": 0.784427,
+        "spearman": 0.788334,
+        "cosine_pearson": 0.784427,
+        "cosine_spearman": 0.788334,
+        "manhattan_pearson": 0.791026,
+        "manhattan_spearman": 0.788736,
+        "euclidean_pearson": 0.790752,
+        "euclidean_spearman": 0.788424,
+        "main_score": 0.788334,
         "hf_subset": "default",
         "languages": [
           "fao-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 11.879232063000018,
   "kg_co2_emissions": null,
-  "date": 1795300463.689
+  "date": 1796983491.186979,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.542999926750781e-06,
+      "end": 2.327916549000065,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 2.327927976999945,
+      "end": 2.3279297470000984,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 2.339339420999977,
+      "end": 7.065570006000144,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 7.065588176000119,
+      "end": 11.85379165900008,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 11.85380816299994,
+      "end": 11.863079331000108,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

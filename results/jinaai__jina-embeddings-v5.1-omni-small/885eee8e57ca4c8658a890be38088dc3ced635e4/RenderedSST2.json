@@ -1,20 +1,66 @@
 {
   "dataset_revision": "c10537bc389e9741a27f7b14767bd42f2b77476b",
   "task_name": "RenderedSST2",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.730368,
+        "accuracy": 0.732015,
+        "f1": 0.730399,
+        "f1_weighted": 0.730365,
+        "precision": 0.737973,
+        "precision_weighted": 0.738036,
+        "recall": 0.732145,
+        "recall_weighted": 0.732015,
+        "ap": 0.589466,
+        "ap_weighted": 0.589466,
+        "main_score": 0.732015,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 124.4664609679021,
   "kg_co2_emissions": null,
-  "date": 1795322072.241
+  "date": 1796984184.908595,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 8.689705282449722e-06,
+      "end": 0.06511012883856893,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.06512227887287736,
+      "end": 0.06559001561254263,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.06871655490249395,
+      "end": 0.5568350539542735,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 0.5577108976431191,
+      "end": 123.73740588361397,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 123.73743991367519,
+      "end": 123.73975919978693,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

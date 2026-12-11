@@ -1,20 +1,158 @@
 {
   "dataset_revision": "df976877feae05654b0fcd8b394baff731b00652",
   "task_name": "OxfordFlowersClassification",
-  "mteb_version": "2.24.6",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "main_score": 0.982157,
+        "scores_per_experiment": [
+          {
+            "accuracy": 0.983333,
+            "f1": 0.982897,
+            "f1_weighted": 0.983216,
+            "precision": 0.985138,
+            "precision_weighted": 0.985363,
+            "recall": 0.982987,
+            "recall_weighted": 0.983333,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.981373,
+            "f1": 0.980563,
+            "f1_weighted": 0.980771,
+            "precision": 0.983809,
+            "precision_weighted": 0.983856,
+            "recall": 0.981026,
+            "recall_weighted": 0.981373,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.980392,
+            "f1": 0.978943,
+            "f1_weighted": 0.979091,
+            "precision": 0.983854,
+            "precision_weighted": 0.983817,
+            "recall": 0.980046,
+            "recall_weighted": 0.980392,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.981373,
+            "f1": 0.98067,
+            "f1_weighted": 0.980831,
+            "precision": 0.983809,
+            "precision_weighted": 0.983856,
+            "recall": 0.981115,
+            "recall_weighted": 0.981373,
+            "ap": null,
+            "ap_weighted": null
+          },
+          {
+            "accuracy": 0.982353,
+            "f1": 0.981963,
+            "f1_weighted": 0.982235,
+            "precision": 0.984246,
+            "precision_weighted": 0.984471,
+            "recall": 0.982095,
+            "recall_weighted": 0.982353,
+            "ap": null,
+            "ap_weighted": null
+          }
+        ],
+        "accuracy": 0.981765,
+        "f1": 0.981007,
+        "f1_weighted": 0.981229,
+        "precision": 0.984171,
+        "precision_weighted": 0.984273,
+        "recall": 0.981454,
+        "recall_weighted": 0.981765,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.981765,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.24.6"
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": null,
+  "evaluation_time": 806.0105733229998,
   "kg_co2_emissions": null,
-  "date": 1795322072.241
+  "date": 1796981828.137293,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 7.3850001172104385e-06,
+      "end": 7.232226945000093,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 7.232238941000105,
+      "end": 7.232241653000074,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 13.560167844000262,
+      "end": 657.6724137270003,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 657.6733219470002,
+      "end": 797.2729912230002,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (0/5)",
+      "start": 797.2752030760003,
+      "end": 798.792333115,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (1/5)",
+      "start": 798.7946007310002,
+      "end": 800.4218159670004,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (2/5)",
+      "start": 800.4240427100003,
+      "end": 802.0507878950002,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (3/5)",
+      "start": 802.0530298220001,
+      "end": 803.728112838,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (4/5)",
+      "start": 803.7303550730003,
+      "end": 806.0016688710002,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 797.273028868,
+      "end": 806.0016764030001,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
