@@ -1,21 +1,66 @@
 {
   "dataset_revision": "557b480fae8d69247be74d9503b378a09425096f",
   "task_name": "OxfordPetsZeroShot",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
-        "accuracy": 0.174162,
-        "main_score": 0.174162,
+        "accuracy": 0.173072,
+        "f1": 0.1372,
+        "f1_weighted": 0.138205,
+        "precision": 0.169055,
+        "precision_weighted": 0.170043,
+        "recall": 0.17174,
+        "recall_weighted": 0.173072,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.173072,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 227.99839758872986,
+  "evaluation_time": 180.95741171203554,
   "kg_co2_emissions": null,
-  "date": 1778830376.120849
+  "date": 1793739865.100131,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.703877493739128e-06,
+      "end": 1.079976076958701,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.0799847799353302,
+      "end": 1.0802883880678564,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 1.087308740010485,
+      "end": 1.7338489789981395,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 1.734380547888577,
+      "end": 180.1479437199887,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 180.14800275792368,
+      "end": 180.14994264091365,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

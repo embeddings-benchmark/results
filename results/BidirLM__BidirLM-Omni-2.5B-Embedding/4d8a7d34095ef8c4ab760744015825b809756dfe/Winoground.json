@@ -1,22 +1,46 @@
 {
   "dataset_revision": "b400e173549071916ad1b3d449293bc8d8b4b763",
   "task_name": "Winoground",
-  "mteb_version": "2.12.16",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
-        "image_acc": 0.135,
-        "text_acc": 0.3375,
+        "image_acc": 0.1325,
+        "text_acc": 0.345,
         "accuracy": 0.095,
         "main_score": 0.095,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 164.21694231033325,
+  "evaluation_time": 121.56616036499327,
   "kg_co2_emissions": null,
-  "date": 1776184280.400112
+  "date": 1793883793.907254,
+  "evaluation_phases": [
+    {
+      "name": "Encoding texts",
+      "start": 3.8080033846199512e-06,
+      "end": 1.2387319249974098,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding images",
+      "start": 1.239977010001894,
+      "end": 106.87480577800306,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 106.87548345599498,
+      "end": 106.89076114600175,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

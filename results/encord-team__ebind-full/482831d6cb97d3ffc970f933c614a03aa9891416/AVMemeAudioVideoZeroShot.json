@@ -1,11 +1,19 @@
 {
   "dataset_revision": "7070d1979d9a4943dd49b2e72858eb1e54f6bd5b",
   "task_name": "AVMemeAudioVideoZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "accuracy": 0.26,
+        "f1": 0.202715,
+        "f1_weighted": 0.259897,
+        "precision": 0.224184,
+        "precision_weighted": 0.312455,
+        "recall": 0.253538,
+        "recall_weighted": 0.26,
+        "ap": null,
+        "ap_weighted": null,
         "main_score": 0.26,
         "hf_subset": "default",
         "languages": [
@@ -26,11 +34,34 @@
           "tel-Telu",
           "zho-Hans"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 583.9028618335724,
+  "evaluation_time": 66.7565421781037,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793755130.291618,
+  "evaluation_phases": [
+    {
+      "name": "Encoding labels",
+      "start": 8.03195871412754e-06,
+      "end": 0.1868000680115074,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 0.1868882249109447,
+      "end": 61.61166774504818,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 61.611690271878615,
+      "end": 66.14061987306923,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

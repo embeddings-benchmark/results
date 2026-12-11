@@ -1,32 +1,34 @@
 {
-  "dataset_revision": "d48254fbdb51af1ae7f20831aab0bccf0b70a19c",
+  "dataset_revision": "77d807ea44797c4663a3e0aca353d630c62d85cf",
   "task_name": "NollySentiBitextMining",
-  "mteb_version": "2.3.11",
+  "mteb_version": "2.26.32",
   "scores": {
     "train": [
       {
-        "precision": 0.209724,
+        "precision": 0.209572,
         "recall": 0.265854,
-        "f1": 0.221809,
+        "f1": 0.221687,
         "accuracy": 0.265854,
-        "main_score": 0.221809,
+        "main_score": 0.221687,
         "hf_subset": "en-ha",
         "languages": [
           "eng-Latn",
           "hau-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       },
       {
-        "precision": 0.182827,
+        "precision": 0.184276,
         "recall": 0.217073,
-        "f1": 0.191856,
+        "f1": 0.192959,
         "accuracy": 0.217073,
-        "main_score": 0.191856,
+        "main_score": 0.192959,
         "hf_subset": "en-ig",
         "languages": [
           "eng-Latn",
           "ibo-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       },
       {
         "precision": 0.884756,
@@ -38,22 +40,111 @@
         "languages": [
           "eng-Latn",
           "pcm-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       },
       {
-        "precision": 0.167622,
-        "recall": 0.202439,
-        "f1": 0.17577,
-        "accuracy": 0.202439,
-        "main_score": 0.17577,
+        "precision": 0.167892,
+        "recall": 0.2,
+        "f1": 0.175238,
+        "accuracy": 0.2,
+        "main_score": 0.175238,
         "hf_subset": "en-yo",
         "languages": [
           "eng-Latn",
           "yor-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 3.7956321239471436,
-  "kg_co2_emissions": null
+  "evaluation_time": 10.035180003993446,
+  "kg_co2_emissions": null,
+  "date": 1793924685.346086,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 1.887994585558772e-06,
+      "end": 1.2886017959972378,
+      "split": "train",
+      "subset": "en-ha"
+    },
+    {
+      "name": "Encoding",
+      "start": 1.3061808179918444,
+      "end": 2.6478987720038276,
+      "split": "train",
+      "subset": "en-ha"
+    },
+    {
+      "name": "Scoring",
+      "start": 2.648327528993832,
+      "end": 2.6524209560011514,
+      "split": "train",
+      "subset": "en-ha"
+    },
+    {
+      "name": "Encoding",
+      "start": 2.6868867939920165,
+      "end": 3.7386512599914568,
+      "split": "train",
+      "subset": "en-ig"
+    },
+    {
+      "name": "Encoding",
+      "start": 3.756252873004996,
+      "end": 5.0658068180055125,
+      "split": "train",
+      "subset": "en-ig"
+    },
+    {
+      "name": "Scoring",
+      "start": 5.066160888003651,
+      "end": 5.070021234001615,
+      "split": "train",
+      "subset": "en-ig"
+    },
+    {
+      "name": "Encoding",
+      "start": 5.103022854003939,
+      "end": 6.156876385997748,
+      "split": "train",
+      "subset": "en-pcm"
+    },
+    {
+      "name": "Encoding",
+      "start": 6.1734858010022435,
+      "end": 7.42734490300063,
+      "split": "train",
+      "subset": "en-pcm"
+    },
+    {
+      "name": "Scoring",
+      "start": 7.427713341996423,
+      "end": 7.431386012001894,
+      "split": "train",
+      "subset": "en-pcm"
+    },
+    {
+      "name": "Encoding",
+      "start": 7.466868493997026,
+      "end": 8.491465714003425,
+      "split": "train",
+      "subset": "en-yo"
+    },
+    {
+      "name": "Encoding",
+      "start": 8.509193019999657,
+      "end": 9.925967286995729,
+      "split": "train",
+      "subset": "en-yo"
+    },
+    {
+      "name": "Scoring",
+      "start": 9.926352459995542,
+      "end": 9.930137383998954,
+      "split": "train",
+      "subset": "en-yo"
+    }
+  ]
 }

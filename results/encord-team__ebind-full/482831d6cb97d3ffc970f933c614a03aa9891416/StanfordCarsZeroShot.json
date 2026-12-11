@@ -1,21 +1,66 @@
 {
   "dataset_revision": "09ffe9bc7864d3f1e851529e5c4b7e05601a04fb",
   "task_name": "StanfordCarsZeroShot",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "accuracy": 0.932844,
+        "f1": 0.929716,
+        "f1_weighted": 0.92998,
+        "precision": 0.940839,
+        "precision_weighted": 0.941553,
+        "recall": 0.933099,
+        "recall_weighted": 0.932844,
+        "ap": null,
+        "ap_weighted": null,
         "main_score": 0.932844,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 447.0272378921509,
+  "evaluation_time": 252.5310394000262,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793733554.154678,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.2480027079582214e-06,
+      "end": 1.1946527769323438,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.1946640410460532,
+      "end": 1.195193531922996,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 1.1981545460876077,
+      "end": 2.1969131459482014,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 2.1982788399327546,
+      "end": 250.73757476196624,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 250.73768288712017,
+      "end": 250.7928704970982,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

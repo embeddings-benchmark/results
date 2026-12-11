@@ -1,35 +1,82 @@
 {
   "dataset_revision": "c458e9bf4306d6380604462926a38c34861b4d3b",
   "task_name": "DiaBlaBitextMining",
-  "mteb_version": "2.3.11",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
-        "precision": 0.839079,
-        "recall": 0.87126,
-        "f1": 0.848277,
-        "accuracy": 0.87126,
-        "main_score": 0.848277,
+        "precision": 0.840328,
+        "recall": 0.871434,
+        "f1": 0.849283,
+        "accuracy": 0.871434,
+        "main_score": 0.849283,
         "hf_subset": "fr-en",
         "languages": [
           "fra-Latn",
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       },
       {
-        "precision": 0.839079,
-        "recall": 0.87126,
-        "f1": 0.848277,
-        "accuracy": 0.87126,
-        "main_score": 0.848277,
+        "precision": 0.840328,
+        "recall": 0.871434,
+        "f1": 0.849283,
+        "accuracy": 0.871434,
+        "main_score": 0.849283,
         "hf_subset": "en-fr",
         "languages": [
           "eng-Latn",
           "fra-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 26.699748039245605,
-  "kg_co2_emissions": null
+  "evaluation_time": 100.72247253201203,
+  "kg_co2_emissions": null,
+  "date": 1793755716.467066,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 2.2719905246049166e-06,
+      "end": 25.891581501986366,
+      "split": "test",
+      "subset": "fr-en"
+    },
+    {
+      "name": "Encoding",
+      "start": 26.07927092400496,
+      "end": 51.905923902988434,
+      "split": "test",
+      "subset": "fr-en"
+    },
+    {
+      "name": "Scoring",
+      "start": 51.90641857800074,
+      "end": 52.061267421988305,
+      "split": "test",
+      "subset": "fr-en"
+    },
+    {
+      "name": "Encoding",
+      "start": 52.3351674269943,
+      "end": 76.18360640498577,
+      "split": "test",
+      "subset": "en-fr"
+    },
+    {
+      "name": "Encoding",
+      "start": 76.3726737620018,
+      "end": 100.24154036398977,
+      "split": "test",
+      "subset": "en-fr"
+    },
+    {
+      "name": "Scoring",
+      "start": 100.24202022200916,
+      "end": 100.4004447349871,
+      "split": "test",
+      "subset": "en-fr"
+    }
+  ]
 }

@@ -1,21 +1,52 @@
 {
   "dataset_revision": "f6eb93b4e89456277a242583b5565b801bc1981d",
   "task_name": "AVEDatasetZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
-        "accuracy": 0.940299,
-        "main_score": 0.940299,
+        "accuracy": 0.937811,
+        "f1": 0.938722,
+        "f1_weighted": 0.938437,
+        "precision": 0.943879,
+        "precision_weighted": 0.944092,
+        "recall": 0.938468,
+        "recall_weighted": 0.937811,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.937811,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 368.21161794662476,
+  "evaluation_time": 113.65206071501598,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793755178.761754,
+  "evaluation_phases": [
+    {
+      "name": "Encoding labels",
+      "start": 5.312002031132579e-06,
+      "end": 0.2775196209840942,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 0.2775977309793234,
+      "end": 107.94270614397828,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 107.94272585600265,
+      "end": 113.24839179299306,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
