@@ -12,6 +12,7 @@ parquet and loaded memory-mapped, so nothing is expanded to full strings in RAM.
 """
 from __future__ import annotations
 
+import contextlib
 import gc
 import json
 import logging
@@ -20,12 +21,15 @@ import tempfile
 from pathlib import Path
 
 import polars as pl
+from packaging.version import Version
+from pydantic_core import from_json
 from datasets import load_dataset
 from mteb.benchmarks._create_table import _training_datasets_cached
 from mteb.cache import LoadExperimentEnum, ResultCache
 from mteb.get_tasks import _TASKS_REGISTRY
 from mteb.models.model_implementations import MODEL_REGISTRY
-from mteb.results import BenchmarkResults
+from mteb.results import BenchmarkResults, TaskResult
+from mteb.results.task_result import _parse_mteb_version_min
 from mteb.results.benchmark_results import (
     _has_meaningful_value,
     _serialize_experiment_kwargs_to_name,
@@ -54,6 +58,58 @@ SCHEMA = {
     "is_public": pl.Boolean,
     "trained_on": pl.Boolean,
 }
+
+
+_MIN_CURRENT_FORMAT = Version("1.11.0")
+
+
+@contextlib.contextmanager
+def fast_main_score_loading():
+    """Make ``load_results(only_main_score=True)`` much cheaper.
+
+    ``TaskResult.from_disk`` parses every file twice, validates all scores (including a
+    ``json.dumps`` per subset) and ``only_main_score()`` then throws almost all of it away
+    again. Here a file is parsed once and only ``hf_subset``/``main_score``/``languages``
+    are kept. Anything unusual (old formats, missing keys, validation errors) falls back to
+    the original implementation, so the result is the same as before.
+    """
+    original_from_disk = TaskResult.from_disk
+    original_only_main_score = TaskResult.only_main_score
+
+    def from_disk(path: Path, load_historic_data: bool = True) -> TaskResult:
+        try:
+            # pydantic's rust parser: ~1.7x faster than `json` and parses NaN/Infinity the same
+            data = from_json(Path(path).read_bytes())
+            min_version = _parse_mteb_version_min(data.get("mteb_version"))
+            if min_version is None or min_version < _MIN_CURRENT_FORMAT:
+                raise ValueError("not the current format")
+            data["scores"] = {
+                split: [
+                    {
+                        "hf_subset": item["hf_subset"],
+                        "main_score": item["main_score"],
+                        "languages": item["languages"],
+                    }
+                    for item in items
+                ]
+                for split, items in data["scores"].items()
+            }
+            # same as what `only_main_score()` does: no re-validation of data that was just
+            # parsed from JSON
+            return TaskResult.from_validated(
+                **{k: v for k, v in data.items() if k in TaskResult.model_fields}
+            )
+        except Exception:
+            return original_only_main_score(original_from_disk(path, load_historic_data))
+
+    TaskResult.from_disk = staticmethod(from_disk)
+    # results are already reduced to the main score when loaded
+    TaskResult.only_main_score = lambda self: self
+    try:
+        yield
+    finally:
+        TaskResult.from_disk = original_from_disk
+        TaskResult.only_main_score = original_only_main_score
 
 
 def _peak_rss_mib() -> float:
@@ -151,12 +207,13 @@ def main():
 
     cache = ResultCache(cache_path=results_dir)
     logger.info("Loading all results from %s", cache.cache_path)
-    all_results = cache.load_results(
-        require_model_meta=False,
-        include_remote=False,
-        only_main_score=True,
-        load_experiments=LoadExperimentEnum.MATCH_NAME,
-    )
+    with fast_main_score_loading():
+        all_results = cache.load_results(
+            require_model_meta=False,
+            include_remote=False,
+            only_main_score=True,
+            load_experiments=LoadExperimentEnum.MATCH_NAME,
+        )
     logger.info("Finished loading results (peak RSS %.0f MiB)", _peak_rss_mib())
 
     df = build_leaderboard_frame(all_results)
