@@ -66,6 +66,50 @@ def _write_shards(all_results: BenchmarkResults, out_dir: Path) -> int:
     return n_shards
 
 
+def _unify_shard_schemas(shard_dir: Path) -> None:
+    """Rewrite shards so that all of them share one schema.
+
+    ``experiments`` holds the experiment kwargs of a model, whose keys differ between
+    models. Polars infers a struct per chunk (or null/string if no model in the chunk has
+    experiments), so the shard schemas have to be merged into the union struct.
+    """
+    shards = sorted(shard_dir.glob("*.parquet"))
+
+    def _empty(schema: pl.Schema) -> pl.DataFrame:
+        # an all-null column is written as String; Null merges into any other dtype
+        return pl.DataFrame(
+            schema={
+                name: pl.Null if name == "experiments" and dtype == pl.String else dtype
+                for name, dtype in schema.items()
+            }
+        )
+
+    try:
+        unified = pl.concat(
+            [_empty(pl.read_parquet_schema(f)) for f in shards], how="diagonal_relaxed"
+        )
+    except pl.exceptions.PolarsError as e:
+        # experiment kwargs are free-form dicts: the same key may have different types
+        # in different models, which can't be merged into one struct
+        logger.warning("Can't merge experiments structs (%s); storing them as JSON", e)
+        for f in shards:
+            df = pl.read_parquet(f)
+            if df.schema["experiments"] != pl.String:
+                df = df.with_columns(pl.col("experiments").struct.json_encode())
+            df.write_parquet(f)
+        return
+    if unified.schema["experiments"] == pl.Null:
+        unified = unified.with_columns(pl.col("experiments").cast(pl.String))
+    logger.info("Unified experiments dtype: %s", unified.schema["experiments"])
+    for f in shards:
+        df = pl.read_parquet(f)
+        if df.schema["experiments"] == pl.String and unified.schema["experiments"] != pl.String:
+            df = df.with_columns(pl.col("experiments").cast(pl.Null))
+        df = pl.concat([unified, df], how="diagonal_relaxed").select(unified.columns)
+        df.write_parquet(f)
+        del df
+
+
 def main():
     results_dir = Path(Path(__file__).resolve().parent.parent).resolve()
     if not results_dir.is_dir():
@@ -87,6 +131,7 @@ def main():
         del all_results
         if n_shards == 0:
             raise RuntimeError("No results found to push")
+        _unify_shard_schemas(shard_dir)
 
         ds = load_dataset(
             "parquet",
