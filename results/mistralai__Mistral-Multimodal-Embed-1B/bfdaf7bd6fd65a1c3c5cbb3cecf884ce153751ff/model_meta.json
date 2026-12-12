@@ -1,0 +1,93 @@
+{
+    "loader_kwargs": {
+        "trust_remote_code": true,
+        "model_kwargs": {
+            "dtype": "bfloat16"
+        },
+        "num_frames": 16,
+        "device": "cuda"
+    },
+    "name": "mistralai/Mistral-Multimodal-Embed-1B",
+    "revision": "bfdaf7bd6fd65a1c3c5cbb3cecf884ce153751ff",
+    "release_date": "2026-11-30",
+    "languages": [
+        "ara-Arab",
+        "ben-Beng",
+        "ces-Latn",
+        "dan-Latn",
+        "deu-Latn",
+        "ell-Grek",
+        "eng-Latn",
+        "fas-Arab",
+        "fil-Latn",
+        "fin-Latn",
+        "fra-Latn",
+        "heb-Hebr",
+        "hin-Deva",
+        "hrv-Latn",
+        "hun-Latn",
+        "ind-Latn",
+        "ita-Latn",
+        "jpn-Jpan",
+        "kor-Hang",
+        "mri-Latn",
+        "nld-Latn",
+        "nor-Latn",
+        "pol-Latn",
+        "por-Latn",
+        "quz-Latn",
+        "ron-Latn",
+        "rus-Cyrl",
+        "spa-Latn",
+        "swa-Latn",
+        "swe-Latn",
+        "tel-Telu",
+        "tha-Thai",
+        "tur-Latn",
+        "ukr-Cyrl",
+        "vie-Latn",
+        "zho-Hans"
+    ],
+    "n_parameters": 1241620225,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 234881024,
+    "memory_usage_mb": 2368.0,
+    "max_tokens": null,
+    "embed_dim": 1024,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Transformers",
+        "Sentence Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text",
+        "image",
+        "video"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@misc{tomasini_clipstral_2026,\n  archiveprefix = {arXiv},\n  author = {Tomasini, Umberto and Baldassarre, Federico and Menneer, Rupert and Futeral, Matthieu and Somerville Roberts, Josselin and Andr{\\'e}, Matthieu and Thimonier, Hugo and Cha, Sean and Tep, Kilian and Gottlob, Emmanuel and Hodan, Tomas and Vaze, Sagar and others},\n  eprint = {2611.40240},\n  primaryclass = {cs.CV},\n  title = {Clipstral: Image, Video, and Multilingual Text Embedder},\n  url = {https://arxiv.org/abs/2611.40240},\n  year = {2026},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "image",
+        "video",
+        "multimodal-sbert",
+        "opencv"
+    ],
+    "loader": "MistralMultimodalEncoderWrapper",
+    "is_cross_encoder": false
+}
