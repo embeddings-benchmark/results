@@ -1,1 +1,44 @@
-{"name": "QuanSun/EVA02-CLIP-bigE-14", "revision": "11afd202f2ae80869d6cef18b1ec775e79bd8d12", "release_date": "2023-04-26", "languages": ["eng_Latn"], "n_parameters": 4700000000, "memory_usage_mb": 17929.0, "max_tokens": 77.0, "embed_dim": 1024, "license": "mit", "open_weights": true, "public_training_code": "https://github.com/baaivision/EVA/tree/master/EVA-CLIP", "public_training_data": "https://laion.ai/blog/laion-5b/", "framework": ["PyTorch"], "reference": "https://huggingface.co/QuanSun/EVA-CLIP", "similarity_fn_name": null, "use_instructions": false, "training_datasets": {}, "adapted_from": null, "superseded_by": null, "is_cross_encoder": null, "modalities": ["image", "text"], "loader": "evaclip_loader"}
+{
+    "loader_kwargs": {
+        "device": "cuda"
+    },
+    "name": "QuanSun/EVA02-CLIP-bigE-14",
+    "revision": "11afd202f2ae80869d6cef18b1ec775e79bd8d12",
+    "release_date": "2023-04-26",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 4700000000,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": 17929.0,
+    "max_tokens": 77.0,
+    "embed_dim": 1024,
+    "license": "mit",
+    "open_weights": true,
+    "public_training_code": "https://github.com/baaivision/EVA/tree/master/EVA-CLIP",
+    "public_training_data": "https://laion.ai/blog/laion-5b/",
+    "framework": [
+        "PyTorch"
+    ],
+    "reference": "https://huggingface.co/QuanSun/EVA-CLIP",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@article{sun_eva-clip_2023,\n      title={EVA-CLIP: Improved Training Techniques for CLIP at Scale},\n      author={Sun, Quan and Fang, Yuxin and Wu, Ledell and Wang, Xinlong and Cao, Yue},\n      journal={arXiv preprint arXiv:2303.15389},\n      year={2023}\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "evaclip_loader",
+    "is_cross_encoder": false
+}
