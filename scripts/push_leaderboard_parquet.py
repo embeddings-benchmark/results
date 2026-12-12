@@ -19,10 +19,12 @@ import logging
 import resource
 import tempfile
 from pathlib import Path
+from typing import Any
 
 import polars as pl
 from packaging.version import Version
-from pydantic_core import from_json
+from typing_extensions import NotRequired, TypedDict
+from pydantic import ConfigDict, TypeAdapter
 from datasets import load_dataset
 from mteb.benchmarks._create_table import _training_datasets_cached
 from mteb.cache import LoadExperimentEnum, ResultCache
@@ -63,6 +65,30 @@ SCHEMA = {
 _MIN_CURRENT_FORMAT = Version("1.11.0")
 
 
+class _SubsetScore(TypedDict):
+    # other keys (all the individual metrics) are dropped while parsing
+    hf_subset: str
+    main_score: Any
+    languages: list[str]
+
+
+class _MainScoreResult(TypedDict):
+    # same fields as `TaskResult`; ``scores`` is reduced to the main scores
+    __pydantic_config__ = ConfigDict(extra="ignore")  # type: ignore[misc]
+
+    dataset_revision: str | None
+    task_name: str
+    mteb_version: str | None
+    scores: dict[str, list[_SubsetScore]]
+    evaluation_time: float | None
+    kg_co2_emissions: NotRequired[float | None]
+    date: NotRequired[Any]
+    evaluation_phases: NotRequired[Any]
+
+
+_RESULT_ADAPTER = TypeAdapter(_MainScoreResult)
+
+
 @contextlib.contextmanager
 def fast_main_score_loading():
     """Make ``load_results(only_main_score=True)`` much cheaper.
@@ -78,27 +104,15 @@ def fast_main_score_loading():
 
     def from_disk(path: Path, load_historic_data: bool = True) -> TaskResult:
         try:
-            # pydantic's rust parser: ~1.7x faster than `json` and parses NaN/Infinity the same
-            data = from_json(Path(path).read_bytes())
-            min_version = _parse_mteb_version_min(data.get("mteb_version"))
+            # Parsed and reduced to the needed keys by pydantic's rust parser, which is much
+            # faster than `json` plus a python loop over millions of subsets. NaN/Infinity
+            # are parsed like in `json`.
+            data = _RESULT_ADAPTER.validate_json(Path(path).read_bytes())
+            min_version = _parse_mteb_version_min(data["mteb_version"])
             if min_version is None or min_version < _MIN_CURRENT_FORMAT:
                 raise ValueError("not the current format")
-            data["scores"] = {
-                split: [
-                    {
-                        "hf_subset": item["hf_subset"],
-                        "main_score": item["main_score"],
-                        "languages": item["languages"],
-                    }
-                    for item in items
-                ]
-                for split, items in data["scores"].items()
-            }
-            # same as what `only_main_score()` does: no re-validation of data that was just
-            # parsed from JSON
-            return TaskResult.from_validated(
-                **{k: v for k, v in data.items() if k in TaskResult.model_fields}
-            )
+            # same as what `only_main_score()` does: no re-validation
+            return TaskResult.from_validated(**data)
         except Exception:
             return original_only_main_score(original_from_disk(path, load_historic_data))
 
