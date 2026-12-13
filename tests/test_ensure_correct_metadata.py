@@ -635,6 +635,7 @@ revision_exceptions = [
     ("mteb__baseline-bm25s", "0_1_10"),
     ("mteb__baseline-bm25s", "0_3_0"),
     ("mteb__baseline-bm25s", "0_4_0"),
+    ("mteb__baseline-bm25s", "0_5_0"),
     ("mteb__baseline-bm25s-subword", "0_1_0"),
     ("mteb__baseline-random-encoder", "1"),
     # OpenAI Whisper models using "main" as revision
