@@ -1,1 +1,69 @@
-{"loader_kwargs": {"trust_remote_code": true, "model_kwargs": {"torch_dtype": "bfloat16"}}, "name": "Tevatron/OmniEmbed-v0.1", "revision": "fa8be315e74d07f563b07c0d053525de6dc7eda8", "release_date": "2025-04-12", "languages": ["eng-Latn"], "n_parameters": 8931813888, "n_active_parameters_override": null, "n_embedding_parameters": 544997376, "memory_usage_mb": 17036.0, "max_tokens": 32768.0, "embed_dim": 3584, "license": "mit", "open_weights": true, "public_training_code": "https://github.com/texttron/tevatron/tree/qwenomni", "public_training_data": "https://huggingface.co/Tevatron/OmniEmbed-v0.1#training-data", "framework": ["Sentence Transformers", "PyTorch", "Transformers", "safetensors"], "reference": "https://huggingface.co/Tevatron/OmniEmbed-v0.1", "similarity_fn_name": "cosine", "use_instructions": true, "training_datasets": ["MSMARCO", "MSRVTTT2V", "AudioCapsT2ARetrieval", "VidoreInfoVQARetrieval", "NQ", "SCIDOCS", "VidoreArxivQARetrieval", "MSRVTTV2T", "VidoreTatdqaRetrieval", "VidoreDocVQARetrieval", "FEVER"], "adapted_from": "Qwen/Qwen2.5-Omni-7B", "superseded_by": null, "modalities": ["text", "image", "audio", "video"], "model_type": ["dense"], "citation": "\n@article{zhuang2025tevatron,\n    title={Tevatron 2.0: Unified Document Retrieval Toolkit across Scale, Language, and Modality},\n    author={Zhuang, Shengyao and Ma, Xueguang and Zhan, Samantha and Zhang, Crystina},\n    journal={arXiv preprint arXiv:2505.02466},\n    year={2025}\n}\n", "contacts": null, "experiment_kwargs": null, "output_dtypes": null, "extra_requirements_groups": ["multimodal-sbert", "peft"], "loader": "TevatronOmniEmbedWrapper", "is_cross_encoder": false}
+{
+    "loader_kwargs": {
+        "trust_remote_code": true,
+        "model_kwargs": {
+            "torch_dtype": "bfloat16"
+        },
+        "base_revision": "8876e9bc7e6af2ecbdfb14e0416e2c1105f0f7bb",
+        "device": "cuda"
+    },
+    "name": "Tevatron/OmniEmbed-v0.1",
+    "revision": "fa8be315e74d07f563b07c0d053525de6dc7eda8",
+    "release_date": "2025-04-12",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 8931813888,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 544997376,
+    "memory_usage_mb": 17036.0,
+    "max_tokens": 32768.0,
+    "embed_dim": 3584,
+    "license": "mit",
+    "open_weights": true,
+    "public_training_code": "https://github.com/texttron/tevatron/tree/qwenomni",
+    "public_training_data": "https://huggingface.co/Tevatron/OmniEmbed-v0.1#training-data",
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/Tevatron/OmniEmbed-v0.1",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "VidoreTatdqaRetrieval",
+        "VidoreDocVQARetrieval",
+        "MSRVTTT2V",
+        "VidoreInfoVQARetrieval",
+        "MSRVTTV2T",
+        "MSMARCO",
+        "SCIDOCS",
+        "NQ",
+        "VidoreArxivQARetrieval",
+        "FEVER",
+        "AudioCapsT2ARetrieval"
+    ],
+    "adapted_from": "Qwen/Qwen2.5-Omni-7B",
+    "superseded_by": null,
+    "modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@inproceedings{ma_tevatron_2025,\n  author = {Ma, Xueguang and Gao, Luyu and Zhuang, Shengyao and Zhan, Jiaqi Samantha and Callan, Jamie and Lin, Jimmy},\n  booktitle = {Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval},\n  collection = {SIGIR \u201925},\n  doi = {10.1145/3726302.3730135},\n  month = {July},\n  pages = {4061\u20134065},\n  publisher = {ACM},\n  series = {SIGIR \u201925},\n  title = {Tevatron 2.0: Unified Document Retrieval Toolkit across Scale, Language, and Modality},\n  url = {https://doi.org/10.1145/3726302.3730135},\n  year = {2025},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "multimodal-sbert",
+        "peft"
+    ],
+    "loader": "TevatronOmniEmbedWrapper",
+    "is_cross_encoder": false
+}
