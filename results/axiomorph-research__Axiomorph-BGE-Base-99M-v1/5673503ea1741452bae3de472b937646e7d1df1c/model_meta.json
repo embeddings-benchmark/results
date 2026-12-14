@@ -1,0 +1,57 @@
+{
+    "loader_kwargs": {
+        "model_prompts": {
+            "query": "Represent this sentence for searching relevant passages: "
+        }
+    },
+    "name": "axiomorph-research/Axiomorph-BGE-Base-99M-v1",
+    "revision": "5673503ea1741452bae3de472b937646e7d1df1c",
+    "release_date": "2026-12-14",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 99153600,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 23440896,
+    "memory_usage_mb": 378.0,
+    "max_tokens": 512.0,
+    "embed_dim": 768,
+    "license": "mit",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "safetensors",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/axiomorph-research/Axiomorph-BGE-Base-99M-v1",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "AmazonReviewsClassification",
+        "DuRetrieval",
+        "MLQARetrieval",
+        "NQ",
+        "NQ-NL",
+        "NQHardNegatives"
+    ],
+    "adapted_from": "BAAI/bge-base-en-v1.5",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@misc{axiomorph_embeddings_sub100m_2026,\n  author = {Melcher, Dan and {Axiomorph Research}},\n  publisher = {Hugging Face},\n  title = {{Axiomorph Sub-100M English Dense Text Embedding Checkpoints}},\n  url = {https://github.com/axiomorph-research/benchmarks/tree/main/embeddings},\n  year = {2026},\n}\n",
+    "contacts": [
+        "dmelcher5151"
+    ],
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
