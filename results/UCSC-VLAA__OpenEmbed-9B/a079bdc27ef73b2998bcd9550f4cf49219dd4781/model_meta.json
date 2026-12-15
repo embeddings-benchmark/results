@@ -1,0 +1,108 @@
+{
+    "loader_kwargs": {
+        "model_kwargs": {
+            "dtype": "bfloat16"
+        },
+        "processor_kwargs": {
+            "use_fast": false
+        }
+    },
+    "name": "UCSC-VLAA/OpenEmbed-9B",
+    "revision": "a079bdc27ef73b2998bcd9550f4cf49219dd4781",
+    "release_date": "2026-12-01",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 8392695024,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 1017118720,
+    "memory_usage_mb": 32016.0,
+    "max_tokens": 262144.0,
+    "embed_dim": 4096,
+    "license": "cc-by-nc-4.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/UCSC-VLAA/OpenEmbed",
+    "public_training_data": "https://huggingface.co/datasets/UCSC-VLAA/OpenEmbed-Data",
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/UCSC-VLAA/OpenEmbed-9B",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "FashionIQIT2IRetrieval",
+        "VidoreArxivQARetrieval",
+        "VizWizIT2TRetrieval",
+        "VisualNewsT2IRetrieval",
+        "HatefulMemesT2IRetrieval.v2",
+        "VisRAGRetChartQA",
+        "VisRAGRetInfoVQA",
+        "NQ",
+        "MSCOCOT2IRetrieval",
+        "SUN397ZeroShot",
+        "JinaVDRArabicChartQARetrieval",
+        "VidoreInfoVQARetrieval",
+        "MSMARCO",
+        "QuoraRetrieval",
+        "MSCOCOI2TRetrieval",
+        "InfoSeekIT2TRetrieval",
+        "ImageNet10Clustering",
+        "Imagenet1k",
+        "EDIST2ITRetrieval",
+        "JinaVDRInfovqaRetrieval",
+        "OKVQAIT2TRetrieval",
+        "VisRAGRetMPDocVQA",
+        "CIRRIT2IRetrieval",
+        "JinaVDRArxivQARetrieval",
+        "ImageNetDog15Clustering",
+        "OVENIT2TRetrieval",
+        "OVENIT2ITRetrieval",
+        "VOC2007.v2",
+        "JinaVDRArabicInfographicsVQARetrieval",
+        "VisRAGRetSlideVQA",
+        "VDRMultilingualRetrieval",
+        "HatefulMemesI2TRetrieval.v2",
+        "Country211ZeroShot",
+        "WebQAT2ITRetrieval",
+        "InfoSeekIT2ITRetrieval",
+        "VisRAGRetPlotQA",
+        "HotpotQA",
+        "VisualNewsI2TRetrieval",
+        "VidoreDocVQARetrieval",
+        "JinaVDRChartQARetrieval",
+        "LLaVAIT2TRetrieval",
+        "VisRAGRetArxivQA",
+        "JinaVDRDocVQARetrieval",
+        "Country211",
+        "NIGHTSI2IRetrieval",
+        "FEVER",
+        "VQA2IT2TRetrieval",
+        "Imagenet1kZeroShot",
+        "TinyImageNetClustering",
+        "WebQAT2TRetrieval",
+        "JinaVDRPlotQARetrieval",
+        "SUN397",
+        "VidoreTatdqaRetrieval"
+    ],
+    "adapted_from": "Qwen/Qwen3.5-9B-Base",
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@article{liu2026openembed,\n  title   = {{OpenEmbed}: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights},\n  author  = {Liu, Yanqing and Zhang, Letian and Yao, Huaxiu and Zheng, Zeyu and Zhou, Yuyin and Xie, Cihang},\n  journal = {arXiv preprint arXiv:2612.02432},\n  year    = {2026},\n  doi     = {10.48550/arXiv.2612.02432}\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "bfloat16",
+    "extra_requirements_groups": [
+        "openembed"
+    ],
+    "loader": "OpenEmbedWrapper",
+    "is_cross_encoder": false
+}
