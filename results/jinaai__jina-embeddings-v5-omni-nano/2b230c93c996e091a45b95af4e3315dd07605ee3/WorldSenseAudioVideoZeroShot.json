@@ -1,21 +1,66 @@
 {
   "dataset_revision": "10c7ce0eb32d620f1f685bfedde2724066068a1c",
   "task_name": "WorldSenseAudioVideoZeroShot",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
-        "accuracy": 0.545368,
-        "main_score": 0.545368,
+        "accuracy": 0.511939,
+        "f1": 0.453487,
+        "f1_weighted": 0.478645,
+        "precision": 0.55962,
+        "precision_weighted": 0.581636,
+        "recall": 0.473696,
+        "recall_weighted": 0.511939,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.511939,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 1301.724496126175,
+  "evaluation_time": 831.8902872279286,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793738547.595402,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.959991201758385e-06,
+      "end": 1.0264907858800143,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.026499040890485,
+      "end": 1.0265068809967488,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 1.0397776230238378,
+      "end": 1.1774742188863456,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 1.177529513835907,
+      "end": 831.5393693288788,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 831.5393853918649,
+      "end": 831.5538000038359,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

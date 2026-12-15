@@ -1,21 +1,66 @@
 {
   "dataset_revision": "866b006d84629d66d9927646db89bd43381925e7",
   "task_name": "UCF101VideoZeroShotClassification",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "accuracy": 0.708333,
+        "f1": 0.659652,
+        "f1_weighted": 0.66378,
+        "precision": 0.691012,
+        "precision_weighted": 0.695522,
+        "recall": 0.703193,
+        "recall_weighted": 0.708333,
+        "ap": null,
+        "ap_weighted": null,
         "main_score": 0.708333,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 181.31829643249512,
+  "evaluation_time": 311.36170606093947,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793734991.006881,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.927976988255978e-06,
+      "end": 1.0800110889831558,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.0800205600680783,
+      "end": 1.081542792962864,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 1.0921537820249796,
+      "end": 2.865342761040665,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 2.8654513669898733,
+      "end": 310.8800280150026,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 310.880047727027,
+      "end": 310.88238503900357,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

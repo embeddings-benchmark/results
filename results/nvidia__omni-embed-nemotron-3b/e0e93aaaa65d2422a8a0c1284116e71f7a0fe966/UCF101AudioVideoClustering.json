@@ -1,36 +1,68 @@
 {
   "dataset_revision": "866b006d84629d66d9927646db89bd43381925e7",
   "task_name": "UCF101AudioVideoClustering",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.877069,
-            0.894938,
-            0.894041,
-            0.906806,
-            0.895203,
-            0.879661,
-            0.883595,
-            0.886456,
-            0.87432,
-            0.874229
+            0.911861,
+            0.925689,
+            0.928436,
+            0.910439,
+            0.905886,
+            0.920947,
+            0.927128,
+            0.916007,
+            0.904346,
+            0.940964
           ]
         },
-        "v_measure": 0.886632,
-        "v_measure_std": 0.010291,
-        "main_score": 0.886632,
+        "v_measure": 0.91917,
+        "v_measure_std": 0.01098,
+        "ami_scores": {
+          "Level 0": [
+            0.909994,
+            0.924102,
+            0.926919,
+            0.908531,
+            0.903862,
+            0.919264,
+            0.925576,
+            0.914228,
+            0.902282,
+            0.939725
+          ]
+        },
+        "ami": 0.917448,
+        "ami_std": 0.011223,
+        "main_score": 0.91917,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 694.8300960063934,
+  "evaluation_time": 235.91666964300384,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793927026.732986,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 3.4240074455738068e-06,
+      "end": 232.27271261700662,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 232.28484096200555,
+      "end": 235.87725601501006,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

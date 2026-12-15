@@ -1,23 +1,54 @@
 {
   "dataset_revision": "e04e259f646f750bd0bdb2a56c2a4577d89bee3d",
   "task_name": "TinyImageNetClustering",
-  "mteb_version": "2.12.15",
+  "mteb_version": "2.26.32",
   "scores": {
     "valid": [
       {
-        "v_measure": 0.761656,
-        "nmi": 0.761656,
-        "ari": 0.420981,
-        "cluster_accuracy": 0.5721,
-        "main_score": 0.761656,
+        "v_measure": 0.758441,
+        "nmi": 0.758441,
+        "ari": 0.416317,
+        "cluster_accuracy": 0.5588,
+        "main_score": 0.758441,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 77.22088146209717,
+  "evaluation_time": 86.26060316408984,
   "kg_co2_emissions": null,
-  "date": 1775831460.188969
+  "date": 1793737341.669801,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.119945853948593e-06,
+      "end": 1.0560011889319867,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.0560111720114946,
+      "end": 1.0560136039275676,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 1.0667624070774764,
+      "end": 84.08771903603338,
+      "split": "valid",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 84.08846906200051,
+      "end": 85.99514482007362,
+      "split": "valid",
+      "subset": "default"
+    }
+  ]
 }

@@ -1,36 +1,68 @@
 {
   "dataset_revision": "13af08387c3ce5e86c179a3718eb158669268d65",
   "task_name": "RAVDESSVideoClustering",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.000838,
-            0.027038,
-            0.000904,
-            0.031772,
-            0.009559,
-            0.000821,
-            0.054076,
-            0.000705,
-            0.001243,
-            0.010417
+            0.000968,
+            0.001469,
+            0.028266,
+            0.004381,
+            0.002241,
+            0.005606,
+            0.000553,
+            0.001235,
+            0.000869,
+            0.001771
           ]
         },
-        "v_measure": 0.013737,
-        "v_measure_std": 0.017268,
-        "main_score": 0.013737,
+        "v_measure": 0.004736,
+        "v_measure_std": 0.007995,
+        "ami_scores": {
+          "Level 0": [
+            0.000182,
+            0.000716,
+            0.027551,
+            0.00363,
+            0.001491,
+            0.004863,
+            -0.000212,
+            0.000495,
+            9.5e-05,
+            0.001037
+          ]
+        },
+        "ami": 0.003985,
+        "ami_std": 0.008008,
+        "main_score": 0.004736,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 791.5460124015808,
+  "evaluation_time": 346.66746468195925,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793743385.829341,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 2.8799986466765404e-06,
+      "end": 345.38459218404023,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 345.394037163991,
+      "end": 346.6344886760344,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

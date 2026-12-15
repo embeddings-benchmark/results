@@ -1,43 +1,90 @@
 {
-  "dataset_revision": "0cde68302b3541bb8b3c340dc0644b0b745b3dc0",
+  "dataset_revision": "e036defee8f190911de6fc825a944b928c8cda53",
   "task_name": "STSB",
-  "mteb_version": "2.3.11",
+  "mteb_version": "2.26.32",
   "scores": {
     "validation": [
       {
-        "pearson": 0.915255,
-        "spearman": 0.929066,
-        "cosine_pearson": 0.915255,
-        "cosine_spearman": 0.929066,
-        "manhattan_pearson": 0.914872,
-        "manhattan_spearman": 0.92794,
-        "euclidean_pearson": 0.916026,
-        "euclidean_spearman": 0.928998,
-        "main_score": 0.929066,
+        "pearson": 0.915242,
+        "spearman": 0.929028,
+        "cosine_pearson": 0.915242,
+        "cosine_spearman": 0.929028,
+        "manhattan_pearson": 0.914637,
+        "manhattan_spearman": 0.927954,
+        "euclidean_pearson": 0.915856,
+        "euclidean_spearman": 0.929142,
+        "main_score": 0.929028,
         "hf_subset": "default",
         "languages": [
           "cmn-Hans"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ],
     "test": [
       {
-        "pearson": 0.862218,
-        "spearman": 0.869236,
-        "cosine_pearson": 0.862218,
-        "cosine_spearman": 0.869236,
-        "manhattan_pearson": 0.856703,
-        "manhattan_spearman": 0.868468,
-        "euclidean_pearson": 0.857513,
-        "euclidean_spearman": 0.869163,
-        "main_score": 0.869236,
+        "pearson": 0.86212,
+        "spearman": 0.869007,
+        "cosine_pearson": 0.86212,
+        "cosine_spearman": 0.869004,
+        "manhattan_pearson": 0.856394,
+        "manhattan_spearman": 0.868367,
+        "euclidean_pearson": 0.857217,
+        "euclidean_spearman": 0.86901,
+        "main_score": 0.869004,
         "hf_subset": "default",
         "languages": [
           "cmn-Hans"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 7.135963678359985,
-  "kg_co2_emissions": null
+  "evaluation_time": 26.229500420988188,
+  "kg_co2_emissions": null,
+  "date": 1793935664.087751,
+  "evaluation_phases": [
+    {
+      "name": "Encoding samples 1",
+      "start": 2.272005076520145e-06,
+      "end": 6.813904409005772,
+      "split": "validation",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 6.81404958901112,
+      "end": 13.47526668800856,
+      "split": "validation",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 13.475402556010522,
+      "end": 13.493420141006936,
+      "split": "validation",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 13.606427715014433,
+      "end": 19.843543493014295,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 19.84370668900374,
+      "end": 26.095892810000805,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 26.096023718011566,
+      "end": 26.107864203004283,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

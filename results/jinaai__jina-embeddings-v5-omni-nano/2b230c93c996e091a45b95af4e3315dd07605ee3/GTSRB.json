@@ -1,86 +1,158 @@
 {
   "dataset_revision": "a8f4bb6c8b6f76f4bdc548a7f2979057e546ab44",
   "task_name": "GTSRB",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "scores_per_experiment": [
           {
-            "accuracy": 0.67308,
-            "f1": 0.583794,
-            "f1_weighted": 0.6746,
-            "precision": 0.599574,
-            "precision_weighted": 0.739407,
-            "recall": 0.637114,
-            "recall_weighted": 0.67308,
+            "accuracy": 0.673476,
+            "f1": 0.583932,
+            "f1_weighted": 0.674628,
+            "precision": 0.599325,
+            "precision_weighted": 0.738794,
+            "recall": 0.637818,
+            "recall_weighted": 0.673476,
             "ap": null,
             "ap_weighted": null
           },
           {
-            "accuracy": 0.705463,
-            "f1": 0.622357,
-            "f1_weighted": 0.711567,
-            "precision": 0.646557,
-            "precision_weighted": 0.776251,
-            "recall": 0.672476,
-            "recall_weighted": 0.705463,
+            "accuracy": 0.704592,
+            "f1": 0.622783,
+            "f1_weighted": 0.711164,
+            "precision": 0.646506,
+            "precision_weighted": 0.775032,
+            "recall": 0.672182,
+            "recall_weighted": 0.704592,
             "ap": null,
             "ap_weighted": null
           },
           {
-            "accuracy": 0.67886,
-            "f1": 0.607521,
-            "f1_weighted": 0.67937,
-            "precision": 0.620884,
-            "precision_weighted": 0.732157,
-            "recall": 0.655507,
-            "recall_weighted": 0.67886,
+            "accuracy": 0.680523,
+            "f1": 0.608722,
+            "f1_weighted": 0.680747,
+            "precision": 0.622078,
+            "precision_weighted": 0.732739,
+            "recall": 0.655941,
+            "recall_weighted": 0.680523,
             "ap": null,
             "ap_weighted": null
           },
           {
-            "accuracy": 0.708709,
-            "f1": 0.622822,
-            "f1_weighted": 0.719091,
-            "precision": 0.654794,
-            "precision_weighted": 0.780044,
-            "recall": 0.662932,
-            "recall_weighted": 0.708709,
+            "accuracy": 0.708234,
+            "f1": 0.621429,
+            "f1_weighted": 0.718646,
+            "precision": 0.652345,
+            "precision_weighted": 0.779135,
+            "recall": 0.661956,
+            "recall_weighted": 0.708234,
             "ap": null,
             "ap_weighted": null
           },
           {
-            "accuracy": 0.690578,
-            "f1": 0.607396,
-            "f1_weighted": 0.69801,
-            "precision": 0.641007,
-            "precision_weighted": 0.776401,
-            "recall": 0.659312,
-            "recall_weighted": 0.690578,
+            "accuracy": 0.68947,
+            "f1": 0.606935,
+            "f1_weighted": 0.697439,
+            "precision": 0.639332,
+            "precision_weighted": 0.774915,
+            "recall": 0.658231,
+            "recall_weighted": 0.68947,
             "ap": null,
             "ap_weighted": null
           }
         ],
-        "accuracy": 0.691338,
-        "f1": 0.608778,
-        "f1_weighted": 0.696528,
-        "precision": 0.632563,
-        "precision_weighted": 0.760852,
-        "recall": 0.657468,
-        "recall_weighted": 0.691338,
+        "accuracy": 0.691259,
+        "f1": 0.60876,
+        "f1_weighted": 0.696525,
+        "precision": 0.631917,
+        "precision_weighted": 0.760123,
+        "recall": 0.657226,
+        "recall_weighted": 0.691259,
         "ap": NaN,
         "ap_weighted": NaN,
-        "main_score": 0.691338,
+        "main_score": 0.691259,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 1024.5353577136993,
+  "evaluation_time": 806.3693000101484,
   "kg_co2_emissions": null,
-  "date": 1778805531.905186
+  "date": 1793737582.266678,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.352070391178131e-06,
+      "end": 1.4233169860672206,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.423324793111533,
+      "end": 1.4233263290952891,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 51.288854884915054,
+      "end": 201.62880434491672,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding test samples",
+      "start": 201.63139528105967,
+      "end": 793.0069159420673,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (0/5)",
+      "start": 793.0078332929406,
+      "end": 795.683683949057,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (1/5)",
+      "start": 795.684411000926,
+      "end": 798.3386692460626,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (2/5)",
+      "start": 798.3391919839196,
+      "end": 801.013319326099,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (3/5)",
+      "start": 801.0138445280027,
+      "end": 803.661432136083,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (4/5)",
+      "start": 803.6619531780016,
+      "end": 806.3317274209112,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 793.0070002591237,
+      "end": 806.3317340130452,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

@@ -1,12 +1,20 @@
 {
   "dataset_revision": "7070d1979d9a4943dd49b2e72858eb1e54f6bd5b",
   "task_name": "AVMemeAudioVideoZeroShot",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
-        "accuracy": 0.275556,
-        "main_score": 0.275556,
+        "accuracy": 0.264444,
+        "f1": 0.187377,
+        "f1_weighted": 0.250487,
+        "precision": 0.19539,
+        "precision_weighted": 0.263873,
+        "recall": 0.206343,
+        "recall_weighted": 0.264444,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.264444,
         "hf_subset": "default",
         "languages": [
           "bos-Latn",
@@ -26,11 +34,34 @@
           "tel-Telu",
           "zho-Hans"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 447.5057199001312,
+  "evaluation_time": 179.76658460497856,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793755786.410843,
+  "evaluation_phases": [
+    {
+      "name": "Encoding labels",
+      "start": 4.703877493739128e-06,
+      "end": 0.5017445620615035,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 0.5018712140154094,
+      "end": 179.46888889488764,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 179.46891324594617,
+      "end": 179.47032066294923,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

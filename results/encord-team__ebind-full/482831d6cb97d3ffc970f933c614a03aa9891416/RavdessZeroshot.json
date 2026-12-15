@@ -1,21 +1,52 @@
 {
   "dataset_revision": "9ab83d763c01b2dec59d79a6dcb44691d2fb80ee",
   "task_name": "RavdessZeroshot",
-  "mteb_version": "2.13.1",
+  "mteb_version": "2.26.32",
   "scores": {
     "train": [
       {
         "accuracy": 0.209028,
+        "f1": 0.188859,
+        "f1_weighted": 0.18906,
+        "precision": 0.389421,
+        "precision_weighted": 0.408452,
+        "recall": 0.250651,
+        "recall_weighted": 0.209028,
+        "ap": null,
+        "ap_weighted": null,
         "main_score": 0.209028,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.13.1"
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 637.0056056976318,
+  "evaluation_time": 17.017173273008666,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793926193.854108,
+  "evaluation_phases": [
+    {
+      "name": "Encoding labels",
+      "start": 3.968001692555845e-06,
+      "end": 0.35079974100517575,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 0.3513245260110125,
+      "end": 16.62482760399871,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 16.624986032009474,
+      "end": 16.629723782010842,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

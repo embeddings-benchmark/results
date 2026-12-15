@@ -1,35 +1,68 @@
 {
   "dataset_revision": "f1b4d7e7d58992005012c43c9dd2cc7436a1e378",
   "task_name": "HALClusteringS2S.v2",
-  "mteb_version": "2.12.16",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.312528,
-            0.337437,
-            0.330783,
-            0.329849,
-            0.351651,
-            0.304129,
-            0.344187,
-            0.340431,
-            0.330526,
-            0.317138
+            0.329436,
+            0.318544,
+            0.324982,
+            0.32804,
+            0.336751,
+            0.321336,
+            0.349631,
+            0.346792,
+            0.333313,
+            0.328437
           ]
         },
-        "v_measure": 0.329866,
-        "v_measure_std": 0.014053,
-        "main_score": 0.329866,
+        "v_measure": 0.331726,
+        "v_measure_std": 0.009655,
+        "ami_scores": {
+          "Level 0": [
+            0.328256,
+            0.317324,
+            0.323797,
+            0.326861,
+            0.335586,
+            0.320143,
+            0.348467,
+            0.345629,
+            0.33214,
+            0.327244
+          ]
+        },
+        "ami": 0.330545,
+        "ami_std": 0.009669,
+        "main_score": 0.331726,
         "hf_subset": "default",
         "languages": [
           "fra-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 6.317550897598267,
+  "evaluation_time": 5.571369196055457,
   "kg_co2_emissions": null,
-  "date": 1776176569.025221
+  "date": 1793756249.904749,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 2.239830791950226e-06,
+      "end": 3.7628947170451283,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 3.7957612068857998,
+      "end": 5.523254930973053,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

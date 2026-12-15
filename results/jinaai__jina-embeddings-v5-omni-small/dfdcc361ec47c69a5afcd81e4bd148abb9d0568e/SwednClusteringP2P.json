@@ -1,59 +1,124 @@
 {
   "dataset_revision": "f8dbf10ec231cc25e9f63454d5cd2d90af95e5f8",
   "task_name": "SwednClusteringP2P",
-  "mteb_version": "2.3.7",
+  "mteb_version": "2.26.32",
   "scores": {
     "summaries": [
       {
         "v_measures": {
           "Level 0": [
-            0.605819,
-            0.521799,
-            0.705492,
-            0.544561,
-            0.525319,
-            0.533503,
-            0.551613,
-            0.47923,
-            0.566025,
-            0.547164
+            0.636604,
+            0.522917,
+            0.719729,
+            0.550576,
+            0.531222,
+            0.546228,
+            0.509612,
+            0.543715,
+            0.553812,
+            0.543122
           ]
         },
-        "v_measure": 0.558053,
-        "v_measure_std": 0.057989,
-        "main_score": 0.558053,
+        "v_measure": 0.565754,
+        "v_measure_std": 0.060547,
+        "ami_scores": {
+          "Level 0": [
+            0.636521,
+            0.522811,
+            0.719663,
+            0.550476,
+            0.531117,
+            0.546127,
+            0.509504,
+            0.543613,
+            0.553713,
+            0.543023
+          ]
+        },
+        "ami": 0.565657,
+        "ami_std": 0.060559,
+        "main_score": 0.565754,
         "hf_subset": "default",
         "languages": [
           "swe-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ],
     "articles": [
       {
         "v_measures": {
           "Level 0": [
-            0.733708,
-            0.578907,
-            0.615737,
-            0.59421,
-            0.581462,
-            0.538161,
-            0.567897,
-            0.580886,
-            0.584492,
-            0.563793
+            0.593018,
+            0.578358,
+            0.616071,
+            0.573187,
+            0.488148,
+            0.518222,
+            0.558854,
+            0.581591,
+            0.575118,
+            0.544528
           ]
         },
-        "v_measure": 0.593925,
-        "v_measure_std": 0.050349,
-        "main_score": 0.593925,
+        "v_measure": 0.562709,
+        "v_measure_std": 0.035377,
+        "ami_scores": {
+          "Level 0": [
+            0.592927,
+            0.578263,
+            0.615985,
+            0.573091,
+            0.488033,
+            0.518116,
+            0.558755,
+            0.5815,
+            0.575022,
+            0.544427
+          ]
+        },
+        "ami": 0.562612,
+        "ami_std": 0.035384,
+        "main_score": 0.562709,
         "hf_subset": "default",
         "languages": [
           "swe-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 199.04659056663513,
-  "kg_co2_emissions": null
+  "evaluation_time": 183.26314287299465,
+  "kg_co2_emissions": null,
+  "date": 1793923494.952413,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 3.3600081223994493e-06,
+      "end": 9.822607720008818,
+      "split": "summaries",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 9.853817683004308,
+      "end": 10.752230776997749,
+      "split": "summaries",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding",
+      "start": 10.842422560002888,
+      "end": 182.2766551179957,
+      "split": "articles",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 182.32977281000058,
+      "end": 183.179261177007,
+      "split": "articles",
+      "subset": "default"
+    }
+  ]
 }

@@ -1,20 +1,52 @@
 {
   "dataset_revision": "d5491b288ab76356a5f3cbc634f1dc38e23da2b8",
   "task_name": "SpeechCommandsZeroshotv0.02",
-  "mteb_version": "2.12.16",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "accuracy": 0.973,
+        "f1": 0.973148,
+        "f1_weighted": 0.973034,
+        "precision": 0.974323,
+        "precision_weighted": 0.974508,
+        "recall": 0.97339,
+        "recall_weighted": 0.973,
+        "ap": null,
+        "ap_weighted": null,
         "main_score": 0.973,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 67.21124958992004,
+  "evaluation_time": 221.7551008159644,
   "kg_co2_emissions": null,
-  "date": 1776214546.757906
+  "date": 1793756463.592612,
+  "evaluation_phases": [
+    {
+      "name": "Encoding labels",
+      "start": 4.671979695558548e-06,
+      "end": 1.0435452060191892,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 1.043881835998036,
+      "end": 215.88036377500976,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 215.8804968589684,
+      "end": 220.83936824800912,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

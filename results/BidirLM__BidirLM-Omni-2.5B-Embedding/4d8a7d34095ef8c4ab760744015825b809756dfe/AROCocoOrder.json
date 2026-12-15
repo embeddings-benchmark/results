@@ -1,22 +1,60 @@
 {
   "dataset_revision": "53c20afc02a87fed8c0245dde2e00f054da4b861",
   "task_name": "AROCocoOrder",
-  "mteb_version": "2.12.15",
+  "mteb_version": "2.26.32",
   "scores": {
     "test": [
       {
         "image_acc": 0.0,
-        "text_acc": 0.629708,
+        "text_acc": 0.654618,
         "accuracy": 0.0,
-        "main_score": 0.629708,
+        "main_score": 0.654618,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.32"
       }
     ]
   },
-  "evaluation_time": 3068.11181306839,
+  "evaluation_time": 1940.156195821939,
   "kg_co2_emissions": null,
-  "date": 1775833012.135379
+  "date": 1793733951.290498,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 1.0624062269926071e-05,
+      "end": 1.9118720749393106,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.911886665970087,
+      "end": 1.911888298112899,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding texts",
+      "start": 282.8352863159962,
+      "end": 417.58818505704403,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding images",
+      "start": 417.7311653320212,
+      "end": 1938.7946515181102,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 1938.8039039841387,
+      "end": 1939.3564645140432,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
