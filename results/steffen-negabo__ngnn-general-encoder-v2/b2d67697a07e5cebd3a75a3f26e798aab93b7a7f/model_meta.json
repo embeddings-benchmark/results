@@ -1,11 +1,8 @@
 {
-    "loader_kwargs": {
-        "base_model": "text-embedding-3-large",
-        "base_url": "https://api.openai.com/v1"
-    },
-    "name": "steffen-negabo/ngnn-general-encoder-v1",
-    "revision": "d6969c26400944d4f5200ebddfdc04a083fd7b75",
-    "release_date": "2026-09-06",
+    "loader_kwargs": {},
+    "name": "steffen-negabo/ngnn-general-encoder-v2",
+    "revision": "b2d67697a07e5cebd3a75a3f26e798aab93b7a7f",
+    "release_date": "2026-12-16",
     "languages": [
         "eng-Latn"
     ],
@@ -21,9 +18,9 @@
     "public_training_data": null,
     "framework": [
         "API",
-        "PyTorch"
+        "NumPy"
     ],
-    "reference": "https://github.com/steffen181/frozen-ngnn-api-modesl",
+    "reference": "https://github.com/steffen181/frozen-ngnn-api-modesl/tree/main/v2",
     "similarity_fn_name": "cosine",
     "use_instructions": false,
     "training_datasets": null,
@@ -42,8 +39,8 @@
     "experiment_kwargs": null,
     "output_dtypes": null,
     "extra_requirements_groups": [
-        "ngnn"
+        "openai"
     ],
-    "loader": "load_ngnn_model",
+    "loader": "NgnnEncoder",
     "is_cross_encoder": false
 }
