@@ -1,23 +1,60 @@
 {
   "dataset_revision": "b400e173549071916ad1b3d449293bc8d8b4b763",
   "task_name": "Winoground",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "image_acc": 0.1425,
-        "text_acc": 0.3775,
-        "accuracy": 0.1,
-        "main_score": 0.1,
+        "image_acc": 0.145,
+        "text_acc": 0.375,
+        "accuracy": 0.1025,
+        "main_score": 0.1025,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 576.70978307724,
+  "evaluation_time": 617.3903780441033,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793443633.500749,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 1.0070041753351688e-05,
+      "end": 0.41809092299081385,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.4181037530070171,
+      "end": 0.41810603300109506,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding texts",
+      "start": 24.540836862055585,
+      "end": 27.63602689502295,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding images",
+      "start": 27.638578276033513,
+      "end": 617.2689441980328,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 617.2712205259595,
+      "end": 617.3161475060042,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

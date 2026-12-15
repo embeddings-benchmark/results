@@ -1,23 +1,53 @@
 {
   "dataset_revision": "0a27b28e13841897d490a40fb88a003f04d7e314",
   "task_name": "ImageCoDe",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "image_acc": 0.129887,
+        "image_acc": 0.126846,
         "text_acc": 0.0,
         "accuracy": 0.0,
-        "main_score": 0.129887,
+        "main_score": 0.126846,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 5211.271095752716,
+  "evaluation_time": 2956.6659876320045,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793392020.87644,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 0.0,
+      "end": 1.5600570570095442,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding texts",
+      "start": 22.86481331801042,
+      "end": 38.64832664601272,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding images",
+      "start": 38.65360110101756,
+      "end": 2956.3504870439647,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 2956.3695259600063,
+      "end": 2956.4244865109795,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

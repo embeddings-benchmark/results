@@ -1,21 +1,66 @@
 {
   "dataset_revision": "ac5511f885f65fb75d31a9d8810a8440913f7721",
   "task_name": "CIFAR100ZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.7073,
-        "main_score": 0.7073,
+        "accuracy": 0.7091,
+        "f1": 0.724907,
+        "f1_weighted": 0.724907,
+        "precision": 0.780296,
+        "precision_weighted": 0.780296,
+        "recall": 0.7091,
+        "recall_weighted": 0.7091,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.7091,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 467.75783610343933,
+  "evaluation_time": 84.40841590799391,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793372582.918348,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.890025593340397e-06,
+      "end": 0.060019992059096694,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.060026941006071866,
+      "end": 0.0612435300135985,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.06504091806709766,
+      "end": 7.344244757085107,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 7.346831476083025,
+      "end": 80.29952424799558,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 80.2995918589877,
+      "end": 80.33126042201184,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

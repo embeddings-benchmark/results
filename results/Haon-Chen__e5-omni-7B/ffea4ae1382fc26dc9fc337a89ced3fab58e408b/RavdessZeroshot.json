@@ -1,21 +1,66 @@
 {
   "dataset_revision": "9ab83d763c01b2dec59d79a6dcb44691d2fb80ee",
   "task_name": "RavdessZeroshot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "train": [
       {
-        "accuracy": 0.405556,
-        "main_score": 0.405556,
+        "accuracy": 0.409028,
+        "f1": 0.329337,
+        "f1_weighted": 0.342597,
+        "precision": 0.574234,
+        "precision_weighted": 0.59823,
+        "recall": 0.389323,
+        "recall_weighted": 0.409028,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.409028,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 392.31235432624817,
+  "evaluation_time": 67.32277652411722,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793323839.310366,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 7.429043762385845e-06,
+      "end": 0.04354548000264913,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.04355657997075468,
+      "end": 0.043577139964327216,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.04825605498626828,
+      "end": 1.5136974490014836,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 1.5139025710523129,
+      "end": 66.67770024598576,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 66.67776334600057,
+      "end": 66.68211638799403,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

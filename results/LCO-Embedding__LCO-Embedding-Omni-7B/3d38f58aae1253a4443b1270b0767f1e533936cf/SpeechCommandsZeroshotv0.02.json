@@ -1,19 +1,66 @@
 {
-  "dataset_revision": "57ba463ab37e1e7845e0626539a6f6d0fcfbe64a",
+  "dataset_revision": "d5491b288ab76356a5f3cbc634f1dc38e23da2b8",
   "task_name": "SpeechCommandsZeroshotv0.02",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.974227,
-        "main_score": 0.974227,
+        "accuracy": 0.97349,
+        "f1": 0.973942,
+        "f1_weighted": 0.973824,
+        "precision": 0.975885,
+        "precision_weighted": 0.975658,
+        "recall": 0.973488,
+        "recall_weighted": 0.97349,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.97349,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 117.51646041870117,
-  "kg_co2_emissions": null
+  "evaluation_time": 153.7116456180811,
+  "kg_co2_emissions": null,
+  "date": 1793342026.68155,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.79002483189106e-06,
+      "end": 1.0442170270252973,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.0442253469955176,
+      "end": 1.0455060970271006,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 1.0481569460825995,
+      "end": 8.618247824022546,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 8.6185151260579,
+      "end": 151.91645635606255,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 151.9165153669892,
+      "end": 151.92743247700855,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
