@@ -1,0 +1,59 @@
+{
+    "loader_kwargs": {
+        "model_prompts": {
+            "query": "Represent this sentence for searching relevant passages: ",
+            "document": ""
+        },
+        "model_kwargs": {
+            "torch_dtype": "float32"
+        },
+        "device": "cuda"
+    },
+    "name": "MajdiA/SANAD-Qmine",
+    "revision": "eb9c705837149b65dc4793b8a80e356333996520",
+    "release_date": "2026-12-02",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 335141888,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": null,
+    "max_tokens": 512.0,
+    "embed_dim": 1024,
+    "license": "mit",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": true,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch"
+    ],
+    "reference": "https://huggingface.co/MajdiA/SANAD-Qmine",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "AmazonReviewsClassification",
+        "SciFact",
+        "NQ",
+        "NQ-NL",
+        "NQHardNegatives",
+        "MLQARetrieval",
+        "DuRetrieval"
+    ],
+    "adapted_from": "BAAI/bge-large-en-v1.5",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
