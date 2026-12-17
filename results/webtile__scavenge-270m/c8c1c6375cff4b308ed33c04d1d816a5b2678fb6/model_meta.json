@@ -1,0 +1,100 @@
+{
+    "loader_kwargs": {
+        "model_prompts": {
+            "query": "task: code retrieval | query: ",
+            "document": "title: none | text: "
+        },
+        "model_kwargs": {
+            "dtype": "bfloat16"
+        }
+    },
+    "name": "webtile/scavenge-270m",
+    "revision": "c8c1c6375cff4b308ed33c04d1d816a5b2678fb6",
+    "release_date": "2026-12-15",
+    "languages": [
+        "eng-Latn",
+        "python-Code",
+        "javascript-Code",
+        "typescript-Code",
+        "go-Code",
+        "ruby-Code",
+        "java-Code",
+        "php-Code",
+        "c-Code",
+        "c++-Code",
+        "c#-Code",
+        "rust-Code",
+        "swift-Code",
+        "scala-Code",
+        "shell-Code",
+        "sql-Code"
+    ],
+    "n_parameters": 271002624,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 134217728,
+    "memory_usage_mb": 1034.0,
+    "max_tokens": 8192.0,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/webtile-oss/focus",
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "safetensors",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/webtile/scavenge-270m",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "CodeFeedbackST",
+        "CodeSearchNetRetrieval",
+        "SciFact",
+        "CodeTransOceanDL",
+        "HotpotQAHardNegatives",
+        "CodeEditSearchRetrieval",
+        "CodeTransOceanContest",
+        "NQ",
+        "DuRetrieval",
+        "MIRACLRetrieval",
+        "MSMARCO",
+        "CosQA",
+        "COIRCodeSearchNetRetrieval",
+        "AppsRetrieval",
+        "MIRACLRetrievalHardNegatives",
+        "FEVER",
+        "CodeSearchNet",
+        "FEVERHardNegatives",
+        "StackOverflowQA",
+        "NQHardNegatives",
+        "MrTidyRetrieval",
+        "CMedQAv2-reranking",
+        "T2Retrieval",
+        "MMarcoReranking",
+        "CodeSearchNetCCRetrieval",
+        "CodeFeedbackMT",
+        "HotpotQA",
+        "SyntheticText2SQL"
+    ],
+    "adapted_from": "google/embeddinggemma-2",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": [
+        "bokroxy"
+    ],
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "embeddinggemma"
+    ],
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
