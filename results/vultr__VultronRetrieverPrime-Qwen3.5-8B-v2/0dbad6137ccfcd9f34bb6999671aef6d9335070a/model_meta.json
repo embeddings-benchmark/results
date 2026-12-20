@@ -1,0 +1,73 @@
+{
+    "loader_kwargs": {
+        "device": "cuda"
+    },
+    "name": "vultr/VultronRetrieverPrime-Qwen3.5-8B-v2",
+    "revision": "0dbad6137ccfcd9f34bb6999671aef6d9335070a",
+    "release_date": "2026-11-19",
+    "languages": [
+        "eng-Latn",
+        "fra-Latn",
+        "deu-Latn",
+        "spa-Latn",
+        "ita-Latn",
+        "por-Latn"
+    ],
+    "n_parameters": 8409476336,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 1017118720,
+    "memory_usage_mb": 16040.0,
+    "max_tokens": 262144.0,
+    "embed_dim": 4096,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/vultr/VultronRetrieverPrime-Qwen3.5-8B-v2",
+    "similarity_fn_name": "MaxSim",
+    "use_instructions": false,
+    "training_datasets": [
+        "VisRAG-Ret-Train-In-domain-data",
+        "docmatix-ir",
+        "VidoreDocVQARetrieval",
+        "VisRAGRetInfoVQA",
+        "VisRAGRetArxivQA",
+        "VisRAGRetSlideVQA",
+        "VisRAGRetMPDocVQA",
+        "VidoreArxivQARetrieval",
+        "VisRAGRetPlotQA",
+        "VisRAG-Ret-Train-Synthetic-data",
+        "VidoreInfoVQARetrieval",
+        "VDRMultilingualRetrieval",
+        "VisRAGRetChartQA",
+        "wiki-ss-nq",
+        "NQ",
+        "VidoreTatdqaRetrieval"
+    ],
+    "adapted_from": "Qwen/Qwen3.5-9B",
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text"
+    ],
+    "model_type": [
+        "late-interaction"
+    ],
+    "citation": null,
+    "contacts": [
+        "athrael-soju"
+    ],
+    "experiment_kwargs": null,
+    "output_dtypes": "bfloat16",
+    "extra_requirements_groups": [
+        "pplx-embed-v2",
+        "image"
+    ],
+    "loader": "MultiVectorWrapper",
+    "is_cross_encoder": false
+}

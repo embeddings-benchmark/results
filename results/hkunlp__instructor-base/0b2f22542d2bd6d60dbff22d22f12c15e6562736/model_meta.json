@@ -1,0 +1,273 @@
+{
+    "loader_kwargs": {
+        "instruction_template": "{instruction}",
+        "include_prompt": false,
+        "prompts_dict": {
+            "AmazonCounterfactualClassification": "Represent an amazon sentence for classifying whether the sentence is counterfactual or not: ",
+            "AmazonPolarityClassification": "Represent the sentiment comment for retrieving a duplicate sentence: ",
+            "AmazonReviewsClassification": "represent an amazon review sentence: ",
+            "ArXivHierarchicalClusteringP2P": "Represent the science passage for retrieval: ",
+            "ArXivHierarchicalClusteringS2S": "Represent the science statement for retrieval: ",
+            "ArguAna": {
+                "query": "Represent the Debate argument for retrieving a counter-argument: ",
+                "document": "Represent the Counter debate argument: "
+            },
+            "ArxivClusteringP2P": "Represent the science passage for retrieval: ",
+            "ArxivClusteringS2S": "Represent the science statement for retrieval: ",
+            "AskUbuntuDupQuestions": {
+                "query": "Represent the Ubuntu question for reranking: ",
+                "document": "Represent a Ubuntu question for reranking: "
+            },
+            "BIOSSES": "Represent the Bio-medical statement: ",
+            "Banking77Classification": "Represent the bank purpose for classification: ",
+            "BiorxivClusteringP2P": "Represent the Bio-medicine passage for retrieval: ",
+            "BiorxivClusteringP2P.v2": "Represent the Bio-medicine passage for retrieval: ",
+            "BiorxivClusteringS2S": "Represent the biomedical statement for retrieval: ",
+            "CQADupstackAndroidRetrieval": {
+                "query": "Represent the Android question for retrieving answers: ",
+                "document": "Represent the Android answer for retrieval: "
+            },
+            "CQADupstackEnglishRetrieval": {
+                "query": "Represent the English question for retrieving documents: ",
+                "document": "Represent the English answer for retrieval: "
+            },
+            "CQADupstackGamingRetrieval": {
+                "query": "Represent the Gaming question for retrieving answers: ",
+                "document": "Represent the Gaming answer for retrieval: "
+            },
+            "CQADupstackGisRetrieval": {
+                "query": "Represent the Gis question for retrieving answers: ",
+                "document": "Represent the Gis answer for retrieval: "
+            },
+            "CQADupstackMathematicaRetrieval": {
+                "query": "Represent the Mathematical question for retrieving answers: ",
+                "document": "Represent the Mathematical answer for retrieval: "
+            },
+            "CQADupstackPhysicsRetrieval": {
+                "query": "Represent the Physics question for retrieving answers: ",
+                "document": "Represent the Physics answer for retrieval: "
+            },
+            "CQADupstackProgrammersRetrieval": {
+                "query": "Represent the Programming question for retrieving answers: ",
+                "document": "Represent the Programming answer for retrieval: "
+            },
+            "CQADupstackStatsRetrieval": {
+                "query": "Represent the Statistical question for retrieving answers: ",
+                "document": "Represent the Statistical answer for retrieval: "
+            },
+            "CQADupstackTexRetrieval": {
+                "query": "Represent the question for retrieving answers: ",
+                "document": "Represent the answer for retrieval: "
+            },
+            "CQADupstackUnixRetrieval": {
+                "query": "Represent the Unix question for retrieving answers: ",
+                "document": "Represent the Unix answer for retrieval: "
+            },
+            "CQADupstackWebmastersRetrieval": {
+                "query": "Represent the Webmaster question for retrieving answers: ",
+                "document": "Represent the Webmaster answer: "
+            },
+            "CQADupstackWordpressRetrieval": {
+                "query": "Represent the Wordpress question for retrieving answers: ",
+                "document": "Represent the Wordpress answer for retrieval: "
+            },
+            "ClimateFEVER": {
+                "query": "Represent the Climate question for retrieving supporting documents: ",
+                "document": "Represent the document for retrieval: "
+            },
+            "ClimateFEVERHardNegatives": {
+                "query": "Represent the Climate question for retrieving supporting documents: ",
+                "document": "Represent the document for retrieval: "
+            },
+            "DBPedia": {
+                "query": "Represent the Wikipedia sentence for retrieving supporting documents: ",
+                "document": "Represent the document for retrieval: "
+            },
+            "EmotionClassification": "Represent an emotion sentence for classifying if the sentence is positive or not: ",
+            "FEVER": {
+                "query": "Represent the fact for retrieving supporting evidence: ",
+                "document": "Represent the evidence for retrieval: "
+            },
+            "FEVERHardNegatives": {
+                "query": "Represent the fact for retrieving supporting evidence: ",
+                "document": "Represent the evidence for retrieval: "
+            },
+            "FiQA2018": {
+                "query": "Represent the finance question for retrieving the supporting answers: ",
+                "document": "Represent the finance answer for retrieval: "
+            },
+            "HotpotQA": {
+                "query": "Represent the Wikipedia question for retrieving supporting documents: ",
+                "document": "Represent the document for retrieval: "
+            },
+            "HotpotQAHardNegatives": {
+                "query": "Represent the Wikipedia question for retrieving supporting documents: ",
+                "document": "Represent the document for retrieval: "
+            },
+            "ImdbClassification": "Represent an amazon review sentence for classifying emotion as positive or negative: ",
+            "MSMARCO": {
+                "query": "Represent the question for retrieving supporting documents: ",
+                "document": "Represent the document for retrieval: "
+            },
+            "MTOPDomainClassification": "represent a sentence; ",
+            "MTOPIntentClassification": "Represent the sentence for determining its purpose as question_music, start_shuffle_music, get_call_time, get_reminder_location, is_true_recipes, ignore_call, get_contact_method, update_reminder, delete_alarm, set_default_provider_music, end_call, skip_track_music, create_timer, cancel_message, get_category_event, repeat_all_off_music, get_timer, add_time_timer, resume_music, add_to_playlist_music, update_reminder_location, set_rsvp_interested, pause_timer, update_timer, play_media, replay_music: ",
+            "MassiveIntentClassification": "represent the sentence for classifying its purpose asweather_query, audio_volume_other, iot_cleaning, datetime_query, lists_remove, lists_createoradd, datetime_convert, play_music, iot_hue_lightdim, calendar_remove, iot_coffee, general_greet, alarm_query, calendar_set, recommendation_locations, lists_query or email_query: ",
+            "MassiveScenarioClassification": "Represent a scene for determining the scene asplay, alarm, music, iot, audio, takeaway, datetime, recommendation, email, cooking, news or question answering: ",
+            "MedrxivClusteringP2P": "Represent the medicine paragraph for retrieval: ",
+            "MedrxivClusteringP2P.v2": "Represent the medicine paragraph for retrieval: ",
+            "MedrxivClusteringS2S": "Represent the medicine statement for retrieving duplicate sentences: ",
+            "MedrxivClusteringS2S.v2": "Represent the medicine statement for retrieving duplicate sentences: ",
+            "MindSmallReranking": {
+                "query": "Represent the news query for retrieving articles: ",
+                "document": "Represent the news article for retrieval: "
+            },
+            "NFCorpus": {
+                "query": "Represent the Medicine question for retrieving a relevant document: ",
+                "document": "Represent the medical document for retrieval: "
+            },
+            "NQ": {
+                "query": "Represent the Wikipedia question for retrieving supporting documents: ",
+                "document": "Represent the document for retrieval: "
+            },
+            "QuoraRetrieval": {
+                "query": "Represent the Quora question for retrieving duplicate questions: ",
+                "document": "Represent the Quora question for retrieving duplicate questions: "
+            },
+            "RedditClustering": "represent a reddit community title: ",
+            "RedditClusteringP2P": "represent a Reddit community passage: ",
+            "SCIDOCS": {
+                "query": "Represent a Science question for retrieving supporting papers: ",
+                "document": "Represent the Science paper: "
+            },
+            "SICK-R": "Represent the statement: ",
+            "STS12": "Represent the statement, ",
+            "STS13": "represent the statement, ",
+            "STS14": "Represent the statement, ",
+            "STS15": "Represent the post, ",
+            "STS16": "Represent the post: ",
+            "STS17": "Represent the sentence for classification: ",
+            "STS22": "represent the statement: ",
+            "STS22.v2": "represent the statement: ",
+            "STSBenchmark": "represent the statement: ",
+            "SciDocsRR": {
+                "query": "Represent the Scientific title: ",
+                "document": "Represent the Scientific document: "
+            },
+            "SciFact": {
+                "query": "Represent a Scientific query for retrieving a supporting passage; ",
+                "document": "represent the Scientific passage for retrieval; "
+            },
+            "SprintDuplicateQuestions": "represent the Sprint post for retrieving duplicate posts: ",
+            "StackExchangeClustering": "Represent the question for retrieval: ",
+            "StackExchangeClustering.v2": "Represent the question for retrieval: ",
+            "StackExchangeClusteringP2P": "Represent the question and answer for retrieving duplicate question and answers: ",
+            "StackExchangeClusteringP2P.v2": "Represent the question and answer for retrieving duplicate question and answers: ",
+            "StackOverflowDupQuestions": {
+                "query": "Represent the StackOverflow question: ",
+                "document": "Represent a StackOverflow question: "
+            },
+            "SummEval": "Represent the news sentence for retrieval: ",
+            "SummEvalSummarization.v2": "Represent the news sentence for retrieval: ",
+            "TRECCOVID": {
+                "query": "Represent the Coronavirus question for retrieving supporting documents: ",
+                "document": "Represent the Coronavirus document for retrieval: "
+            },
+            "Touche2020": {
+                "query": "Represent a question: ",
+                "document": "Represent an argument: "
+            },
+            "Touche2020Retrieval.v3": {
+                "query": "Represent a question: ",
+                "document": "Represent an argument: "
+            },
+            "ToxicConversationsClassification": "Represent a toxicity comment for classifying its toxicity as toxic or non-toxic: ",
+            "TweetSentimentExtractionClassification": "Represent a Twitter sentence for classification: ",
+            "TwentyNewsgroupsClustering": "Represent the news comment for retrieval: ",
+            "TwentyNewsgroupsClustering.v2": "Represent the news comment for retrieval: ",
+            "TwitterSemEval2015": "Represent the tweet post for retrieving duplicate comments: ",
+            "TwitterURLCorpus": "represent a tweet post for retrieval: "
+        }
+    },
+    "name": "hkunlp/instructor-base",
+    "revision": "0b2f22542d2bd6d60dbff22d22f12c15e6562736",
+    "release_date": "2022-12-20",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 110218368,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 24674304,
+    "memory_usage_mb": 420.0,
+    "max_tokens": 512.0,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/xlang-ai/instructor-embedding",
+    "public_training_data": "https://drive.google.com/file/d/1vZ5c2oJNonGOvXzppNg5mHz24O6jcc52/view?usp=sharing",
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/hkunlp/instructor-base",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "OPP115ThirdPartySharingCollectionLegalBenchClassification",
+        "FEVER",
+        "OPP115DataRetentionLegalBenchClassification",
+        "OPP115UserChoiceControlLegalBenchClassification",
+        "NanoNQRetrieval",
+        "NQ",
+        "MSMARCO",
+        "COIRCodeSearchNetRetrieval",
+        "mMARCO-NL",
+        "OPP115PolicyChangeLegalBenchClassification",
+        "OPP115DataSecurityLegalBenchClassification",
+        "EmotionClassification",
+        "OPP115UserAccessEditAndDeletionLegalBenchClassification",
+        "BillSumCA",
+        "NewsClassification",
+        "QuoraRetrieval",
+        "HotpotQA",
+        "OPP115InternationalAndSpecificAudiencesLegalBenchClassification",
+        "SIQA",
+        "SciFact",
+        "CodeSearchNetRetrieval",
+        "OPP115DoNotTrackLegalBenchClassification",
+        "PIQA",
+        "AlphaNLI",
+        "OPP115FirstPartyCollectionUseLegalBenchClassification",
+        "NQHardNegatives",
+        "MSMARCOHardNegatives",
+        "AmazonPolarityClassification",
+        "FinancialPhrasebankClassification",
+        "STSBenchmark",
+        "STSBenchmarkMultilingualSTS",
+        "PawsXPairClassification",
+        "NQ-NL",
+        "YahooAnswersTopicsClassification",
+        "WinoGrande",
+        "NanoMSMARCORetrieval",
+        "ImdbClassification",
+        "YelpReviewFullClassification",
+        "BillSumUS",
+        "MSMARCO-PL",
+        "NQ-PL"
+    ],
+    "adapted_from": "sentence-transformers/gtr-t5-base",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@inproceedings{su_one_2023,\n    title = \"One Embedder, Any Task: Instruction-Finetuned Text Embeddings\",\n    author = \"Su, Hongjin  and\n      Shi, Weijia  and\n      Kasai, Jungo  and\n      Wang, Yizhong  and\n      Hu, Yushi  and\n      Ostendorf, Mari  and\n      Yih, Wen-tau  and\n      Smith, Noah A.  and\n      Zettlemoyer, Luke  and\n      Yu, Tao\",\n    editor = \"Rogers, Anna  and\n      Boyd-Graber, Jordan  and\n      Okazaki, Naoaki\",\n    booktitle = \"Findings of the {A}ssociation for {C}omputational {L}inguistics: {ACL} 2023\",\n    month = jul,\n    year = \"2023\",\n    address = \"Toronto, Canada\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2023.findings-acl.71/\",\n    doi = \"10.18653/v1/2023.findings-acl.71\",\n    pages = \"1102--1121\"\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "InstructSentenceTransformerModel",
+    "is_cross_encoder": false
+}
