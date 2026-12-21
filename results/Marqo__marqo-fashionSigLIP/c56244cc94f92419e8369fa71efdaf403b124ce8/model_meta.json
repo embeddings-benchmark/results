@@ -1,0 +1,49 @@
+{
+    "loader_kwargs": {
+        "device": "mps"
+    },
+    "name": "Marqo/marqo-fashionSigLIP",
+    "revision": "c56244cc94f92419e8369fa71efdaf403b124ce8",
+    "release_date": "2024-08-09",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 203155970,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 24576000,
+    "memory_usage_mb": 775.0,
+    "max_tokens": 64.0,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Transformers",
+        "ONNX",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/Marqo/marqo-fashionSigLIP",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": null,
+    "adapted_from": "google/siglip-base-patch16-224",
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "open_clip_torch>=2.31.0,<5"
+    ],
+    "loader": "openclip_loader",
+    "is_cross_encoder": false
+}
