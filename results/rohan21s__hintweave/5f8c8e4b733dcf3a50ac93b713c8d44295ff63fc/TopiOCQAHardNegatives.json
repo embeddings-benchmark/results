@@ -1,7 +1,8 @@
 {
+  "dataset_id": "mteb/TopiOCQA_validation_top_250_only_w_correct-v2",
   "dataset_revision": "b4cc09fb8bb3a9e0ce0f94dc69c96397a2a47c18",
   "task_name": "TopiOCQAHardNegatives",
-  "mteb_version": "2.28.6",
+  "mteb_version": "2.28.14",
   "scores": {
     "validation": [
       {
@@ -164,32 +165,46 @@
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.28.6"
+        "mteb_version": "2.28.14"
       }
     ]
   },
-  "evaluation_time": 129.3469408379999,
+  "evaluation_time": 229.90205057999998,
   "kg_co2_emissions": null,
-  "date": 1797177182.439698,
+  "date": 1797969598.845397,
   "evaluation_phases": [
     {
+      "name": "Data loading",
+      "start": 1.5003000015667567e-05,
+      "end": 3.1596396930000026,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 3.159657514999992,
+      "end": 3.159659803000011,
+      "split": "",
+      "subset": ""
+    },
+    {
       "name": "Encoding queries",
-      "start": 6.135999910839018e-06,
-      "end": 100.32633867000004,
+      "start": 3.308198491000013,
+      "end": 13.860148482,
       "split": "validation",
       "subset": "default"
     },
     {
       "name": "Searching corpus",
-      "start": 100.36949966399993,
-      "end": 122.02888612700008,
+      "start": 13.877575532999998,
+      "end": 228.234790388,
       "split": "validation",
       "subset": "default"
     },
     {
       "name": "Scoring",
-      "start": 125.98540497599993,
-      "end": 129.05635265499996,
+      "start": 228.51541546400003,
+      "end": 229.85808036800003,
       "split": "validation",
       "subset": "default"
     }
