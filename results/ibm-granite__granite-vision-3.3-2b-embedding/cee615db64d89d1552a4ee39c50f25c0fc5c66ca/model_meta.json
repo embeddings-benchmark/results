@@ -1,1 +1,46 @@
-{"name": "ibm-granite/granite-vision-3.3-2b-embedding", "revision": "cee615db64d89d1552a4ee39c50f25c0fc5c66ca", "release_date": "2025-06-11", "languages": ["eng-Latn"], "n_parameters": 2980000000, "memory_usage_mb": 4700.0, "max_tokens": 16384.0, "embed_dim": 128, "license": "apache-2.0", "open_weights": true, "public_training_code": "", "public_training_data": "", "framework": ["ColPali"], "reference": "https://huggingface.co/ibm-granite/granite-vision-3.3-2b-embedding", "similarity_fn_name": "max_sim", "use_instructions": true, "training_datasets": {}, "adapted_from": null, "superseded_by": null, "is_cross_encoder": null, "modalities": ["image", "text"], "loader": "GraniteVisionEmbeddingWrapper"}
+{
+    "loader_kwargs": {
+        "torch_dtype": "float16"
+    },
+    "name": "ibm-granite/granite-vision-3.3-2b-embedding",
+    "revision": "cee615db64d89d1552a4ee39c50f25c0fc5c66ca",
+    "release_date": "2025-06-11",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 2980000000,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 100671488,
+    "memory_usage_mb": 11351.0,
+    "max_tokens": 128000.0,
+    "embed_dim": 128,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/ibm-granite/granite-vision-3.3-2b-embedding",
+    "similarity_fn_name": "MaxSim",
+    "use_instructions": true,
+    "training_datasets": null,
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text"
+    ],
+    "model_type": [
+        "late-interaction"
+    ],
+    "citation": "@article{team_granite_2025,\n  title={Granite Vision: a lightweight, open-source multimodal model for enterprise Intelligence},\n  author={Granite Vision Team and Karlinsky, Leonid and Arbelle, Assaf and Daniels, Abraham and Nassar, Ahmed and Alfassi, Amit and Wu, Bo and Schwartz, Eli and Joshi, Dhiraj and Kondic, Jovana and Shabtay, Nimrod and Li, Pengyuan and Herzig, Roei and Abedin, Shafiq and Perek, Shaked and Harary, Sivan and Barzelay, Udi and Raz Goldfarb, Adi and Oliva, Aude and Wieles, Ben and Bhattacharjee, Bishwaranjan and Huang, Brandon and Auer, Christoph and Gutfreund, Dan and Beymer, David and Wood, David and Kuehne, Hilde and Hansen, Jacob and Shtok, Joseph and Wong, Ken and Bathen, Luis Angel and Mishra, Mayank and Lysak, Maksym and Dolfi, Michele and Yurochkin, Mikhail and Livathinos, Nikolaos and Harel, Nimrod and Azulai, Ophir and Naparstek, Oshri and de Lima, Rafael Teixeira and Panda, Rameswar and Doveh, Sivan and Gupta, Shubham and Das, Subhro and Zawad, Syed and Kim, Yusik and He, Zexue and Brooks, Alexander and Goodhart, Gabe and Govindjee, Anita and Leist, Derek and Ibrahim, Ibrahim and Soffer, Aya and Cox, David and Soule, Kate and Lastras, Luis and Desai, Nirmit and Ofek-koifman, Shila and Raghavan, Sriram and Syeda-Mahmood, Tanveer and Staar, Peter and Drory, Tal and Feris, Rogerio},\n  journal={arXiv preprint arXiv:2502.09927},\n  year={2025}\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "GraniteVisionEmbeddingWrapper",
+    "is_cross_encoder": false
+}

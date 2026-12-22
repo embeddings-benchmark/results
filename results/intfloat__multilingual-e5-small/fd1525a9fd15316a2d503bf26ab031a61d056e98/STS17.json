@@ -1,9 +1,58 @@
 {
   "dataset_revision": "faeb762787bd10488a50c8b5be4a3b82e411949c",
   "task_name": "STS17",
-  "mteb_version": "1.36.26",
+  "mteb_version": "2.28.6",
   "scores": {
     "test": [
+      {
+        "pearson": 0.767009,
+        "spearman": 0.767331,
+        "cosine_pearson": 0.767009,
+        "cosine_spearman": 0.767332,
+        "manhattan_pearson": 0.761823,
+        "manhattan_spearman": 0.765707,
+        "euclidean_pearson": 0.763498,
+        "euclidean_spearman": 0.767332,
+        "main_score": 0.767332,
+        "hf_subset": "ko-ko",
+        "languages": [
+          "kor-Hang"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "pearson": 0.745115,
+        "spearman": 0.746314,
+        "cosine_pearson": 0.745115,
+        "cosine_spearman": 0.746248,
+        "manhattan_pearson": 0.728906,
+        "manhattan_spearman": 0.745875,
+        "euclidean_pearson": 0.728111,
+        "euclidean_spearman": 0.746248,
+        "main_score": 0.746248,
+        "hf_subset": "ar-ar",
+        "languages": [
+          "ara-Arab"
+        ],
+        "mteb_version": "2.28.6"
+      },
+      {
+        "pearson": 0.624798,
+        "spearman": 0.613348,
+        "cosine_pearson": 0.624798,
+        "cosine_spearman": 0.613348,
+        "manhattan_pearson": 0.625599,
+        "manhattan_spearman": 0.599306,
+        "euclidean_pearson": 0.634942,
+        "euclidean_spearman": 0.613348,
+        "main_score": 0.613348,
+        "hf_subset": "en-ar",
+        "languages": [
+          "eng-Latn",
+          "ara-Arab"
+        ],
+        "mteb_version": "2.28.6"
+      },
       {
         "pearson": 0.868342,
         "spearman": 0.871582,
@@ -17,7 +66,8 @@
         "hf_subset": "en-en",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.28.6"
       },
       {
         "pearson": 0.716345,
@@ -33,11 +83,12 @@
         "languages": [
           "spa-Latn",
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.28.6"
       },
       {
         "pearson": 0.859414,
-        "spearman": 0.852711,
+        "spearman": 0.852705,
         "cosine_pearson": 0.859414,
         "cosine_spearman": 0.852723,
         "manhattan_pearson": 0.863047,
@@ -48,26 +99,154 @@
         "hf_subset": "es-es",
         "languages": [
           "spa-Latn"
-        ]
-      },
-      {
-        "pearson": 0.767009,
-        "spearman": 0.76733,
-        "cosine_pearson": 0.767009,
-        "cosine_spearman": 0.767332,
-        "manhattan_pearson": 0.761823,
-        "manhattan_spearman": 0.765707,
-        "euclidean_pearson": 0.763498,
-        "euclidean_spearman": 0.767332,
-        "main_score": 0.767332,
-        "hf_subset": "ko-ko",
-        "languages": [
-          "kor-Hang"
         ],
-        "mteb_version": "2.12.30"
+        "mteb_version": "2.28.6"
       }
     ]
   },
-  "evaluation_time": 0.07708168029785156,
-  "kg_co2_emissions": 1.4447413458729274e-06
+  "evaluation_time": 7.326439374941401,
+  "kg_co2_emissions": null,
+  "date": 1797348291.452348,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 1.4249992091208696e-05,
+      "end": 1.8158626249642111,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.8158777079661377,
+      "end": 1.8158786660060287,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 1.8293668329715729,
+      "end": 4.298975165991578,
+      "split": "test",
+      "subset": "ko-ko"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 4.2989837499917485,
+      "end": 6.208725665987004,
+      "split": "test",
+      "subset": "ko-ko"
+    },
+    {
+      "name": "Scoring",
+      "start": 6.208732875005808,
+      "end": 6.2215659999637865,
+      "split": "test",
+      "subset": "ko-ko"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 6.2320138329523616,
+      "end": 6.3502246249699965,
+      "split": "test",
+      "subset": "ar-ar"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 6.3502352079958655,
+      "end": 6.457622374990024,
+      "split": "test",
+      "subset": "ar-ar"
+    },
+    {
+      "name": "Scoring",
+      "start": 6.457628999953158,
+      "end": 6.4586829579784535,
+      "split": "test",
+      "subset": "ar-ar"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 6.4647384159616195,
+      "end": 6.560915374953765,
+      "split": "test",
+      "subset": "en-ar"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 6.560921957949176,
+      "end": 6.664664040959906,
+      "split": "test",
+      "subset": "en-ar"
+    },
+    {
+      "name": "Scoring",
+      "start": 6.664670915983152,
+      "end": 6.666175665974151,
+      "split": "test",
+      "subset": "en-ar"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 6.672887624998111,
+      "end": 6.773881874978542,
+      "split": "test",
+      "subset": "en-en"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 6.773889082949609,
+      "end": 6.868637040955946,
+      "split": "test",
+      "subset": "en-en"
+    },
+    {
+      "name": "Scoring",
+      "start": 6.868642957997508,
+      "end": 6.869583915977273,
+      "split": "test",
+      "subset": "en-en"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 6.875729791005142,
+      "end": 6.993007332959678,
+      "split": "test",
+      "subset": "es-en"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 6.993012916005682,
+      "end": 7.09145487495698,
+      "split": "test",
+      "subset": "es-en"
+    },
+    {
+      "name": "Scoring",
+      "start": 7.091459999966901,
+      "end": 7.0923433330026455,
+      "split": "test",
+      "subset": "es-en"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 7.098369332961738,
+      "end": 7.212316665973049,
+      "split": "test",
+      "subset": "es-es"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 7.212325707951095,
+      "end": 7.320666124986019,
+      "split": "test",
+      "subset": "es-es"
+    },
+    {
+      "name": "Scoring",
+      "start": 7.320671374967787,
+      "end": 7.3217843329766765,
+      "split": "test",
+      "subset": "es-es"
+    }
+  ]
 }

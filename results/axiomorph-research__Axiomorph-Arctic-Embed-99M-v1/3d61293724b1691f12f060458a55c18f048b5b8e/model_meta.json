@@ -1,0 +1,62 @@
+{
+    "loader_kwargs": {
+        "model_prompts": {
+            "query": "Represent this sentence for searching relevant passages: "
+        }
+    },
+    "name": "axiomorph-research/Axiomorph-Arctic-Embed-99M-v1",
+    "revision": "3d61293724b1691f12f060458a55c18f048b5b8e",
+    "release_date": "2026-12-14",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 99153600,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 23440896,
+    "memory_usage_mb": 378.0,
+    "max_tokens": 512.0,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "safetensors",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/axiomorph-research/Axiomorph-Arctic-Embed-99M-v1",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "FEVER",
+        "FEVER-NL",
+        "FEVERHardNegatives",
+        "HotpotQA",
+        "HotpotQA-NL",
+        "HotpotQA-PL",
+        "HotpotQAHardNegatives",
+        "NQ",
+        "NQ-NL",
+        "NQ-PL",
+        "NQHardNegatives"
+    ],
+    "adapted_from": "Snowflake/snowflake-arctic-embed-m-v1.5",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": [
+        "dmelcher5151"
+    ],
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
