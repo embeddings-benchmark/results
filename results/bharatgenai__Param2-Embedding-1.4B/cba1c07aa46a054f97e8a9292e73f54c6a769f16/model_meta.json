@@ -1,0 +1,93 @@
+{
+    "loader_kwargs": {
+        "instruction_template": "<function _instruction_template at 0x72df963151c0>",
+        "apply_instruction_to_passages": true,
+        "max_seq_length": 2048,
+        "prompts_dict": {
+            "SentimentAnalysisHindi": "Classify the sentiment of the given review:",
+            "BengaliSentimentAnalysis": "Classify the sentiment of the given review:",
+            "TweetSentimentClassification": "Classify the sentiment of the given social media post:",
+            "UrduRomanSentimentClassification": "Classify the sentiment of the given social media post:",
+            "GujaratiNewsClassification": "Classify the topic of the given news article:",
+            "MalayalamNewsClassification": "Classify the topic of the given news article:",
+            "NepaliNewsClassification": "Classify the topic of the given news article:",
+            "PunjabiNewsClassification": "Classify the topic of the given news article:",
+            "HindiDiscourseClassification": "Classify the discourse mode of the given text:"
+        },
+        "trust_remote_code": true,
+        "model_kwargs": {
+            "dtype": "bfloat16"
+        }
+    },
+    "name": "bharatgenai/Param2-Embedding-1.4B",
+    "revision": "cba1c07aa46a054f97e8a9292e73f54c6a769f16",
+    "release_date": "2026-12-15",
+    "languages": [
+        "eng-Latn",
+        "asm-Beng",
+        "ben-Beng",
+        "brx-Deva",
+        "doi-Deva",
+        "gom-Deva",
+        "guj-Gujr",
+        "hin-Deva",
+        "kan-Knda",
+        "kas-Arab",
+        "mai-Deva",
+        "mal-Mlym",
+        "mar-Deva",
+        "mni-Mtei",
+        "npi-Deva",
+        "ory-Orya",
+        "pan-Guru",
+        "san-Deva",
+        "sat-Olck",
+        "snd-Deva",
+        "tam-Taml",
+        "tel-Telu",
+        "urd-Arab"
+    ],
+    "n_parameters": 1420918784,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 262144000,
+    "memory_usage_mb": 3064.0,
+    "max_tokens": 2048.0,
+    "embed_dim": 2048,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/bharatgenai/Param2-Embedding-1.4B",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "MrTidyRetrieval",
+        "SQuAD",
+        "PAQ",
+        "NQ"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "sentence-transformers>=6.3.0",
+        "transformers>=4.57.0"
+    ],
+    "loader": "InstructSentenceTransformerModel",
+    "is_cross_encoder": false
+}
