@@ -1,1 +1,52 @@
-{"name": "sdadas/mmlw-roberta-base", "revision": "0ac7f23f6c96af601fa6a17852bd08d5136d6365", "release_date": "2023-11-17", "languages": ["pol-Latn"], "n_parameters": 124442880, "memory_usage_mb": 475.0, "max_tokens": 514.0, "embed_dim": 768, "license": "apache-2.0", "open_weights": true, "public_training_code": null, "public_training_data": null, "framework": ["PyTorch"], "reference": "https://huggingface.co/sdadas/mmlw-roberta-base", "similarity_fn_name": "cosine", "use_instructions": null, "training_datasets": {"MSMARCO": ["train"]}, "adapted_from": "sdadas/polish-roberta-base-v2", "superseded_by": null, "is_cross_encoder": null, "modalities": ["text"], "loader": null}
+{
+    "loader_kwargs": {
+        "model_prompts": {
+            "query": "zapytanie: ",
+            "document": ""
+        },
+        "device": "cpu"
+    },
+    "name": "sdadas/mmlw-roberta-base",
+    "revision": "0ac7f23f6c96af601fa6a17852bd08d5136d6365",
+    "release_date": "2023-11-17",
+    "languages": [
+        "pol-Latn"
+    ],
+    "n_parameters": 124442880,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 38400768,
+    "memory_usage_mb": 475.0,
+    "max_tokens": 514.0,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers",
+        "safetensors",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/sdadas/mmlw-roberta-base",
+    "similarity_fn_name": "cosine",
+    "use_instructions": null,
+    "training_datasets": [
+        "MSMARCO"
+    ],
+    "adapted_from": "sdadas/polish-roberta-base-v2",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@inproceedings{dadas_pirb_2024,\n  address = {Torino, Italia},\n  archiveprefix = {arXiv},\n  author = {Dadas, Slawomir and Pere{\\l}kiewicz, Micha{\\l} and Po{\\'s}wiata, Rafa{\\l}},\n  booktitle = {Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation ({LREC}-{COLING} 2024)},\n  editor = {Calzolari, Nicoletta and Kan, Min-Yen and Hoste, Veronique and Lenci, Alessandro and Sakti, Sakriani and Xue, Nianwen},\n  eprint = {2402.13350},\n  month = {may},\n  pages = {12761--12774},\n  publisher = {ELRA and ICCL},\n  title = {{PIRB}: A Comprehensive Benchmark of {P}olish Dense and Hybrid Text Retrieval Methods},\n  url = {https://aclanthology.org/2024.lrec-main.1117/},\n  year = {2024},\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
