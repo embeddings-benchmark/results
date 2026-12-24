@@ -1,1 +1,52 @@
-{"name": "Lajavaness/bilingual-embedding-small", "revision": "ed4a1dd814de0db81d4a4e287c296a03194463e3", "release_date": "2024-07-17", "languages": ["fra-Latn", "eng-Latn"], "n_parameters": 117653760, "memory_usage_mb": 449.0, "max_tokens": 512.0, "embed_dim": 384, "license": "apache-2.0", "open_weights": true, "public_training_code": null, "public_training_data": null, "framework": ["PyTorch", "Sentence Transformers"], "reference": "https://huggingface.co/Lajavaness/bilingual-embedding-small", "similarity_fn_name": "cosine", "use_instructions": null, "training_datasets": {"STSBenchmark": ["train"], "STSBenchmarkMultilingualSTS": ["train"], "XNLI": ["train"]}, "adapted_from": "dangvantuan/bilingual_impl", "superseded_by": null, "is_cross_encoder": null, "modalities": ["text"], "loader": "sentence_transformers_loader"}
+{
+    "loader_kwargs": {
+        "trust_remote_code": true,
+        "device": "cpu"
+    },
+    "name": "Lajavaness/bilingual-embedding-small",
+    "revision": "ed4a1dd814de0db81d4a4e287c296a03194463e3",
+    "release_date": "2024-07-17",
+    "languages": [
+        "fra-Latn",
+        "eng-Latn"
+    ],
+    "n_parameters": 117653760,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 96014208,
+    "memory_usage_mb": 449.0,
+    "max_tokens": 512.0,
+    "embed_dim": 384,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers",
+        "safetensors",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/Lajavaness/bilingual-embedding-small",
+    "similarity_fn_name": "cosine",
+    "use_instructions": null,
+    "training_datasets": [
+        "XNLI",
+        "STSBenchmarkMultilingualSTS",
+        "STSBenchmark"
+    ],
+    "adapted_from": "dangvantuan/bilingual_impl",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@inproceedings{conneau_unsupervised_2020,\n  address = {Online},\n  author = {Conneau, Alexis and Khandelwal, Kartikay and Goyal, Naman and Chaudhary, Vishrav and Wenzek, Guillaume and Guzm{\\'a}n, Francisco and Grave, Edouard and Ott, Myle and Zettlemoyer, Luke and Stoyanov, Veselin},\n  booktitle = {Proceedings of the 58th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics},\n  doi = {10.18653/v1/2020.acl-main.747},\n  editor = {Jurafsky, Dan and Chai, Joyce and Schluter, Natalie and Tetreault, Joel},\n  month = {jul},\n  pages = {8440--8451},\n  publisher = {Association for Computational Linguistics},\n  title = {Unsupervised Cross-lingual Representation Learning at Scale},\n  url = {https://aclanthology.org/2020.acl-main.747/},\n  year = {2020},\n}\n\n@misc{reimers_sentence-bert_2019,\n  archiveprefix = {arXiv},\n  author = {Nils Reimers and Iryna Gurevych},\n  eprint = {1908.10084},\n  primaryclass = {cs.CL},\n  title = {Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks},\n  url = {https://arxiv.org/abs/1908.10084},\n  year = {2019},\n}\n\n@article{thakur_augmented_2020,\n  title={Augmented SBERT: Data Augmentation Method for Improving Bi-Encoders for Pairwise Sentence Scoring Tasks},\n  author={Thakur, Nandan and Reimers, Nils and Daxenberger, Johannes and Gurevych, Iryna},\n  journal={arXiv e-prints},\n  pages={arXiv--2010},\n  year={2020}\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}

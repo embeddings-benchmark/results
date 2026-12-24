@@ -1,0 +1,53 @@
+{
+    "loader_kwargs": {},
+    "name": "olaverse/MIST-Embed-VL-1.0",
+    "revision": "c2503dabcf5db6766231958f0ed138b5f79af688",
+    "release_date": "2026-12-23",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 2127532032,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 311164928,
+    "memory_usage_mb": 7629.0,
+    "max_tokens": 32768.0,
+    "embed_dim": 2048,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/olaverse/MIST-Embed-VL-1.0",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "MIRACLRetrieval",
+        "MIRACLRetrievalHardNegatives",
+        "MIRACLReranking",
+        "WebFAQRetrieval"
+    ],
+    "adapted_from": "Qwen/Qwen3-VL-Embedding-2B",
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text",
+        "video"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "multimodal-sbert"
+    ],
+    "loader": "Qwen3VLEmbeddingWrapper",
+    "is_cross_encoder": false
+}
