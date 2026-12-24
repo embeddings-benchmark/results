@@ -1,67 +1,67 @@
 {
-    "loader_kwargs": {
-        "trust_remote_code": true,
-        "model_kwargs": {
-            "dtype": "bfloat16"
-        },
-        "model_prompts": {
-            "query": "Y\u00f6nerge: Bir soru verildi\u011finde, soruyu yan\u0131tlayan pasajlar\u0131 getirin\nSorgu: ",
-            "document": "",
-            "Retrieval-query": "Y\u00f6nerge: Bir soru verildi\u011finde, soruyu yan\u0131tlayan pasajlar\u0131 getirin\nSorgu: ",
-            "Retrieval-document": "",
-            "Reranking-query": "Y\u00f6nerge: Bir soru verildi\u011finde, soruyu yan\u0131tlayan pasajlar\u0131 getirin\nSorgu: ",
-            "Reranking-document": "",
-            "Classification": "Y\u00f6nerge: Verilen metni s\u0131n\u0131fland\u0131r\u0131n\nSorgu: ",
-            "MultilabelClassification": "Y\u00f6nerge: Verilen metni s\u0131n\u0131fland\u0131r\u0131n\nSorgu: ",
-            "Clustering": "Y\u00f6nerge: Verilen metnin konusunu veya temas\u0131n\u0131 belirleyin\nSorgu: ",
-            "STS": "Y\u00f6nerge: Anlamsal olarak benzer metni getirin\nSorgu: ",
-            "PairClassification": "Y\u00f6nerge: Anlamsal olarak benzer metni getirin\nSorgu: ",
-            "BitextMining": "Y\u00f6nerge: Anlamsal olarak benzer metni getirin\nSorgu: "
-        }
+  "loader_kwargs": {
+    "trust_remote_code": true,
+    "model_kwargs": {
+      "dtype": "bfloat16"
     },
-    "name": "BILGEM-AI/Bilge-embedding-1B",
-    "revision": "6bbb99d95649c27e6787f6fb1e54c2d059a3c41c",
-    "release_date": "2026-12-11",
-    "languages": [
-        "tur-Latn",
-        "eng-Latn"
-    ],
-    "n_parameters": 1268058112,
-    "n_active_parameters_override": null,
-    "n_embedding_parameters": 294912000,
-    "memory_usage_mb": 2419.0,
-    "max_tokens": 8192.0,
-    "embed_dim": 2048,
-    "license": "bilge-community-1.0",
-    "open_weights": true,
-    "public_training_code": null,
-    "public_training_data": null,
-    "framework": [
-        "Sentence Transformers",
-        "PyTorch",
-        "Transformers",
-        "safetensors"
-    ],
-    "reference": "https://huggingface.co/BILGEM-AI/Bilge-embedding-1B",
-    "similarity_fn_name": "cosine",
-    "use_instructions": true,
-    "training_datasets": null,
-    "adapted_from": null,
-    "superseded_by": null,
-    "modalities": [
-        "text"
-    ],
-    "model_type": [
-        "dense"
-    ],
-    "citation": "@techreport{bilge2026,\n  title       = {Bilge: A Family of Turkish-First Large Language Models},\n  author      = {{T\u00dcB\u0130TAK B\u0130LGEM Bilge Team}},\n  institution = {T\u00dcB\u0130TAK B\u0130LGEM},\n  year        = {2026},\n  doi         = {10.5281/zenodo.25545823},\n  url         = {https://doi.org/10.5281/zenodo.25545823}\n}",
-    "contacts": null,
-    "experiment_kwargs": null,
-    "output_dtypes": "float32",
-    "extra_requirements_groups": [
-        "sentence-transformers>=5.0.0",
-        "transformers>=4.57.1"
-    ],
-    "loader": "SentenceTransformerEncoderWrapper",
-    "is_cross_encoder": false
+    "model_prompts": {
+      "query": "Yönerge: Bir soru verildiğinde, soruyu yanıtlayan pasajları getirin\nSorgu: ",
+      "document": "",
+      "Retrieval-query": "Yönerge: Bir soru verildiğinde, soruyu yanıtlayan pasajları getirin\nSorgu: ",
+      "Retrieval-document": "",
+      "Reranking-query": "Yönerge: Bir soru verildiğinde, soruyu yanıtlayan pasajları getirin\nSorgu: ",
+      "Reranking-document": "",
+      "Classification": "Yönerge: Verilen metni sınıflandırın\nSorgu: ",
+      "MultilabelClassification": "Yönerge: Verilen metni sınıflandırın\nSorgu: ",
+      "Clustering": "Yönerge: Verilen metnin konusunu veya temasını belirleyin\nSorgu: ",
+      "STS": "Yönerge: Anlamsal olarak benzer metni getirin\nSorgu: ",
+      "PairClassification": "Yönerge: Anlamsal olarak benzer metni getirin\nSorgu: ",
+      "BitextMining": "Yönerge: Anlamsal olarak benzer metni getirin\nSorgu: "
+    }
+  },
+  "name": "BILGEM-AI/Bilge-embedding-1B",
+  "revision": "6bbb99d95649c27e6787f6fb1e54c2d059a3c41c",
+  "release_date": "2026-12-11",
+  "languages": [
+    "tur-Latn",
+    "eng-Latn"
+  ],
+  "n_parameters": 1268058112,
+  "n_active_parameters_override": null,
+  "n_embedding_parameters": 294912000,
+  "memory_usage_mb": 2419.0,
+  "max_tokens": 8192.0,
+  "embed_dim": 2048,
+  "license": "https://bilge.gov.tr/license",
+  "open_weights": true,
+  "public_training_code": null,
+  "public_training_data": null,
+  "framework": [
+    "Sentence Transformers",
+    "PyTorch",
+    "Transformers",
+    "safetensors"
+  ],
+  "reference": "https://huggingface.co/BILGEM-AI/Bilge-embedding-1B",
+  "similarity_fn_name": "cosine",
+  "use_instructions": true,
+  "training_datasets": null,
+  "adapted_from": null,
+  "superseded_by": null,
+  "modalities": [
+    "text"
+  ],
+  "model_type": [
+    "dense"
+  ],
+  "citation": "@techreport{bilge2026,\n  title       = {Bilge: A Family of Turkish-First Large Language Models},\n  author      = {{TÜBİTAK BİLGEM Bilge Team}},\n  institution = {TÜBİTAK BİLGEM},\n  year        = {2026},\n  doi         = {10.5281/zenodo.25545823},\n  url         = {https://doi.org/10.5281/zenodo.25545823}\n}",
+  "contacts": null,
+  "experiment_kwargs": null,
+  "output_dtypes": "float32",
+  "extra_requirements_groups": [
+    "sentence-transformers>=5.0.0",
+    "transformers>=4.57.1"
+  ],
+  "loader": "SentenceTransformerEncoderWrapper",
+  "is_cross_encoder": false
 }
