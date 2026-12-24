@@ -1,0 +1,58 @@
+{
+    "loader_kwargs": {
+        "model_kwargs": {
+            "dtype": "bfloat16"
+        }
+    },
+    "name": "JYKIM-AI/RB-LTM-EMBED-V1",
+    "revision": "8a1f4a8c5be4ac26934d0734bc405849fd698b80",
+    "release_date": "2026-12-24",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 7952683008,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 536870912,
+    "memory_usage_mb": 15169.0,
+    "max_tokens": 4096.0,
+    "embed_dim": 4096,
+    "license": "openmdw-1.1",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/JYKIM-AI/RB-LTM-EMBED-V1",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "SQuAD",
+        "FriendsQA",
+        "Molweni",
+        "PersonaMem-v2"
+    ],
+    "adapted_from": "nvidia/Nemotron-3-Embed-8B-BF16",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": [
+        "JaeyoungReboott"
+    ],
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "sentence-transformers>=6.3.0",
+        "transformers[torch]>=5.27.1"
+    ],
+    "loader": "RBLTMEmbedWrapper",
+    "is_cross_encoder": false
+}
