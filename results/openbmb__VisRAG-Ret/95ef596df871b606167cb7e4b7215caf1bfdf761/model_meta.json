@@ -1,0 +1,55 @@
+{
+    "loader_kwargs": {
+        "torch_dtype": "bfloat16"
+    },
+    "name": "openbmb/VisRAG-Ret",
+    "revision": "95ef596df871b606167cb7e4b7215caf1bfdf761",
+    "release_date": "2024-10-14",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 3434965792,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 284488704,
+    "memory_usage_mb": 13103.0,
+    "max_tokens": 4096.0,
+    "embed_dim": 2304,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/OpenBMB/VisRAG",
+    "public_training_data": "https://huggingface.co/collections/openbmb/visrag-6717bbfb471bb018a49f1c69",
+    "framework": [
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/openbmb/VisRAG-Ret",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "VisRAGRetSlideVQA",
+        "VisRAGRetArxivQA",
+        "VisRAGRetMPDocVQA",
+        "VisRAGRetInfoVQA",
+        "VisRAGRetPlotQA",
+        "VisRAGRetChartQA"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@inproceedings{yu2024visrag,\n  archiveprefix = {arXiv},\n  author = {Shi Yu and Chaoyue Tang and Bokai Xu and Junbo Cui and Junhao Ran and Yukun Yan and Zhenghao Liu and Shuo Wang and Xu Han and Zhiyuan Liu and Maosong Sun},\n  booktitle = {The Thirteenth International Conference on Learning Representations},\n  eprint = {2410.10594},\n  title = {Vis{RAG}: Vision-based Retrieval-augmented Generation on Multi-modality Documents},\n  url = {https://openreview.net/forum?id=zG459X3Xge},\n  year = {2025},\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "visrag-ret"
+    ],
+    "loader": "VisRAGRetWrapper",
+    "is_cross_encoder": false
+}
