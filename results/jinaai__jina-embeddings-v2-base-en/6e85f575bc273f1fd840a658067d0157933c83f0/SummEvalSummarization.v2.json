@@ -1,24 +1,64 @@
 {
+  "dataset_id": "mteb/summeval",
   "dataset_revision": "cda12ad7615edc362dbf25a00fdd61d3b1eaf93c",
   "task_name": "SummEvalSummarization.v2",
-  "mteb_version": "1.18.0",
+  "mteb_version": "2.28.16",
   "scores": {
     "test": [
       {
-        "pearson": 0.072563,
-        "spearman": 0.060433,
-        "cosine_spearman": 0.060433,
-        "cosine_pearson": 0.072563,
-        "dot_spearman": 0.060433,
-        "dot_pearson": 0.072563,
-        "main_score": 0.060433,
+        "pearson": 0.362585,
+        "spearman": 0.316391,
+        "cosine_spearman": 0.316391,
+        "cosine_pearson": 0.362585,
+        "dot_pearson": 0.362585,
+        "dot_spearman": 0.316391,
+        "main_score": 0.316391,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.28.16"
       }
     ]
   },
-  "evaluation_time": 2.6569976806640625,
-  "kg_co2_emissions": 0.00013663374866751488
+  "evaluation_time": 9.802525706998495,
+  "kg_co2_emissions": null,
+  "date": 1798171558.786631,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 3.6250003176974133e-06,
+      "end": 0.7264581250001356,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.7264670000004116,
+      "end": 0.7264680830012367,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding human summaries",
+      "start": 0.7336652080011845,
+      "end": 2.872257417000583,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding machine summaries",
+      "start": 2.872270292000394,
+      "end": 7.194008417000077,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 7.194161958001132,
+      "end": 9.731294125000204,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
