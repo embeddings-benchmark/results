@@ -1,1 +1,78 @@
-{"name": "jinaai/jina-embeddings-v2-base-en", "revision": "6e85f575bc273f1fd840a658067d0157933c83f0", "release_date": "2023-09-27", "languages": ["eng-Latn"], "n_parameters": 137000000, "max_tokens": 8192.0, "embed_dim": 768, "license": "apache-2.0", "open_weights": true, "public_training_code": null, "framework": ["Sentence Transformers", "PyTorch"], "reference": "https://huggingface.co/jinaai/jina-embeddings-v2-base-en", "similarity_fn_name": "cosine", "use_instructions": false, "training_datasets": null, "adapted_from": null, "superseded_by": null, "loader": null}
+{
+    "loader_kwargs": {
+        "trust_remote_code": true,
+        "device": "mps"
+    },
+    "name": "jinaai/jina-embeddings-v2-base-en",
+    "revision": "6e85f575bc273f1fd840a658067d0157933c83f0",
+    "release_date": "2023-09-27",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 137368320,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 23445504,
+    "memory_usage_mb": 262.0,
+    "max_tokens": 8192.0,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "ONNX",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/jinaai/jina-embeddings-v2-base-en",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "ELI5",
+        "SentenceCompression",
+        "YahooAnswers",
+        "Tmdb",
+        "MsCocoCaptions",
+        "StackExchange",
+        "TrivialQA",
+        "MSMARCO",
+        "FEVER",
+        "SimpleWikipedia",
+        "WikiAnswers",
+        "TweetQA",
+        "CC-NEWS",
+        "HotpotQA",
+        "Flickr30k",
+        "S2ORC",
+        "Squad2",
+        "GooAQ",
+        "ESCI",
+        "QuoraQA",
+        "AmazonQA",
+        "PAQ",
+        "NQ",
+        "Specter",
+        "XMarket",
+        "SNLI",
+        "WikiHow",
+        "NegationDataset"
+    ],
+    "adapted_from": "jina-bert-base-en-v1",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@misc{gunther_jina_2023,\n      title={Jina Embeddings 2: 8192-Token General-Purpose Text Embeddings for Long Documents},\n      author={Michael G\u00fcnther and Jackmin Ong and Isabelle Mohr and Alaeddine Abdessalem and Tanguy Abel and Mohammad Kalim Akram and Susana Guzman and Georgios Mastrapas and Saba Sturua and Bo Wang and Maximilian Werk and Nan Wang and Han Xiao},\n      year={2023},\n      eprint={2310.19923},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "transformers<5"
+    ],
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
