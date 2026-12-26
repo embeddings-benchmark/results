@@ -1,0 +1,58 @@
+{
+    "loader_kwargs": {},
+    "name": "Alibaba-NLP/gme-Qwen2-VL-7B-Instruct",
+    "revision": "477027a6480f8630363be77751f169cc3434b673",
+    "release_date": "2024-12-24",
+    "languages": [
+        "eng-Latn",
+        "cmn-Hans"
+    ],
+    "n_parameters": 7746378240,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 544997376,
+    "memory_usage_mb": 31629.0,
+    "max_tokens": 32768.0,
+    "embed_dim": 3584,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers",
+        "safetensors",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/Alibaba-NLP/gme-Qwen2-VL-7B-Instruct",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "FEVER",
+        "NanoNQRetrieval",
+        "MSMARCO",
+        "HotpotQA",
+        "NQHardNegatives",
+        "HotpotQAHardNegatives",
+        "NQ",
+        "NQ-PL",
+        "HotpotQA-PL"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@misc{zhang2024gme,\n      title={GME: Improving Universal Multimodal Retrieval by Multimodal LLMs},\n      author={Zhang, Xin and Zhang, Yanzhao and Xie, Wen and Li, Mingxin and Dai, Ziqi and Long, Dingkun and Xie, Pengjun and Zhang, Meishan and Li, Wenjie and Zhang, Min},\n      year={2024},\n      eprint={2412.16855},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={http://arxiv.org/abs/2412.16855}\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float16",
+    "extra_requirements_groups": [
+        "gme"
+    ],
+    "loader": "GmeQwen2VL",
+    "is_cross_encoder": false
+}
