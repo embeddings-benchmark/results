@@ -1,21 +1,66 @@
 {
   "dataset_revision": "d9cabab388cb32bc071a1601ef68cb2f70ca0ba7",
   "task_name": "FER2013ZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.349958,
-        "main_score": 0.349958,
+        "accuracy": 0.349819,
+        "f1": 0.305616,
+        "f1_weighted": 0.350307,
+        "precision": 0.350921,
+        "precision_weighted": 0.40557,
+        "recall": 0.308731,
+        "recall_weighted": 0.349819,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.349819,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 550.1432690620422,
+  "evaluation_time": 79.28165832097875,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793416753.920581,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.0889869928359985e-06,
+      "end": 0.2658367159892805,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.2658579659764655,
+      "end": 0.2671640169573948,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.2699212809675373,
+      "end": 6.455145126965363,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 6.457317655964289,
+      "end": 76.1306453020079,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 76.1307184729958,
+      "end": 76.22682639199775,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

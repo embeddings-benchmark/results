@@ -1,28 +1,65 @@
 {
   "dataset_revision": "b0fddb56ed78048fa8b90373c8a3cfc37b684831",
   "task_name": "STSBenchmark",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "pearson": 0.872814,
-        "spearman": 0.876702,
-        "cosine_pearson": 0.872814,
-        "cosine_spearman": 0.876702,
-        "manhattan_pearson": 0.866441,
-        "manhattan_spearman": 0.87497,
-        "euclidean_pearson": 0.868748,
-        "euclidean_spearman": 0.876646,
-        "main_score": 0.876702,
+        "pearson": 0.872845,
+        "spearman": 0.876614,
+        "cosine_pearson": 0.872845,
+        "cosine_spearman": 0.876614,
+        "manhattan_pearson": 0.866397,
+        "manhattan_spearman": 0.874872,
+        "euclidean_pearson": 0.868718,
+        "euclidean_spearman": 0.876625,
+        "main_score": 0.876614,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 57.75682497024536,
+  "evaluation_time": 15.08214334200602,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793442990.939375,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 1.0360032320022583e-05,
+      "end": 0.1059194850968197,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.1059313650475815,
+      "end": 0.10593312501441687,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.12464097305200994,
+      "end": 7.687822186038829,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 7.687910756096244,
+      "end": 15.005695632076822,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 15.005755492020398,
+      "end": 15.063164574094117,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

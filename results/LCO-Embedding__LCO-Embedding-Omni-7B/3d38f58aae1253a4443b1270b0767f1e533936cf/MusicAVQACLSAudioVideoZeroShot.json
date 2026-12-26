@@ -1,21 +1,52 @@
 {
   "dataset_revision": "29f50ae80ad4e8c1cfdbc0148aefe6fe050833dd",
   "task_name": "MusicAVQACLSAudioVideoZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.636577,
-        "main_score": 0.636577,
+        "accuracy": 0.651231,
+        "f1": 0.650646,
+        "f1_weighted": 0.63212,
+        "precision": 0.708128,
+        "precision_weighted": 0.688768,
+        "recall": 0.663105,
+        "recall_weighted": 0.651231,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.651231,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 6334.51210975647,
+  "evaluation_time": 6685.273365741014,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1794026043.078532,
+  "evaluation_phases": [
+    {
+      "name": "Encoding labels",
+      "start": 5.151989171281457e-06,
+      "end": 0.40091245199437253,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 0.40099699498387054,
+      "end": 6682.298841798998,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 6682.298866693978,
+      "end": 6682.629209213977,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
