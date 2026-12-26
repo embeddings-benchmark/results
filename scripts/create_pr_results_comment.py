@@ -24,7 +24,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
 import logging
 import subprocess
 from collections import defaultdict
@@ -33,10 +32,11 @@ from pathlib import Path
 import mteb
 import pandas as pd
 from mteb import AbsTask
+from mteb.models import ModelMeta
+from mteb.results import BenchmarkResults
 from mteb.cache import ResultCache
 
 ModelName = str
-ModelRevision = str
 
 # Default reference models to compare against
 REFERENCE_MODELS: list[str] = [
@@ -66,7 +66,7 @@ def get_diff_from_main() -> list[str]:
 
 def extract_new_models_and_tasks(
     differences: list[str],
-) -> dict[tuple[ModelName, ModelRevision], list[AbsTask]]:
+) -> dict[ModelMeta, list[AbsTask]]:
     diffs = [repo_path / diff for diff in differences]
     result_diffs = filter(
         lambda p: p.exists() and p.suffix == ".json" and p.name != "model_meta.json",
@@ -79,9 +79,7 @@ def extract_new_models_and_tasks(
         task_name = diff.stem
 
         with model_meta.open("r") as f:
-            model_meta = json.load(f)
-            model_name = model_meta["name"]
-            revision = model_meta["revision"]
+            model_meta = ModelMeta.model_validate_json_resolved(f.read())
 
         with diff.open("r") as f:
             task_result = json.load(f)
@@ -96,28 +94,60 @@ def extract_new_models_and_tasks(
         task = mteb.get_task(
             task_name, eval_splits=list(splits), hf_subsets=list(subsets)
         )
-        models_tasks[(model_name, revision)].append(task)
+        models_tasks[model_meta].append(task)
 
     return models_tasks
 
 
+def _label_experiments(results: BenchmarkResults) -> BenchmarkResults:
+    """Give experiments distinct names before MTEB groups scores by model and revision."""
+    return BenchmarkResults(
+        model_results=[
+            result.model_copy(update={"model_name": result.model_meta.model_name_with_experiment})
+            if result.model_meta and result.model_meta.experiment_kwargs
+            else result
+            for result in results
+        ]
+    )
+
+
 def create_comparison_table(
-    model: ModelName,
-    new_model_revision: str,
+    model_meta: ModelMeta,
     tasks: list[AbsTask],
     reference_models: list[ModelName],
     models_in_pr: list[ModelName],
-) -> tuple[pd.DataFrame, list[str], set[str]]:
-    models = [model] + reference_models
+) -> tuple[pd.DataFrame, list[str], set[str] | None]:
+    model = model_meta.name
+    new_model_revision = model_meta.revision
     max_col_name = "Max result"
     max_model_col_name = "Model with max result"
     task_col_name = "task_name"
     in_training_col_name = "In Training Data"
 
-    results = cache.load_results(models=models, tasks=tasks, validate_and_filter=True)
+    # Preserve the changed revision and experiment kwargs. String queries
+    # otherwise exclude experiments under ResultCache's MATCH_KWARGS default.
+    submitted = cache.load_results(
+        models=[model_meta] if model_meta.experiment_kwargs else [model],
+        tasks=tasks, validate_and_filter=True,
+    )
+    if model_meta.experiment_kwargs and model in reference_models:
+        submitted = _label_experiments(submitted)
+        model = model_meta.model_name_with_experiment
+    references = (
+        cache.load_results(models=reference_models, tasks=tasks, validate_and_filter=True)
+        if reference_models else BenchmarkResults(model_results=[])
+    )
+    results = BenchmarkResults(model_results=[*submitted.model_results, *references.model_results])
     df = results.to_dataframe(include_model_revision=True)
     if "is_public" in df.columns:
-        df.drop(columns=["is_public"], inplace=True)
+        df.drop(columns=["is_public"], level=0, inplace=True)
+    if isinstance(df.columns, pd.MultiIndex) and "experiment_id" in df.columns.names:
+        # The submitted variant was selected above; keep the report's existing
+        # model/revision columns across both MTEB dataframe APIs.
+        columns = df.columns.droplevel("experiment_id")
+        if not columns.is_unique:
+            raise ValueError("Multiple experiment variants remain in one comparison table")
+        df.columns = columns
     new_df_columns = []
     columns_to_merge = defaultdict(list)
     new_model_revisions = []
@@ -143,22 +173,25 @@ def create_comparison_table(
             df.rename(columns={cols[0]: model_name}, inplace=True)
 
     if df.empty:
-        raise ValueError(f"No results found for models {models} on tasks {tasks}")
+        raise ValueError(f"No results found for models {[model, *reference_models]} on tasks {tasks}")
 
     df[max_col_name] = None
     df[max_model_col_name] = ''
     df[in_training_col_name] = False
-    task_results = cache.load_results(tasks=tasks, validate_and_filter=True)
-    task_results = task_results.join_revisions()
+    task_results = cache.load_results(
+        tasks=tasks, validate_and_filter=True, load_experiments="match_name"
+    )
+    # Join revisions before labeling so MTEB can still look up the canonical revision.
+    competitors = _label_experiments(task_results.join_revisions())
+    task_results_df = competitors.to_dataframe(format="long", include_model_revision=True)
+    if task_results_df.empty:
+        task_results_df = pd.DataFrame(columns=["task_name", "score", "model_name"])
+    else:
+        task_results_df = task_results_df[~task_results_df["model_name"].isin(models_in_pr)].copy()
+        # Some scores are percentages.
+        task_results_df.loc[task_results_df["score"] > 1, "score"] /= 100
 
-    task_results_df = task_results.to_dataframe(format="long")
-    # some scores are in percentage, convert them to decimal
-    task_results_df.loc[task_results_df["score"] > 1, "score"] /= 100
-    # remove results of models in this pr from max score calculation
-    task_results_df = task_results_df[~task_results_df["model_name"].isin(models_in_pr)]
-
-    model_meta = mteb.get_model_meta(model)
-    all_training_datasets: set[str] = model_meta.get_training_datasets()
+    all_training_datasets = model_meta.get_training_datasets()
 
     if all_training_datasets:
         df.loc[
@@ -188,24 +221,17 @@ def create_comparison_table(
                 high_model_performance_tasks.append(task_name)
 
     averages: dict[str, float | None] = {}
-    index_columns = defaultdict(list)
-    # models with revisions if exists
     for col in df.columns:
-        if col != in_training_col_name:
-            index_columns[col.split("__")[0]].append(col)
-    for col in models + [max_col_name]:
-        available_columns = index_columns.get(col)
-        if available_columns is None:
+        if col in (task_col_name, in_training_col_name, max_model_col_name):
             continue
-        for cur_col in available_columns:
-            numeric = pd.to_numeric(df[cur_col], errors="coerce")
-            avg = numeric.mean()
-            averages[cur_col] = avg if not pd.isna(avg) else None
+        avg = pd.to_numeric(df[col], errors="coerce").mean()
+        averages[col] = avg if pd.notna(avg) else None
 
     avg_row = pd.DataFrame(
         {
             task_col_name: ["**Average**"],
             in_training_col_name: ["-"],
+            max_model_col_name: ["-"],
             **{col: [val] for col, val in averages.items()},
         }
     )
@@ -245,9 +271,9 @@ def highlight_max_bold(
     new_df_columns = []
     at_least_one_revision = False
     for col in result_df.columns:
-        if "__" in col:
+        if "__" in col and not col.endswith(")"):
             at_least_one_revision = True
-            model_name, revision = col.split("__")
+            model_name, revision = col.rsplit("__", 1)
             revisions.append(revision)
             new_df_columns.append(model_name)
         elif col == "task_name":
@@ -271,15 +297,13 @@ def highlight_max_bold(
 
 
 def generate_markdown_content(
-    model_tasks: dict[ModelName, list[AbsTask]], reference_models: list[str]
+    model_tasks: dict[ModelMeta, list[AbsTask]], reference_models: list[str]
 ) -> str:
     if not model_tasks:
         return "# Model Results Comparison\n\nNo new model results found in this PR."
 
-    all_tasks = sorted(
-        {t.metadata.name for tasks in model_tasks.values() for t in tasks}
-    )
-    new_models = [model_name for model_name, revision in model_tasks.keys()]
+    new_models = list(dict.fromkeys(meta.name for meta in model_tasks))
+    submitted_runs = [meta.model_name_with_experiment for meta in model_tasks]
 
     parts: list[str] = [
         "# Model Results Comparison",
@@ -289,11 +313,19 @@ def generate_markdown_content(
         "",
     ]
 
-    for (model_name, revision), tasks in model_tasks.items():
-        parts.append(f"## Results for `{model_name}`")
+    for model_meta, tasks in model_tasks.items():
+        parts.append(f"## Results for `{model_meta.model_name_with_experiment}`")
+        if model_meta.experiment_kwargs:
+            parts.extend([
+                "",
+                "```json",
+                json.dumps(model_meta.experiment_kwargs, indent=2, ensure_ascii=False),
+                "```",
+                "",
+            ])
 
-        df, high_model_performance_tasks, all_training_datasets = create_comparison_table(
-            model_name, revision, tasks, reference_models, new_models
+        df, high_model_performance_tasks, _ = create_comparison_table(
+            model_meta, tasks, reference_models, submitted_runs
         )
         bold_df = highlight_max_bold(df)
         parts.append(bold_df.to_markdown(index=False, disable_numparse=True))
@@ -302,8 +334,8 @@ def generate_markdown_content(
             parts.extend(
                 [
                     "",
-                    "Model have high performance on these tasks: "
-                    + ",".join([f"`{task}`" for task in high_model_performance_tasks]),
+                    "The submitted model beats the previous maximum on these tasks: "
+                    + ", ".join(f"`{task}`" for task in high_model_performance_tasks),
                     "",
                 ]
             )

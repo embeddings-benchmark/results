@@ -1,0 +1,44 @@
+{
+    "loader_kwargs": {
+        "device": "cpu"
+    },
+    "name": "Muennighoff/SGPT-125M-weightedmean-msmarco-specb-bitfit",
+    "revision": "c135b3471857e3d8db7fd00ee981d7d1948f0770",
+    "release_date": "2022-02-06",
+    "languages": null,
+    "n_parameters": 125200128,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 38598912,
+    "memory_usage_mb": null,
+    "max_tokens": 300.0,
+    "embed_dim": 768,
+    "license": null,
+    "open_weights": true,
+    "public_training_code": "https://github.com/Muennighoff/sgpt",
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/Muennighoff/SGPT-125M-weightedmean-msmarco-specb-bitfit",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "MSMARCO"
+    ],
+    "adapted_from": "EleutherAI/gpt-neo-125M",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@article{muennighoff_sgpt_2022,\n  title={SGPT: GPT Sentence Embeddings for Semantic Search},\n  author={Muennighoff, Niklas},\n  journal={arXiv preprint arXiv:2202.08904},\n  year={2022}\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SGPTSpecBWrapper",
+    "is_cross_encoder": false
+}
