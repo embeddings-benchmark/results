@@ -1,0 +1,91 @@
+{
+    "loader_kwargs": {
+        "trust_remote_code": true
+    },
+    "name": "marcel/hal-static-embedding-harrier-v1",
+    "revision": "dc7b471d3c1642dea619b3da95d678b58ebf673c",
+    "release_date": "2026-12-23",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 442368448,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 442368448,
+    "memory_usage_mb": 426.0,
+    "max_tokens": Infinity,
+    "embed_dim": 448,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/marcelbischoff/static-encoder",
+    "public_training_data": "https://huggingface.co/datasets/lightonai/embeddings-pre-training-curated; https://huggingface.co/datasets/lightonai/embeddings-fine-tuning-filtered-en",
+    "framework": [
+        "Sentence Transformers",
+        "NumPy",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/marcel/hal-static-embedding-harrier-v1",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "RedditClusteringP2P.v2",
+        "ArxivClusteringP2P",
+        "XNLI",
+        "SciDocsRR",
+        "ArxivClusteringS2S",
+        "BiorxivClusteringP2P",
+        "NanoSCIDOCSRetrieval",
+        "BiorxivClusteringS2S",
+        "ArxivClassification",
+        "MedrxivClusteringP2P",
+        "CQADupstackGamingRetrieval",
+        "SCIDOCS",
+        "MIRACLRetrieval",
+        "YahooAnswersTopicsClassification",
+        "MIRACLRetrievalHardNegatives",
+        "StackOverflowQA",
+        "CQADupstackUnixRetrieval",
+        "MedrxivClusteringS2S.v2",
+        "BiorxivClusteringS2S.v2",
+        "XNLIV2",
+        "RedditClusteringP2P",
+        "WikipediaRerankingMultilingual",
+        "WikipediaRetrievalMultilingual",
+        "AmazonCounterfactualClassification",
+        "RedditClustering.v2",
+        "AskUbuntuDupQuestions",
+        "MSMARCOHardNegatives",
+        "MultiLongDocRetrieval",
+        "StackOverflowDupQuestions",
+        "StackExchangeClustering.v2",
+        "ArXivHierarchicalClusteringS2S",
+        "MedrxivClusteringP2P.v2",
+        "StackExchangeClusteringP2P.v2",
+        "AmazonReviewsClassification",
+        "StackExchangeClustering",
+        "MedrxivClusteringS2S",
+        "StackExchangeClusteringP2P",
+        "ArXivHierarchicalClusteringP2P",
+        "MSMARCO",
+        "NanoMSMARCORetrieval",
+        "RedditClustering",
+        "BiorxivClusteringP2P.v2",
+        "AmazonPolarityClassification"
+    ],
+    "adapted_from": "microsoft/harrier-oss-v1-27b",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": [
+        "marcelbischoff"
+    ],
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
