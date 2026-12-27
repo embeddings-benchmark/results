@@ -1,0 +1,60 @@
+{
+    "loader_kwargs": {
+        "num_frames": 8
+    },
+    "name": "nvidia/Cosmos-Embed1-336p",
+    "revision": "0e8a28f7bf370f2dcb3b9b61d23e167d0d6b0e6f",
+    "release_date": "2025-05-26",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 1173934714,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 23834880,
+    "memory_usage_mb": 4478.0,
+    "max_tokens": 128.0,
+    "embed_dim": 768,
+    "license": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/nvidia/Cosmos-Embed1-336p",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "Kinetics600V",
+        "Kinetics400VA",
+        "Kinetics700V",
+        "Kinetics700VZeroShot",
+        "Kinetics600VA",
+        "Kinetics600VAZeroShot",
+        "Kinetics600VZeroShot",
+        "Kinetics400VAZeroShot",
+        "Kinetics700VAZeroShot",
+        "Kinetics400V",
+        "Kinetics700VA",
+        "Kinetics400ZeroShot"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "video",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "cosmos-embed1"
+    ],
+    "loader": "CosmosEmbed1Model",
+    "is_cross_encoder": false
+}
