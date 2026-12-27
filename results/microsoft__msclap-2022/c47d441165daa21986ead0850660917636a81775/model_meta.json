@@ -1,0 +1,52 @@
+{
+    "loader_kwargs": {},
+    "name": "microsoft/msclap-2022",
+    "revision": "c47d441165daa21986ead0850660917636a81775",
+    "release_date": "2022-12-01",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 196000000,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": 750.0,
+    "max_tokens": null,
+    "embed_dim": 1024,
+    "license": "mit",
+    "open_weights": true,
+    "public_training_code": "https://github.com/microsoft/CLAP",
+    "public_training_data": "https://github.com/microsoft/CLAP",
+    "framework": [
+        "PyTorch"
+    ],
+    "reference": "https://github.com/microsoft/CLAP",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "GTZANGenre",
+        "AudioSetMini",
+        "ClothoA2TRetrieval",
+        "UrbanSound8k",
+        "ESC50",
+        "FSD50K",
+        "AudioCapsA2TRetrieval"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "audio",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@inproceedings{elizalde_clap_2023,\n  title={Clap learning audio concepts from natural language supervision},\n  author={Elizalde, Benjamin and Deshmukh, Soham and Al Ismail, Mahmoud and Wang, Huaming},\n  booktitle={ICASSP 2023-2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},\n  pages={1--5},\n  year={2023},\n  organization={IEEE}\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "msclap"
+    ],
+    "loader": "MSClapWrapper",
+    "is_cross_encoder": false
+}
