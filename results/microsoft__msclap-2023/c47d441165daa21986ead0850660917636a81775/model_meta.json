@@ -1,0 +1,48 @@
+{
+    "loader_kwargs": {},
+    "name": "microsoft/msclap-2023",
+    "revision": "c47d441165daa21986ead0850660917636a81775",
+    "release_date": "2023-09-01",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 160000000,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": 610.0,
+    "max_tokens": null,
+    "embed_dim": 1024,
+    "license": "mit",
+    "open_weights": true,
+    "public_training_code": "https://github.com/microsoft/CLAP",
+    "public_training_data": "https://github.com/microsoft/CLAP",
+    "framework": [
+        "PyTorch"
+    ],
+    "reference": "https://github.com/microsoft/CLAP",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "FSD50K",
+        "AudioCapsA2TRetrieval",
+        "ClothoA2TRetrieval"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "audio",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@inproceedings{elizalde_natural_2024,\n  author = {Elizalde, Benjamin and Deshmukh, Soham and Wang, Huaming},\n  booktitle = {ICASSP 2024 - 2024 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},\n  doi = {10.1109/icassp48485.2024.10448504},\n  month = {Apr},\n  pages = {336\u2013340},\n  publisher = {IEEE},\n  title = {Natural Language Supervision For General-Purpose Audio Representations},\n  url = {https://doi.org/10.1109/icassp48485.2024.10448504},\n  year = {2024},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "msclap"
+    ],
+    "loader": "MSClapWrapper",
+    "is_cross_encoder": false
+}
