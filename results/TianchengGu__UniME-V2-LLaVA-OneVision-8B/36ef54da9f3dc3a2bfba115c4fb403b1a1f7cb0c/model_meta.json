@@ -1,0 +1,67 @@
+{
+    "loader_kwargs": {},
+    "name": "TianchengGu/UniME-V2-LLaVA-OneVision-8B",
+    "revision": "36ef54da9f3dc3a2bfba115c4fb403b1a1f7cb0c",
+    "release_date": "2025-10-15",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 8030807584,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 545226752,
+    "memory_usage_mb": 15318.0,
+    "max_tokens": 32768.0,
+    "embed_dim": 3584,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/GaryGuTC/UniME-v2",
+    "public_training_data": "https://huggingface.co/datasets/TIGER-Lab/MMEB-train",
+    "framework": [
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/TianchengGu/UniME-V2-LLaVA-OneVision-8B",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "NIGHTSI2IRetrieval",
+        "MSCOCOI2TRetrieval",
+        "OKVQAIT2TRetrieval",
+        "MSCOCOT2IRetrieval",
+        "SUN397ZeroShot",
+        "SUN397",
+        "VisualNewsT2IRetrieval",
+        "WebQAT2ITRetrieval",
+        "VisualNewsI2TRetrieval",
+        "HatefulMemesI2TRetrieval",
+        "VizWizIT2TRetrieval",
+        "CIRRIT2IRetrieval",
+        "WebQAT2TRetrieval",
+        "Imagenet1k",
+        "OVENIT2TRetrieval",
+        "FashionIQIT2IRetrieval",
+        "VOC2007",
+        "HatefulMemesT2IRetrieval",
+        "OVENIT2ITRetrieval"
+    ],
+    "adapted_from": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "superseded_by": null,
+    "modalities": [
+        "text",
+        "image",
+        "video"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@article{gu_unime-v2_2026,\n  author = {Gu, Tiancheng and Yang, Kaicheng and Zhang, Kaichen and An, Xiang and Feng, Ziyong and Zhang, Yueyi and Cai, Weidong and Deng, Jiankang and Bing, Lidong},\n  doi = {10.1609/aaai.v40i26.39284},\n  issn = {2159-5399},\n  journal = {Proceedings of the AAAI Conference on Artificial Intelligence},\n  month = {Mar},\n  number = {26},\n  pages = {21378\u201321386},\n  publisher = {Association for the Advancement of Artificial Intelligence (AAAI)},\n  title = {UniME-V2: MLLM-as-a-Judge for Universal Multimodal Embedding Learning},\n  url = {https://doi.org/10.1609/aaai.v40i26.39284},\n  volume = {40},\n  year = {2026},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "transformers-v5"
+    ],
+    "loader": "UniMEV2Wrapper",
+    "is_cross_encoder": false
+}

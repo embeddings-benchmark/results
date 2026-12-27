@@ -1,0 +1,47 @@
+{
+    "loader_kwargs": {},
+    "name": "MCG-NJU/videomae-base",
+    "revision": "dc740ceda42fce44faed2ea03c6d447db72f6af9",
+    "release_date": "2022-08-03",
+    "languages": null,
+    "n_parameters": 86236416,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": 329.0,
+    "max_tokens": null,
+    "embed_dim": 768,
+    "license": "cc-by-nc-4.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/MCG-NJU/VideoMAE",
+    "public_training_data": null,
+    "framework": [
+        "Transformers",
+        "PyTorch"
+    ],
+    "reference": "https://huggingface.co/MCG-NJU/videomae-base",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "Kinetics400ZeroShot",
+        "Kinetics400VAZeroShot",
+        "Kinetics400VA",
+        "Kinetics400V"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "video"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@inproceedings{tong2022videomae,\n  title={VideoMAE: Masked Autoencoders are Data-Efficient Learners for Self-Supervised Video Pre-Training},\n  author={Tong, Zhan and Song, Yibing and Wang, Jue and Wang, Limin},\n  booktitle={Advances in Neural Information Processing Systems},\n  year={2022},\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": null,
+    "extra_requirements_groups": [
+        "transformers-v5"
+    ],
+    "loader": "VideoMAEWrapper",
+    "is_cross_encoder": false
+}
