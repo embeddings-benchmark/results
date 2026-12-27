@@ -1,0 +1,165 @@
+{
+  "dataset_id": "BASF-AI/PubChemSMILESBitextMining",
+  "dataset_revision": "36700ea628118312ebf2f90ad2353a9a8f188dc9",
+  "task_name": "PubChemSMILESBitextMining",
+  "mteb_version": "2.28.19",
+  "scores": {
+    "test": [
+      {
+        "precision": 0.02861,
+        "recall": 0.042433,
+        "f1": 0.030968,
+        "accuracy": 0.042433,
+        "main_score": 0.030968,
+        "hf_subset": "iso-title",
+        "languages": [
+          "eng-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.28.19"
+      },
+      {
+        "precision": 0.016957,
+        "recall": 0.02942,
+        "f1": 0.018892,
+        "accuracy": 0.02942,
+        "main_score": 0.018892,
+        "hf_subset": "iso-desc",
+        "languages": [
+          "eng-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.28.19"
+      },
+      {
+        "precision": 0.135585,
+        "recall": 0.185547,
+        "f1": 0.146772,
+        "accuracy": 0.185547,
+        "main_score": 0.146772,
+        "hf_subset": "canon-title",
+        "languages": [
+          "eng-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.28.19"
+      },
+      {
+        "precision": 0.137947,
+        "recall": 0.187229,
+        "f1": 0.148985,
+        "accuracy": 0.187229,
+        "main_score": 0.148985,
+        "hf_subset": "canon-desc",
+        "languages": [
+          "eng-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.28.19"
+      }
+    ]
+  },
+  "evaluation_time": 35.09399999999732,
+  "kg_co2_emissions": null,
+  "date": 1798368563.133778,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 0.0,
+      "end": 11.35899999999674,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 11.35899999999674,
+      "end": 11.35899999999674,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 11.625,
+      "end": 12.390999999999622,
+      "split": "test",
+      "subset": "iso-title"
+    },
+    {
+      "name": "Encoding",
+      "start": 12.390999999999622,
+      "end": 13.9529999999977,
+      "split": "test",
+      "subset": "iso-title"
+    },
+    {
+      "name": "Scoring",
+      "start": 13.9529999999977,
+      "end": 14.7029999999977,
+      "split": "test",
+      "subset": "iso-title"
+    },
+    {
+      "name": "Encoding",
+      "start": 14.968999999997322,
+      "end": 15.7029999999977,
+      "split": "test",
+      "subset": "iso-desc"
+    },
+    {
+      "name": "Encoding",
+      "start": 15.7029999999977,
+      "end": 17.3279999999977,
+      "split": "test",
+      "subset": "iso-desc"
+    },
+    {
+      "name": "Scoring",
+      "start": 17.3279999999977,
+      "end": 17.98399999999674,
+      "split": "test",
+      "subset": "iso-desc"
+    },
+    {
+      "name": "Encoding",
+      "start": 18.562999999998283,
+      "end": 20.375,
+      "split": "test",
+      "subset": "canon-title"
+    },
+    {
+      "name": "Encoding",
+      "start": 20.375,
+      "end": 22.9529999999977,
+      "split": "test",
+      "subset": "canon-title"
+    },
+    {
+      "name": "Scoring",
+      "start": 22.9529999999977,
+      "end": 26.4529999999977,
+      "split": "test",
+      "subset": "canon-title"
+    },
+    {
+      "name": "Encoding",
+      "start": 27.062999999998283,
+      "end": 28.90599999999904,
+      "split": "test",
+      "subset": "canon-desc"
+    },
+    {
+      "name": "Encoding",
+      "start": 28.90599999999904,
+      "end": 31.562999999998283,
+      "split": "test",
+      "subset": "canon-desc"
+    },
+    {
+      "name": "Scoring",
+      "start": 31.562999999998283,
+      "end": 35.0779999999977,
+      "split": "test",
+      "subset": "canon-desc"
+    }
+  ]
+}
