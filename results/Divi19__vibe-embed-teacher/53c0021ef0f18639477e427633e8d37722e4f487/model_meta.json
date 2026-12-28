@@ -1,0 +1,58 @@
+{
+    "loader_kwargs": {},
+    "name": "Divi19/vibe-embed-teacher",
+    "revision": "53c0021ef0f18639477e427633e8d37722e4f487",
+    "release_date": "2026-12-28",
+    "languages": [
+        "eng-Latn",
+        "spa-Latn",
+        "deu-Latn",
+        "fra-Latn",
+        "por-Latn",
+        "jpn-Jpan",
+        "msa-Latn",
+        "ind-Latn"
+    ],
+    "n_parameters": 17863627776,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 1089994752,
+    "memory_usage_mb": 34079.0,
+    "max_tokens": 32768.0,
+    "embed_dim": 512,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Transformers",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/Divi19/vibe-embed-teacher",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "MSRVTTT2V",
+        "AudioCapsT2ARetrieval",
+        "MSRVTTV2T"
+    ],
+    "adapted_from": "LCO-Embedding/LCO-Embedding-Omni-7B",
+    "superseded_by": null,
+    "modalities": [
+        "audio",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@misc{ranjan_vibe_embed_2026,\n  author = {Ranjan, Divieleisch},\n  doi = {10.5281/zenodo.25727400},\n  month = dec,\n  publisher = {Zenodo},\n  title = {vibe-embed v1.3: Open CPU Text-to-Music Retrieval Model (ONNX, Evaluation Tables, and Parity Vectors)},\n  url = {https://doi.org/10.5281/zenodo.25727400},\n  year = {2026},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "peft>=0.14.0",
+        "transformers>=5.0.0"
+    ],
+    "loader": "VibeEmbedTeacherWrapper",
+    "is_cross_encoder": false
+}
