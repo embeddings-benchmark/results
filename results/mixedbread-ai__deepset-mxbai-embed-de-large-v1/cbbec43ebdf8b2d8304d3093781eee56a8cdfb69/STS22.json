@@ -1,29 +1,52 @@
 {
+  "dataset_id": "mteb/sts22-crosslingual-sts",
   "dataset_revision": "de9d86b3b84231dc21f76c7b7af1f28e2f57f6e3",
   "task_name": "STS22",
-  "mteb_version": "2.18.7",
+  "mteb_version": "2.28.20",
   "scores": {
     "test": [
       {
-        "pearson": 0.577854,
-        "spearman": 0.623894,
-        "cosine_pearson": 0.577714,
-        "cosine_spearman": 0.623675,
-        "manhattan_pearson": 0.525512,
-        "manhattan_spearman": 0.619349,
-        "euclidean_pearson": 0.529557,
-        "euclidean_spearman": 0.62366,
-        "main_score": 0.623675,
+        "pearson": 0.577688,
+        "spearman": 0.623842,
+        "cosine_pearson": 0.577688,
+        "cosine_spearman": 0.623805,
+        "manhattan_pearson": 0.525739,
+        "manhattan_spearman": 0.619442,
+        "euclidean_pearson": 0.529782,
+        "euclidean_spearman": 0.623789,
+        "main_score": 0.623805,
         "hf_subset": "de",
         "languages": [
           "deu-Latn"
         ],
-        "mteb_version": "2.18.7"
+        "mteb_version": "2.28.20"
       }
     ]
   },
-  "evaluation_time": 2.4750382900238037,
+  "evaluation_time": 1886.187648299965,
   "kg_co2_emissions": null,
-  "date": null,
-  "evaluation_phases": null
+  "date": 1798485643.847651,
+  "evaluation_phases": [
+    {
+      "name": "Encoding samples 1",
+      "start": 1.209997572004795e-05,
+      "end": 1173.2656114000129,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 1173.2687485999777,
+      "end": 1884.8007653999957,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring",
+      "start": 1884.8014315000037,
+      "end": 1885.9464227000135,
+      "split": "test",
+      "subset": "de"
+    }
+  ]
 }
