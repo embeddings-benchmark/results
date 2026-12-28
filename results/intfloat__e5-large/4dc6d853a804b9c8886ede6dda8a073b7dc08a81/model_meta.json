@@ -30,16 +30,16 @@
     "similarity_fn_name": "cosine",
     "use_instructions": true,
     "training_datasets": [
-        "NQ-PL",
-        "MSMARCOHardNegatives",
-        "mMARCO-NL",
-        "NanoNQRetrieval",
         "NQ-NL",
-        "NanoMSMARCORetrieval",
         "NQ",
-        "MSMARCO",
+        "NQHardNegatives",
+        "NanoMSMARCORetrieval",
+        "NanoNQRetrieval",
         "MSMARCO-PL",
-        "NQHardNegatives"
+        "MSMARCOHardNegatives",
+        "MSMARCO",
+        "NQ-PL",
+        "mMARCO-NL"
     ],
     "adapted_from": "google-bert/bert-large-uncased-whole-word-masking",
     "superseded_by": "intfloat/e5-large-v2",
@@ -49,10 +49,10 @@
     "model_type": [
         "dense"
     ],
-    "citation": "\n@article{wang2022text,\n  title={Text Embeddings by Weakly-Supervised Contrastive Pre-training},\n  author={Wang, Liang and Yang, Nan and Huang, Xiaolong and Jiao, Binxing and Yang, Linjun and Jiang, Daxin and Majumder, Rangan and Wei, Furu},\n  journal={arXiv preprint arXiv:2212.03533},\n  year={2022}\n}\n",
+    "citation": "\n@article{wang_text_2022,\n  title={Text Embeddings by Weakly-Supervised Contrastive Pre-training},\n  author={Wang, Liang and Yang, Nan and Huang, Xiaolong and Jiao, Binxing and Yang, Linjun and Jiang, Daxin and Majumder, Rangan and Wei, Furu},\n  journal={arXiv preprint arXiv:2212.03533},\n  year={2022}\n}\n",
     "contacts": null,
     "experiment_kwargs": null,
-    "output_dtypes": null,
+    "output_dtypes": "float32",
     "extra_requirements_groups": null,
     "loader": "SentenceTransformerEncoderWrapper",
     "is_cross_encoder": false
