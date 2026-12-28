@@ -1,7 +1,7 @@
 {
-  "dataset_revision": "9dcfcdb2aa578dd178330d49bf564248935f7fbe",
+  "dataset_revision": "3960e9daeab87d09d72c5547745e9909cdd75549",
   "task_name": "NorQuadRetrieval",
-  "mteb_version": "1.38.3",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
@@ -26,6 +26,7 @@
         "recall_at_20": 0.09668,
         "recall_at_100": 0.17676,
         "recall_at_1000": 0.74219,
+        "accuracy": 0.0376,
         "precision_at_1": 0.0752,
         "precision_at_3": 0.03581,
         "precision_at_5": 0.0252,
@@ -145,14 +146,60 @@
         "nauc_mrr_at_1000_max": 0.277962,
         "nauc_mrr_at_1000_std": -0.112787,
         "nauc_mrr_at_1000_diff1": 0.359795,
+        "hit_rate_at_1": 0.0752,
+        "hit_rate_at_3": 0.10352,
+        "hit_rate_at_5": 0.12109,
+        "hit_rate_at_10": 0.14746,
+        "hit_rate_at_20": 0.1875,
+        "hit_rate_at_100": 0.32617,
+        "hit_rate_at_1000": 0.9707,
         "main_score": 0.06748,
         "hf_subset": "default",
         "languages": [
           "nob-Latn"
-        ]
+        ],
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "evaluation_time": 3.1174323558807373,
-  "kg_co2_emissions": null
+  "evaluation_time": 4.608095290001074,
+  "kg_co2_emissions": null,
+  "date": 1796849426.977395,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.449100015335716e-05,
+      "end": 2.3241771930006507,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 2.3241917330014985,
+      "end": 2.3241947020014777,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding queries",
+      "start": 2.447809290000805,
+      "end": 2.60146774200075,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Searching corpus",
+      "start": 2.6108660560003045,
+      "end": 3.305120214001363,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 3.4676178760000766,
+      "end": 4.580719153000246,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

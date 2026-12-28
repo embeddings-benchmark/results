@@ -1,1 +1,55 @@
-{"loader_kwargs": {}, "name": "sentence-transformers/gtr-t5-base", "revision": "7027e9594267928589816394bdd295273ddc0739", "release_date": "2022-02-09", "languages": ["eng-Latn"], "n_parameters": 110218368, "n_active_parameters_override": null, "n_embedding_parameters": 24674304, "memory_usage_mb": 209.0, "max_tokens": 512.0, "embed_dim": 768, "license": "apache-2.0", "open_weights": true, "public_training_code": null, "public_training_data": null, "framework": ["Sentence Transformers", "PyTorch", "safetensors"], "reference": "https://huggingface.co/sentence-transformers/gtr-t5-base", "similarity_fn_name": "cosine", "use_instructions": false, "training_datasets": ["MSMARCO", "mMARCO-NL", "NanoNQRetrieval", "NQHardNegatives", "NanoMSMARCORetrieval", "MSMARCOHardNegatives", "NQ-NL", "NQ", "MSMARCO-PL", "Community QA", "NQ-PL"], "adapted_from": null, "superseded_by": null, "modalities": ["text"], "model_type": ["dense"], "citation": "\n@misc{ni2021largedualencodersgeneralizable,\n      title={Large Dual Encoders Are Generalizable Retrievers},\n      author={Jianmo Ni and Chen Qu and Jing Lu and Zhuyun Dai and Gustavo Hern\u00e1ndez \u00c1brego and Ji Ma and Vincent Y. Zhao and Yi Luan and Keith B. Hall and Ming-Wei Chang and Yinfei Yang},\n      year={2021},\n      eprint={2112.07899},\n      archivePrefix={arXiv},\n      primaryClass={cs.IR},\n      url={https://arxiv.org/abs/2112.07899},\n}\n", "contacts": null, "loader": "sentence_transformers_loader", "is_cross_encoder": false}
+{
+    "loader_kwargs": {},
+    "name": "sentence-transformers/gtr-t5-base",
+    "revision": "7027e9594267928589816394bdd295273ddc0739",
+    "release_date": "2022-02-09",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 110218368,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 24674304,
+    "memory_usage_mb": 209.0,
+    "max_tokens": 512.0,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/sentence-transformers/gtr-t5-base",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "NQ",
+        "MSMARCOHardNegatives",
+        "NanoMSMARCORetrieval",
+        "NanoNQRetrieval",
+        "mMARCO-NL",
+        "NQ-NL",
+        "NQHardNegatives",
+        "NQ-PL",
+        "MSMARCO",
+        "Community QA",
+        "MSMARCO-PL"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@inproceedings{ni_large_2022,\n  address = {Abu Dhabi, United Arab Emirates},\n  author = {Ni, Jianmo and Qu, Chen and Lu, Jing and Dai, Zhuyun and Hernandez Abrego, Gustavo and Ma, Ji and Zhao, Vincent and Luan, Yi and Hall, Keith and Chang, Ming-Wei and Yang, Yinfei},\n  booktitle = {Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing},\n  doi = {10.18653/v1/2022.emnlp-main.669},\n  editor = {Goldberg, Yoav and Kozareva, Zornitsa and Zhang, Yue},\n  month = {dec},\n  pages = {9844--9855},\n  publisher = {Association for Computational Linguistics},\n  title = {Large Dual Encoders Are Generalizable Retrievers},\n  url = {https://aclanthology.org/2022.emnlp-main.669/},\n  year = {2022},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float16",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}

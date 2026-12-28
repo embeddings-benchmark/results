@@ -31,16 +31,16 @@
     "similarity_fn_name": "cosine",
     "use_instructions": true,
     "training_datasets": [
-        "mMARCO-NL",
-        "MSMARCO-PL",
-        "NanoNQRetrieval",
-        "NanoMSMARCORetrieval",
-        "NQ-NL",
-        "MSMARCOHardNegatives",
-        "NQ-PL",
         "MSMARCO",
+        "NQHardNegatives",
+        "mMARCO-NL",
+        "NanoNQRetrieval",
+        "NQ-NL",
+        "MSMARCO-PL",
         "NQ",
-        "NQHardNegatives"
+        "NanoMSMARCORetrieval",
+        "NQ-PL",
+        "MSMARCOHardNegatives"
     ],
     "adapted_from": "sentence-transformers/all-MiniLM-L6-v2",
     "superseded_by": null,
@@ -50,10 +50,10 @@
     "model_type": [
         "dense"
     ],
-    "citation": "\n@article{wang2022text,\n  title={Text Embeddings by Weakly-Supervised Contrastive Pre-training},\n  author={Wang, Liang and Yang, Nan and Huang, Xiaolong and Jiao, Binxing and Yang, Linjun and Jiang, Daxin and Majumder, Rangan and Wei, Furu},\n  journal={arXiv preprint arXiv:2212.03533},\n  year={2022}\n}\n",
+    "citation": "\n@article{wang_text_2022,\n  title={Text Embeddings by Weakly-Supervised Contrastive Pre-training},\n  author={Wang, Liang and Yang, Nan and Huang, Xiaolong and Jiao, Binxing and Yang, Linjun and Jiang, Daxin and Majumder, Rangan and Wei, Furu},\n  journal={arXiv preprint arXiv:2212.03533},\n  year={2022}\n}\n",
     "contacts": null,
     "experiment_kwargs": null,
-    "output_dtypes": null,
+    "output_dtypes": "float32",
     "extra_requirements_groups": null,
     "loader": "SentenceTransformerEncoderWrapper",
     "is_cross_encoder": false

@@ -1,32 +1,105 @@
 {
+  "dataset_id": null,
   "dataset_revision": "7cf24f325c6da6195df55bef3d86b5e0616f3018",
-  "evaluation_time": 1.1912081241607666,
-  "kg_co2_emissions": 0.00018725518828777675,
-  "mteb_version": "1.12.75",
+  "task_name": "RuSTSBenchmarkSTS",
+  "mteb_version": "2.28.2",
   "scores": {
     "test": [
       {
-        "cosine_pearson": 0.5547292665460917,
-        "cosine_spearman": 0.5556356112936773,
-        "euclidean_pearson": 0.5609142581627823,
-        "euclidean_spearman": 0.5556339273848919,
+        "pearson": 0.554729,
+        "spearman": 0.55564,
+        "cosine_pearson": 0.554729,
+        "cosine_spearman": 0.555636,
+        "manhattan_pearson": 0.561367,
+        "manhattan_spearman": 0.555659,
+        "euclidean_pearson": 0.560914,
+        "euclidean_spearman": 0.555636,
+        "main_score": 0.555636,
         "hf_subset": "default",
         "languages": [
           "rus-Cyrl"
         ],
-        "main_score": 0.5556356112936773,
-        "manhattan_pearson": 0.5613671982307897,
-        "manhattan_spearman": 0.5556577994443215,
-        "pearson": [
-          0.5547292777144847,
-          6.644623681681245e-103
+        "mteb_version": "2.28.2"
+      }
+    ],
+    "validation": [
+      {
+        "pearson": 0.611486,
+        "spearman": 0.620069,
+        "cosine_pearson": 0.611486,
+        "cosine_spearman": 0.620071,
+        "manhattan_pearson": 0.615693,
+        "manhattan_spearman": 0.617579,
+        "euclidean_pearson": 0.617556,
+        "euclidean_spearman": 0.620071,
+        "main_score": 0.620071,
+        "hf_subset": "default",
+        "languages": [
+          "rus-Cyrl"
         ],
-        "spearman": [
-          0.555625769665087,
-          2.675756810972496e-103
-        ]
+        "mteb_version": "2.28.2"
       }
     ]
   },
-  "task_name": "RuSTSBenchmarkSTS"
+  "evaluation_time": 2.499384968999948,
+  "kg_co2_emissions": null,
+  "date": 1796846238.263736,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.695999971067067e-05,
+      "end": 1.3362747459996172,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.3362911659996826,
+      "end": 1.3362933159996828,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 1.3510492919995158,
+      "end": 1.584241683000073,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 1.5844612529999722,
+      "end": 1.819116503999794,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 1.8192633050002769,
+      "end": 1.856785697000305,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 1.8925394299994878,
+      "end": 2.159975091999513,
+      "split": "validation",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 2.160138082999765,
+      "end": 2.4402803969996967,
+      "split": "validation",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 2.440457689000141,
+      "end": 2.481782545999522,
+      "split": "validation",
+      "subset": "default"
+    }
+  ]
 }

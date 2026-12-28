@@ -1,0 +1,815 @@
+{
+  "dataset_revision": "b4efe498c4d0b9d7bdd2905f6fff4e22ae251d00",
+  "task_name": "MLSUMClusteringS2S",
+  "mteb_version": "2.28.2",
+  "scores": {
+    "validation": [
+      {
+        "v_measure": 0.397157,
+        "v_measure_std": 0.080718,
+        "v_measures": [
+          0.423762,
+          0.409651,
+          0.420374,
+          0.419641,
+          0.448767,
+          0.429728,
+          0.494283,
+          0.209261,
+          0.434615,
+          0.28149
+        ],
+        "main_score": 0.397157,
+        "hf_subset": "de",
+        "languages": [
+          "deu-Latn"
+        ],
+        "mteb_version": "2.28.2"
+      },
+      {
+        "v_measure": 0.399838,
+        "v_measure_std": 0.010984,
+        "v_measures": [
+          0.414424,
+          0.403385,
+          0.403025,
+          0.395689,
+          0.378446,
+          0.417647,
+          0.396899,
+          0.401208,
+          0.400773,
+          0.386887
+        ],
+        "main_score": 0.399838,
+        "hf_subset": "fr",
+        "languages": [
+          "fra-Latn"
+        ],
+        "mteb_version": "2.28.2"
+      },
+      {
+        "v_measure": 0.322566,
+        "v_measure_std": 0.051322,
+        "v_measures": [
+          0.367691,
+          0.424692,
+          0.26473,
+          0.309175,
+          0.25888,
+          0.340874,
+          0.281366,
+          0.356708,
+          0.348305,
+          0.273241
+        ],
+        "main_score": 0.322566,
+        "hf_subset": "ru",
+        "languages": [
+          "rus-Cyrl"
+        ],
+        "mteb_version": "2.28.2"
+      },
+      {
+        "v_measure": 0.401198,
+        "v_measure_std": 0.019069,
+        "v_measures": [
+          0.420862,
+          0.416756,
+          0.384934,
+          0.416184,
+          0.410432,
+          0.373108,
+          0.381644,
+          0.374618,
+          0.410665,
+          0.422773
+        ],
+        "main_score": 0.401198,
+        "hf_subset": "es",
+        "languages": [
+          "spa-Latn"
+        ],
+        "mteb_version": "2.28.2"
+      }
+    ],
+    "test": [
+      {
+        "v_measure": 0.389494,
+        "v_measure_std": 0.052149,
+        "v_measures": [
+          0.323084,
+          0.392675,
+          0.287056,
+          0.40616,
+          0.376796,
+          0.472064,
+          0.449417,
+          0.369968,
+          0.421147,
+          0.396578
+        ],
+        "main_score": 0.389494,
+        "hf_subset": "de",
+        "languages": [
+          "deu-Latn"
+        ],
+        "mteb_version": "2.28.2"
+      },
+      {
+        "v_measure": 0.410959,
+        "v_measure_std": 0.021161,
+        "v_measures": [
+          0.404765,
+          0.406246,
+          0.421341,
+          0.403936,
+          0.365482,
+          0.428911,
+          0.442498,
+          0.431878,
+          0.414231,
+          0.390299
+        ],
+        "main_score": 0.410959,
+        "hf_subset": "fr",
+        "languages": [
+          "fra-Latn"
+        ],
+        "mteb_version": "2.28.2"
+      },
+      {
+        "v_measure": 0.327574,
+        "v_measure_std": 0.053525,
+        "v_measures": [
+          0.415084,
+          0.264766,
+          0.411328,
+          0.303211,
+          0.278083,
+          0.335199,
+          0.359266,
+          0.343556,
+          0.254077,
+          0.311167
+        ],
+        "main_score": 0.327574,
+        "hf_subset": "ru",
+        "languages": [
+          "rus-Cyrl"
+        ],
+        "mteb_version": "2.28.2"
+      },
+      {
+        "v_measure": 0.401763,
+        "v_measure_std": 0.010162,
+        "v_measures": [
+          0.405652,
+          0.395166,
+          0.382661,
+          0.405015,
+          0.416671,
+          0.386899,
+          0.412605,
+          0.400998,
+          0.405095,
+          0.406868
+        ],
+        "main_score": 0.401763,
+        "hf_subset": "es",
+        "languages": [
+          "spa-Latn"
+        ],
+        "mteb_version": "2.28.2"
+      }
+    ]
+  },
+  "evaluation_time": 5219.199028934119,
+  "kg_co2_emissions": null,
+  "date": 1797646982.529506,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 0.0,
+      "end": 14.94086789607536,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 16.238621760043316,
+      "end": 747.855098093045,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 1/10",
+      "start": 747.8653164950665,
+      "end": 748.5617814050056,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 2/10",
+      "start": 748.572144748061,
+      "end": 750.0049616040196,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 3/10",
+      "start": 750.0178737570532,
+      "end": 751.0689291800372,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 4/10",
+      "start": 751.0806139840279,
+      "end": 752.4468817760935,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 5/10",
+      "start": 752.4581025360385,
+      "end": 753.5249030430568,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 6/10",
+      "start": 753.5350370240631,
+      "end": 754.7907615629956,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 7/10",
+      "start": 754.8001358680194,
+      "end": 755.4017898390302,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 8/10",
+      "start": 755.4130083681084,
+      "end": 756.1767691690475,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 9/10",
+      "start": 756.1870417790487,
+      "end": 757.2450768220006,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 10/10",
+      "start": 757.2539684930816,
+      "end": 758.2307684780098,
+      "split": "validation",
+      "subset": "de"
+    },
+    {
+      "name": "Encoding",
+      "start": 760.1290660550585,
+      "end": 1791.271995533025,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 1/10",
+      "start": 1791.295037677046,
+      "end": 1792.597831204068,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 2/10",
+      "start": 1792.6224016990745,
+      "end": 1793.903872216004,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 3/10",
+      "start": 1793.9279139071004,
+      "end": 1795.3378534100484,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 4/10",
+      "start": 1795.3621018920094,
+      "end": 1796.2268425250659,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 5/10",
+      "start": 1796.254545334028,
+      "end": 1797.5369366570376,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 6/10",
+      "start": 1797.5624349090504,
+      "end": 1798.5518943089992,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 7/10",
+      "start": 1798.5752618550323,
+      "end": 1799.6578047950752,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 8/10",
+      "start": 1799.680916759069,
+      "end": 1800.950910348096,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 9/10",
+      "start": 1800.9790721409954,
+      "end": 1802.3857724980917,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 10/10",
+      "start": 1802.4073555690702,
+      "end": 1803.3287917081034,
+      "split": "validation",
+      "subset": "fr"
+    },
+    {
+      "name": "Encoding",
+      "start": 1803.5157591740135,
+      "end": 1851.97728208208,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 1/10",
+      "start": 1851.980936405016,
+      "end": 1852.4018751890399,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 2/10",
+      "start": 1852.4106477790046,
+      "end": 1852.8038251160178,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 3/10",
+      "start": 1852.8126561860554,
+      "end": 1853.3788790830877,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 4/10",
+      "start": 1853.3890251640696,
+      "end": 1853.7307477720315,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 5/10",
+      "start": 1853.7389517209958,
+      "end": 1854.630915220012,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 6/10",
+      "start": 1854.6434154930757,
+      "end": 1855.3055359830614,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 7/10",
+      "start": 1855.3117724501062,
+      "end": 1856.0388376900228,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 8/10",
+      "start": 1856.0509778331034,
+      "end": 1857.0058886921033,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 9/10",
+      "start": 1857.0128867300227,
+      "end": 1857.3958689071005,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 10/10",
+      "start": 1857.4022068440681,
+      "end": 1858.2418878130848,
+      "split": "validation",
+      "subset": "ru"
+    },
+    {
+      "name": "Encoding",
+      "start": 1859.5360322250053,
+      "end": 2515.887689095107,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 1/10",
+      "start": 2515.900627362076,
+      "end": 2516.830965285073,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 2/10",
+      "start": 2516.8500453140587,
+      "end": 2517.647858895012,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 3/10",
+      "start": 2517.6632940550335,
+      "end": 2518.8218360830797,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 4/10",
+      "start": 2518.8353179621045,
+      "end": 2519.663476745016,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 5/10",
+      "start": 2519.6788897240767,
+      "end": 2520.687816975056,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 6/10",
+      "start": 2520.7012817549985,
+      "end": 2521.529839655035,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 7/10",
+      "start": 2521.545289915055,
+      "end": 2522.7768589040497,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 8/10",
+      "start": 2522.7924555659993,
+      "end": 2523.8739388230024,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 9/10",
+      "start": 2523.8879057840677,
+      "end": 2524.697863325011,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 10/10",
+      "start": 2524.714616983081,
+      "end": 2525.797924794024,
+      "split": "validation",
+      "subset": "es"
+    },
+    {
+      "name": "Encoding",
+      "start": 2527.0489447610453,
+      "end": 3219.6935855700867,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 1/10",
+      "start": 3219.702842668048,
+      "end": 3220.750834321021,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 2/10",
+      "start": 3220.7626342060976,
+      "end": 3221.452801653999,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 3/10",
+      "start": 3221.4654644340044,
+      "end": 3222.2997862939956,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 4/10",
+      "start": 3222.3103290620493,
+      "end": 3223.031936069019,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 5/10",
+      "start": 3223.0440655560233,
+      "end": 3224.154816509108,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 6/10",
+      "start": 3224.1675963300513,
+      "end": 3224.7227713851025,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 7/10",
+      "start": 3224.7333983420394,
+      "end": 3225.4368103060406,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 8/10",
+      "start": 3225.450629154104,
+      "end": 3227.538912609103,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 9/10",
+      "start": 3227.552505906089,
+      "end": 3228.415947595029,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring 10/10",
+      "start": 3228.4299941729987,
+      "end": 3229.4800061950227,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Encoding",
+      "start": 3231.421852119034,
+      "end": 4251.484349898063,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 1/10",
+      "start": 4251.505872984999,
+      "end": 4252.642896352103,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 2/10",
+      "start": 4252.6719062890625,
+      "end": 4253.682826343109,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 3/10",
+      "start": 4253.712594915065,
+      "end": 4254.55480584607,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 4/10",
+      "start": 4254.580765407067,
+      "end": 4255.866815599031,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 5/10",
+      "start": 4255.892232786049,
+      "end": 4257.206833058037,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 6/10",
+      "start": 4257.233376033022,
+      "end": 4258.487822614028,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 7/10",
+      "start": 4258.514452891075,
+      "end": 4260.327841471997,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 8/10",
+      "start": 4260.354903672007,
+      "end": 4261.802786239074,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 9/10",
+      "start": 4261.827610352077,
+      "end": 4263.030801227083,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring 10/10",
+      "start": 4263.054237528006,
+      "end": 4264.126861347002,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Encoding",
+      "start": 4264.340111072059,
+      "end": 4313.528446650016,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 1/10",
+      "start": 4313.531882016105,
+      "end": 4314.169744654093,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 2/10",
+      "start": 4314.177836526069,
+      "end": 4314.853767617024,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 3/10",
+      "start": 4314.864949322073,
+      "end": 4315.549760390073,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 4/10",
+      "start": 4315.55886449106,
+      "end": 4315.944768178044,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 5/10",
+      "start": 4315.957233984023,
+      "end": 4316.475771682104,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 6/10",
+      "start": 4316.482548783999,
+      "end": 4317.069765440072,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 7/10",
+      "start": 4317.081313930103,
+      "end": 4317.558737490093,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 8/10",
+      "start": 4317.567332557053,
+      "end": 4318.338767706999,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 9/10",
+      "start": 4318.345442559104,
+      "end": 4318.753749669064,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring 10/10",
+      "start": 4318.759888996021,
+      "end": 4319.359780647093,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Encoding",
+      "start": 4321.007627252024,
+      "end": 5205.495961085078,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 1/10",
+      "start": 5205.514136974001,
+      "end": 5206.926839402062,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 2/10",
+      "start": 5206.949942926061,
+      "end": 5208.035831773072,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 3/10",
+      "start": 5208.059994215029,
+      "end": 5209.080838146037,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 4/10",
+      "start": 5209.104474944994,
+      "end": 5210.144797595101,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 5/10",
+      "start": 5210.16529288108,
+      "end": 5211.9498134680325,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 6/10",
+      "start": 5211.970157554024,
+      "end": 5213.709845661069,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 7/10",
+      "start": 5213.730966182076,
+      "end": 5214.984799273079,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 8/10",
+      "start": 5215.009722371004,
+      "end": 5216.020809191046,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 9/10",
+      "start": 5216.044775582035,
+      "end": 5217.444928846089,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring 10/10",
+      "start": 5217.4654517630115,
+      "end": 5219.177852873108,
+      "split": "test",
+      "subset": "es"
+    }
+  ]
+}

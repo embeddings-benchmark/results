@@ -1,1 +1,61 @@
-{"name": "moka-ai/m3e-large", "revision": "12900375086c37ba5d83d1e417b21dc7d1d1f388", "release_date": "2023-06-21", "languages": ["zho_Hans", "eng-Latn"], "n_parameters": null, "max_tokens": 512.0, "embed_dim": 768, "license": "unspecified-noncommercial", "open_weights": true, "public_training_code": null, "framework": ["Sentence Transformers", "PyTorch"], "reference": "https://huggingface.co/moka-ai/m3e-large", "similarity_fn_name": "cosine", "use_instructions": false, "training_datasets": {"MSMARCO": ["train"], "MSMARCOHardNegatives": ["train"], "NanoMSMARCORetrieval": ["train"], "MSMARCO-PL": ["train"], "NQ": ["train"], "NQHardNegatives": ["train"], "NanoNQRetrieval": ["train"], "NQ-PL": ["train"], "AmazonReviewsClassification": ["train"], "Ocnli": ["train"], "BQ": ["train"], "LCQMC": ["train"], "MIRACLReranking": ["train"], "PAWSX": ["train"]}, "adapted_from": null, "superseded_by": null, "loader": null}
+{
+    "loader_kwargs": {},
+    "name": "moka-ai/m3e-large",
+    "revision": "12900375086c37ba5d83d1e417b21dc7d1d1f388",
+    "release_date": "2023-06-21",
+    "languages": [
+        "zho-Hans",
+        "eng-Latn"
+    ],
+    "n_parameters": 325522432,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 21635072,
+    "memory_usage_mb": null,
+    "max_tokens": 512.0,
+    "embed_dim": 768,
+    "license": "https://huggingface.co/moka-ai/m3e-base#%F0%9F%93%9C-license",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch"
+    ],
+    "reference": "https://huggingface.co/moka-ai/m3e-large",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "NQ",
+        "NQ-PL",
+        "LCQMC",
+        "NQ-NL",
+        "NQHardNegatives",
+        "MSMARCO-PL",
+        "MSMARCOHardNegatives",
+        "DuRetrieval",
+        "BQ",
+        "Ocnli",
+        "MIRACLReranking",
+        "MSMARCO",
+        "NanoMSMARCORetrieval",
+        "mMARCO-NL",
+        "PAWSX",
+        "AmazonReviewsClassification",
+        "NanoNQRetrieval"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
