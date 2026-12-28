@@ -1,21 +1,52 @@
 {
   "dataset_revision": "2d33d00400099b87bfec8b04f2876fb10ca07487",
   "task_name": "FGVCAircraftZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.258926,
-        "main_score": 0.258926,
+        "accuracy": 0.257126,
+        "f1": 0.222051,
+        "f1_weighted": 0.222386,
+        "precision": 0.305488,
+        "precision_weighted": 0.305599,
+        "recall": 0.256533,
+        "recall_weighted": 0.257126,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.257126,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 879.1686708927155,
+  "evaluation_time": 952.9034038200043,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793450826.285195,
+  "evaluation_phases": [
+    {
+      "name": "Encoding labels",
+      "start": 3.2800016924738884e-06,
+      "end": 0.5202364349970594,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 0.5206210300093517,
+      "end": 951.4939996249741,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 951.4940336450236,
+      "end": 951.5088051659986,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

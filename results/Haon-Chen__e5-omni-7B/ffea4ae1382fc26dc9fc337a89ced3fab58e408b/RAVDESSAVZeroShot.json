@@ -1,21 +1,66 @@
 {
   "dataset_revision": "13af08387c3ce5e86c179a3718eb158669268d65",
   "task_name": "RAVDESSAVZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.305556,
-        "main_score": 0.305556,
+        "accuracy": 0.326389,
+        "f1": 0.251026,
+        "f1_weighted": 0.246021,
+        "precision": 0.415634,
+        "precision_weighted": 0.428637,
+        "recall": 0.345052,
+        "recall_weighted": 0.326389,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.326389,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 974.7925660610199,
+  "evaluation_time": 211.8803645070875,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793357586.661907,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.959998816251755e-06,
+      "end": 0.0194132860051468,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.019422276061959565,
+      "end": 0.01943252608180046,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.025268980069085956,
+      "end": 5.13695733610075,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 5.137158278026618,
+      "end": 211.19064738904126,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 211.19070638902485,
+      "end": 211.1948137700092,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

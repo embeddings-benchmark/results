@@ -1,12 +1,20 @@
 {
   "dataset_revision": "7070d1979d9a4943dd49b2e72858eb1e54f6bd5b",
   "task_name": "AVMemeAudioVideoZeroShot",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "accuracy": 0.152222,
-        "main_score": 0.152222,
+        "accuracy": 0.156667,
+        "f1": 0.100814,
+        "f1_weighted": 0.133046,
+        "precision": 0.173899,
+        "precision_weighted": 0.25329,
+        "recall": 0.190243,
+        "recall_weighted": 0.156667,
+        "ap": null,
+        "ap_weighted": null,
+        "main_score": 0.156667,
         "hf_subset": "default",
         "languages": [
           "bos-Latn",
@@ -26,11 +34,48 @@
           "tel-Telu",
           "zho-Hans"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 575.6981084346771,
+  "evaluation_time": 255.46611511101946,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793398081.856364,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.8899826146662235e-06,
+      "end": 0.014366806950420141,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.014374356949701905,
+      "end": 0.014384476991835982,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding labels",
+      "start": 0.018831395951565355,
+      "end": 5.8548518369789235,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples",
+      "start": 5.855052958999295,
+      "end": 255.02305080997758,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 255.02314515097532,
+      "end": 255.0366877859924,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

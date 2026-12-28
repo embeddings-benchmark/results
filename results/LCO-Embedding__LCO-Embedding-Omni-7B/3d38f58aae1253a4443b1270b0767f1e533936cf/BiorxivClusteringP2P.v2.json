@@ -1,36 +1,82 @@
 {
   "dataset_revision": "f5dbc242e11dd8e24def4c4268607a49e02946dc",
   "task_name": "BiorxivClusteringP2P.v2",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.408674,
-            0.400224,
-            0.414353,
-            0.40841,
-            0.39939,
-            0.403893,
-            0.412394,
-            0.398193,
-            0.402665,
-            0.421157
+            0.402136,
+            0.396209,
+            0.413,
+            0.407851,
+            0.407399,
+            0.395592,
+            0.393997,
+            0.418378,
+            0.413075,
+            0.399358
           ]
         },
-        "v_measure": 0.406935,
-        "v_measure_std": 0.007058,
-        "main_score": 0.406935,
+        "v_measure": 0.4047,
+        "v_measure_std": 0.00805,
+        "ami_scores": {
+          "Level 0": [
+            0.398513,
+            0.392637,
+            0.409468,
+            0.404273,
+            0.403866,
+            0.391945,
+            0.390377,
+            0.414897,
+            0.409566,
+            0.395818
+          ]
+        },
+        "ami": 0.401136,
+        "ami_std": 0.008092,
+        "main_score": 0.4047,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 205.7423620223999,
+  "evaluation_time": 107.02994139597286,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793460106.28317,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.010988727211952e-06,
+      "end": 0.29215327906422317,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.292160568991676,
+      "end": 0.2921776589937508,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 0.2980678710155189,
+      "end": 70.88647813501302,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 70.97518457600381,
+      "end": 106.99753153603524,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

@@ -1,28 +1,65 @@
 {
   "dataset_revision": "576f4c4340b774e41704af9bcb003376e37241f3",
   "task_name": "STS13VisualSTS",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "pearson": 0.70484,
-        "spearman": 0.763669,
-        "cosine_pearson": 0.70484,
-        "cosine_spearman": 0.763669,
-        "manhattan_pearson": 0.747829,
-        "manhattan_spearman": 0.766516,
-        "euclidean_pearson": 0.744734,
-        "euclidean_spearman": 0.763844,
-        "main_score": 0.763669,
+        "pearson": 0.704489,
+        "spearman": 0.76327,
+        "cosine_pearson": 0.704489,
+        "cosine_spearman": 0.76327,
+        "manhattan_pearson": 0.747052,
+        "manhattan_spearman": 0.765793,
+        "euclidean_pearson": 0.743989,
+        "euclidean_spearman": 0.76331,
+        "main_score": 0.76327,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 315.13582944869995,
+  "evaluation_time": 175.305527508026,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793325131.210278,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.249981768429279e-06,
+      "end": 0.06977407692465931,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.0697803070070222,
+      "end": 0.06978163693565875,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.09948970295954496,
+      "end": 87.69341408100445,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 87.69345458096359,
+      "end": 175.20733520097565,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 175.20737580093555,
+      "end": 175.2532719069859,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

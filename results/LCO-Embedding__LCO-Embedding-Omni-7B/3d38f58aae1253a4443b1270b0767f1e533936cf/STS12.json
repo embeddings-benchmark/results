@@ -1,28 +1,65 @@
 {
   "dataset_revision": "a0d554a64d88156834ff5ae9920b964011b16384",
   "task_name": "STS12",
-  "mteb_version": "2.12.32",
+  "mteb_version": "2.26.30",
   "scores": {
     "test": [
       {
-        "pearson": 0.865644,
-        "spearman": 0.795853,
-        "cosine_pearson": 0.865644,
-        "cosine_spearman": 0.795852,
-        "manhattan_pearson": 0.828356,
-        "manhattan_spearman": 0.79768,
-        "euclidean_pearson": 0.826367,
-        "euclidean_spearman": 0.79589,
-        "main_score": 0.795852,
+        "pearson": 0.8656,
+        "spearman": 0.795716,
+        "cosine_pearson": 0.8656,
+        "cosine_spearman": 0.795716,
+        "manhattan_pearson": 0.828409,
+        "manhattan_spearman": 0.797409,
+        "euclidean_pearson": 0.826443,
+        "euclidean_spearman": 0.795748,
+        "main_score": 0.795716,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.12.32"
+        "mteb_version": "2.26.30"
       }
     ]
   },
-  "evaluation_time": 131.4437940120697,
+  "evaluation_time": 33.60579559893813,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793443163.67728,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 1.613004133105278e-05,
+      "end": 0.09397097304463387,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.09398858202621341,
+      "end": 0.09399127308279276,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.13566029106732458,
+      "end": 16.9457988840295,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 16.94585288397502,
+      "end": 33.45817348500714,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 33.45822703500744,
+      "end": 33.58654505806044,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
