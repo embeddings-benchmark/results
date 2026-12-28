@@ -1,26 +1,66 @@
 {
+  "dataset_id": "mteb/sts12-sts",
   "dataset_revision": "a0d554a64d88156834ff5ae9920b964011b16384",
-  "evaluation_time": 11.707267761230469,
-  "kg_co2_emissions": 0.00041927174346604473,
-  "mteb_version": "1.18.0",
+  "task_name": "STS12",
+  "mteb_version": "2.28.15",
   "scores": {
     "test": [
       {
-        "cosine_pearson": 0.777313397429261,
-        "cosine_spearman": 0.7116012635813495,
-        "euclidean_pearson": 0.7327801239369096,
-        "euclidean_spearman": 0.7115905209185867,
+        "pearson": 0.849601,
+        "spearman": 0.7852,
+        "cosine_pearson": 0.849601,
+        "cosine_spearman": 0.78522,
+        "manhattan_pearson": 0.81522,
+        "manhattan_spearman": 0.785089,
+        "euclidean_pearson": 0.815736,
+        "euclidean_spearman": 0.785218,
+        "main_score": 0.78522,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "main_score": 0.7116012635813495,
-        "manhattan_pearson": 0.7315103508402038,
-        "manhattan_spearman": 0.7107297526453606,
-        "pearson": 0.777313397429261,
-        "spearman": 0.7116012635813495
+        "mteb_version": "2.28.15"
       }
     ]
   },
-  "task_name": "STS12"
+  "evaluation_time": 73.8102504439994,
+  "kg_co2_emissions": null,
+  "date": 1798089993.484624,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.6110005718655884e-06,
+      "end": 0.751338324000244,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.7513483580005413,
+      "end": 0.75134998899739,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.7728937930005486,
+      "end": 34.38689118500042,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 34.386916950999876,
+      "end": 73.77270902499731,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 73.7727343000006,
+      "end": 73.7987421100006,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
