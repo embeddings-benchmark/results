@@ -1,1 +1,77 @@
-{"name": "BAAI/bge-base-en", "revision": "b737bf5dcc6ee8bdc530531266b4804a5d77b5d8", "release_date": null, "languages": null, "n_parameters": null, "memory_usage": null, "max_tokens": null, "embed_dim": null, "license": "mit", "open_weights": null, "public_training_data": false, "public_training_code": null, "framework": ["PyTorch"], "reference": null, "similarity_fn_name": null, "use_instructions": null, "training_datasets": null, "adapted_from": null, "superseded_by": null, "loader": null}
+{
+    "loader_kwargs": {
+        "model_prompts": {
+            "query": "Represent this sentence for searching relevant passages: ",
+            "BrightBiologyRetrieval-query": "Represent this biology post for searching relevant passages: ",
+            "BrightEarthScienceRetrieval-query": "Represent this earth_science post for searching relevant passages: ",
+            "BrightEconomicsRetrieval-query": "Represent this economics post for searching relevant passages: ",
+            "BrightPsychologyRetrieval-query": "Represent this psychology post for searching relevant passages: ",
+            "BrightRoboticsRetrieval-query": "Represent this robotics post for searching relevant passages: ",
+            "BrightStackoverflowRetrieval-query": "Represent this stackoverflow post for searching relevant passages: ",
+            "BrightSustainableLivingRetrieval-query": "Represent this sustainable_living post for searching relevant passages: ",
+            "BrightPonyRetrieval-query": "Represent this Pony question for searching relevant passages: ",
+            "BrightLeetcodeRetrieval-query": "Represent this Coding problem for searching relevant examples: ",
+            "BrightAopsRetrieval-query": "Represent this Math problem for searching relevant examples: ",
+            "BrightTheoremQATheoremsRetrieval-query": "Represent this Math problem for searching relevant theorems: ",
+            "BrightTheoremQAQuestionsRetrieval-query": "Represent this Math problem for searching relevant examples: ",
+            "BrightBiologyLongRetrieval-query": "Represent this biology post for searching relevant documents: ",
+            "BrightEarthScienceLongRetrieval-query": "Represent this earth_science post for searching relevant documents: ",
+            "BrightEconomicsLongRetrieval-query": "Represent this economics post for searching relevant documents: ",
+            "BrightPsychologyLongRetrieval-query": "Represent this psychology post for searching relevant documents: ",
+            "BrightRoboticsLongRetrieval-query": "Represent this robotics post for searching relevant document: ",
+            "BrightStackoverflowLongRetrieval-query": "Represent this stackoverflow post for searching relevant document: ",
+            "BrightSustainableLivingLongRetrieval-query": "Represent this sustainable_living post for searching relevant documents: ",
+            "BrightPonyLongRetrieval-query": "Represent this Pony question for searching relevant documents: "
+        },
+        "device": "cpu"
+    },
+    "name": "BAAI/bge-base-en",
+    "revision": "b737bf5dcc6ee8bdc530531266b4804a5d77b5d8",
+    "release_date": "2023-08-05",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 109000000,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 23440896,
+    "memory_usage_mb": 390.0,
+    "max_tokens": 512.0,
+    "embed_dim": 768,
+    "license": "mit",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": "https://data.baai.ac.cn/details/BAAI-MTP",
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "Transformers",
+        "ONNX",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/BAAI/bge-base-en",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "NQHardNegatives",
+        "AmazonReviewsClassification",
+        "NQ",
+        "DuRetrieval",
+        "MLQARetrieval",
+        "NQ-NL"
+    ],
+    "adapted_from": null,
+    "superseded_by": "BAAI/bge-base-en-v1.5",
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@inproceedings{xiao_c-pack_2024,\n  author = {Xiao, Shitao and Liu, Zheng and Zhang, Peitian and Muennighoff, Niklas and Lian, Defu and Nie, Jian-Yun},\n  booktitle = {Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval},\n  collection = {SIGIR 2024},\n  doi = {10.1145/3626772.3657878},\n  month = {July},\n  pages = {641\u2013649},\n  publisher = {ACM},\n  series = {SIGIR 2024},\n  title = {C-Pack: Packed Resources For General Chinese Embeddings},\n  url = {https://doi.org/10.1145/3626772.3657878},\n  year = {2024},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}

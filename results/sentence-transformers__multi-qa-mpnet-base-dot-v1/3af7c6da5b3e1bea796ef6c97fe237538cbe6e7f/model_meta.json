@@ -1,1 +1,48 @@
-{"name": "sentence-transformers/multi-qa-mpnet-base-dot-v1", "revision": "3af7c6da5b3e1bea796ef6c97fe237538cbe6e7f", "release_date": null, "languages": null, "n_parameters": null, "memory_usage": null, "max_tokens": null, "embed_dim": null, "license": null, "open_weights": null, "public_training_data": null, "public_training_code": null, "framework": [], "reference": null, "similarity_fn_name": null, "use_instructions": null, "training_datasets": null, "adapted_from": null, "superseded_by": null, "loader": null}
+{
+    "loader_kwargs": {
+        "device": "cpu"
+    },
+    "name": "sentence-transformers/multi-qa-mpnet-base-dot-v1",
+    "revision": "3af7c6da5b3e1bea796ef6c97fe237538cbe6e7f",
+    "release_date": "2021-08-23",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 109486978,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 23444736,
+    "memory_usage_mb": 418.0,
+    "max_tokens": 512.0,
+    "embed_dim": 768,
+    "license": null,
+    "open_weights": true,
+    "public_training_code": "https://huggingface.co/sentence-transformers/multi-qa-mpnet-base-dot-v1/blob/main/train_script.py",
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers"
+    ],
+    "reference": "https://huggingface.co/sentence-transformers/multi-qa-mpnet-base-dot-v1",
+    "similarity_fn_name": "dot",
+    "use_instructions": false,
+    "training_datasets": [
+        "YahooAnswersTopicsClassification",
+        "MSMARCO",
+        "NQ"
+    ],
+    "adapted_from": "microsoft/mpnet-base",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
+}
