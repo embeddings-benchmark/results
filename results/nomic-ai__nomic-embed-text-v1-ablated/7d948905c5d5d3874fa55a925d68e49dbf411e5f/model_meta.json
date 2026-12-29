@@ -1,1 +1,94 @@
-{"name": "nomic-ai/nomic-embed-text-v1-ablated", "revision": "7d948905c5d5d3874fa55a925d68e49dbf411e5f", "release_date": "2024-01-15", "languages": ["eng-Latn"], "n_parameters": null, "max_tokens": 8192.0, "embed_dim": 768, "license": "apache-2.0", "open_weights": true, "public_training_code": null, "framework": ["Sentence Transformers", "PyTorch"], "reference": "https://huggingface.co/nomic-ai/nomic-embed-text-v1-ablated", "similarity_fn_name": "cosine", "use_instructions": true, "training_datasets": null, "adapted_from": null, "superseded_by": null, "loader": "NomicWrapper"}
+{
+    "loader_kwargs": {
+        "trust_remote_code": true,
+        "model_prompts": {
+            "Classification": "classification: ",
+            "MultilabelClassification": "classification: ",
+            "Clustering": "clustering: ",
+            "PairClassification": "classification: ",
+            "Reranking": "classification: ",
+            "STS": "classification: ",
+            "Summarization": "classification: ",
+            "query": "search_query: ",
+            "document": "search_document: "
+        }
+    },
+    "name": "nomic-ai/nomic-embed-text-v1-ablated",
+    "revision": "7d948905c5d5d3874fa55a925d68e49dbf411e5f",
+    "release_date": "2024-01-15",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 136731648,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": null,
+    "max_tokens": 8192.0,
+    "embed_dim": 768,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/nomic-ai/contrastors/blob/5f7b461e5a13b5636692d1c9f1141b27232fe966/src/contrastors/configs/train/contrastive_finetune.yaml",
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "ONNX"
+    ],
+    "reference": "https://huggingface.co/nomic-ai/nomic-embed-text-v1-ablated",
+    "similarity_fn_name": "cosine",
+    "use_instructions": true,
+    "training_datasets": [
+        "AmazonPolarityClassification",
+        "MSMARCOHardNegatives",
+        "Quora-NL",
+        "RedditClustering",
+        "HotpotQAHardNegatives",
+        "COIRCodeSearchNetRetrieval",
+        "FQuADRetrieval",
+        "FEVER",
+        "WikipediaRerankingMultilingual",
+        "StackExchangeClusteringP2P.v2",
+        "HotpotQA-NL",
+        "NanoQuoraRetrieval",
+        "YahooAnswersTopicsClassification",
+        "mMARCO-NL",
+        "AmazonCounterfactualClassification",
+        "NQHardNegatives",
+        "RedditClustering.v2",
+        "RedditClusteringP2P",
+        "HotpotQA",
+        "NanoMSMARCORetrieval",
+        "RedditClusteringP2P.v2",
+        "FEVER-NL",
+        "QuoraRetrieval",
+        "NQ-PL",
+        "NanoNQRetrieval",
+        "MSMARCO",
+        "StackExchangeClustering.v2",
+        "FEVERHardNegatives",
+        "AmazonReviewsClassification",
+        "HotpotQA-PL",
+        "NQ",
+        "NQ-NL",
+        "CodeSearchNetCCRetrieval",
+        "WikipediaRetrievalMultilingual"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "einops>=0.8.1",
+        "transformers<5.17"
+    ],
+    "loader": "NomicWrapper",
+    "is_cross_encoder": false
+}
