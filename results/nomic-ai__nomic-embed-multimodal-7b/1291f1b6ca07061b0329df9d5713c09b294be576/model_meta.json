@@ -1,7 +1,8 @@
 {
     "loader_kwargs": {
-        "torch_dtype": "torch.bfloat16",
-        "base_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5"
+        "torch_dtype": "bfloat16",
+        "base_revision": "cc594898137f460bfe9f0759e9844b3ce807cfb5",
+        "device": "cuda"
     },
     "name": "nomic-ai/nomic-embed-multimodal-7b",
     "revision": "1291f1b6ca07061b0329df9d5713c09b294be576",
@@ -32,8 +33,8 @@
     "use_instructions": true,
     "training_datasets": [
         "VDRMultilingualRetrieval",
-        "VidoreDocVQARetrieval",
         "VidoreArxivQARetrieval",
+        "VidoreDocVQARetrieval",
         "VidoreTatdqaRetrieval",
         "VidoreInfoVQARetrieval"
     ],
@@ -46,9 +47,13 @@
     "model_type": [
         "dense"
     ],
-    "citation": "\n@misc{nomicembedmultimodal2025,\n  title={Nomic Embed Multimodal: Interleaved Text, Image, and Screenshots for Visual Document Retrieval},\n  author={Nomic Team},\n  year={2025},\n  publisher={Nomic AI},\n  url={https://www.nomic.ai/news/nomic-embed-multimodal}\n}",
+    "citation": null,
     "contacts": null,
     "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "colpali_engine>=0.3.12; python_version < '3.15'"
+    ],
     "loader": "BiQwen2_5Wrapper",
     "is_cross_encoder": false
 }

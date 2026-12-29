@@ -1,1 +1,59 @@
-{"name": "jinaai/jina-clip-v2", "revision": "344d954da76eb8ad47a7aaff42d012e30c15b8fe", "release_date": "2024-10-09", "languages": ["eng-Latn"], "n_parameters": 865000000, "memory_usage_mb": 3000.0, "max_tokens": 8192.0, "embed_dim": 768, "license": "apache-2.0", "open_weights": true, "public_training_code": null, "public_training_data": null, "framework": ["PyTorch"], "reference": "https://huggingface.co/jinaai/jina-clip-v2", "similarity_fn_name": null, "use_instructions": true, "training_datasets": {"MSMARCO": ["train"]}, "adapted_from": null, "superseded_by": null, "is_cross_encoder": null, "modalities": ["image", "text"], "loader": "JinaCLIPModelWrapper"}
+{
+    "loader_kwargs": {
+        "device": "cuda"
+    },
+    "name": "jinaai/jina-clip-v2",
+    "revision": "344d954da76eb8ad47a7aaff42d012e30c15b8fe",
+    "release_date": "2024-10-09",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 865278477,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": 1650.0,
+    "max_tokens": 8192.0,
+    "embed_dim": 1024,
+    "license": "cc-by-nc-4.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Sentence Transformers"
+    ],
+    "reference": "https://huggingface.co/jinaai/jina-clip-v2",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "HotpotQA",
+        "VidoreTatdqaRetrieval",
+        "VidoreDocVQARetrieval",
+        "VidoreInfoVQARetrieval",
+        "VidoreArxivQARetrieval",
+        "NQ",
+        "MSMARCO"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "text",
+        "image"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@misc{koukounas_jina-clip-v2_2024,\n      title={jina-clip-v2: Multilingual Multimodal Embeddings for Text and Images},\n      author={Andreas Koukounas and Georgios Mastrapas and Bo Wang and Mohammad Kalim Akram and Sedigheh Eslami and Michael G\u00fcnther and Isabelle Mohr and Saba Sturua and Scott Martens and Nan Wang and Han Xiao},\n      year={2024},\n      eprint={2412.08802},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2412.08802},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "einops>=0.8.0",
+        "peft>=0.15.2",
+        "timm>=1.0.15,<1.1.0",
+        "torchvision>=0.22.1",
+        "transformers>=4.52.0,<5.0.0"
+    ],
+    "loader": "JinaCLIPModel",
+    "is_cross_encoder": false
+}

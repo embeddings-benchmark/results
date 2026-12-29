@@ -7,7 +7,8 @@
             "STS": "text-matching",
             "PairClassification": "text-matching",
             "DocumentUnderstanding": "retrieval.query"
-        }
+        },
+        "device": "cuda"
     },
     "name": "jinaai/jina-embeddings-v4",
     "revision": "4a58ca57710c49f51896e4bc820e202fbf64904b",
@@ -133,28 +134,28 @@
     "similarity_fn_name": "cosine",
     "use_instructions": true,
     "training_datasets": [
-        "VDRMultilingualRetrieval",
-        "VidoreDocVQARetrieval",
-        "SICK-R",
-        "CodeFeedbackMT",
-        "CodeFeedbackST",
-        "NQ-NL",
-        "MSMARCOHardNegatives",
-        "MSMARCO",
-        "NanoMSMARCORetrieval",
-        "CornStack",
-        "NQ-PL",
-        "STS12",
-        "AppsRetrieval",
-        "CodeSearchNetRetrieval",
         "VidoreInfoVQARetrieval",
-        "NQHardNegatives",
         "NQ",
         "VidoreArxivQARetrieval",
+        "VidoreDocVQARetrieval",
+        "SICK-R",
+        "MSMARCO",
+        "NanoMSMARCORetrieval",
         "VidoreTatdqaRetrieval",
-        "StackOverflowQA",
+        "CornStack",
+        "VDRMultilingualRetrieval",
         "mMARCO-NL",
-        "NanoNQRetrieval"
+        "STS12",
+        "CodeFeedbackMT",
+        "NanoNQRetrieval",
+        "NQ-NL",
+        "NQ-PL",
+        "StackOverflowQA",
+        "NQHardNegatives",
+        "AppsRetrieval",
+        "MSMARCOHardNegatives",
+        "CodeSearchNetRetrieval",
+        "CodeFeedbackST"
     ],
     "adapted_from": "Qwen/Qwen2.5-VL-3B-Instruct",
     "superseded_by": null,
@@ -165,12 +166,14 @@
     "model_type": [
         "dense"
     ],
-    "citation": "@misc{g\u00fcnther2025jinaembeddingsv4universalembeddingsmultimodal,\n      title={jina-embeddings-v4: Universal Embeddings for Multimodal Multilingual Retrieval},\n      author={Michael G\u00fcnther and Saba Sturua and Mohammad Kalim Akram and Isabelle Mohr and Andrei Ungureanu and Sedigheh Eslami and Scott Martens and Bo Wang and Nan Wang and Han Xiao},\n      year={2025},\n      eprint={2506.18902},\n      archivePrefix={arXiv},\n      primaryClass={cs.AI},\n      url={https://arxiv.org/abs/2506.18902},\n}",
+    "citation": "@inproceedings{gunther_jina-embeddings-v4_2025,\n  address = {Suzhuo, China},\n  author = {G{\\\"u}nther, Michael and Sturua, Saba and Akram, Mohammad Kalim and Mohr, Isabelle and Ungureanu, Andrei and Wang, Bo and Eslami, Sedigheh and Martens, Scott and Werk, Maximilian and Wang, Nan and Xiao, Han},\n  booktitle = {Proceedings of the 5th Workshop on Multilingual Representation Learning ({MRL} 2025)},\n  doi = {10.18653/v1/2025.mrl-main.36},\n  editor = {Adelani, David Ifeoluwa and Arnett, Catherine and Ataman, Duygu and Chang, Tyler A. and Gonen, Hila and Raja, Rahul and Schmidt, Fabian and Stap, David and Wang, Jiayi},\n  isbn = {979-8-89176-345-6},\n  month = {nov},\n  pages = {531--550},\n  publisher = {Association for Computational Linguistics},\n  title = {jina-embeddings-v4: Universal Embeddings for Multimodal Multilingual Retrieval},\n  url = {https://aclanthology.org/2025.mrl-main.36/},\n  year = {2025},\n}",
     "contacts": null,
     "experiment_kwargs": null,
-    "output_dtypes": null,
+    "output_dtypes": "float32",
     "extra_requirements_groups": [
-        "jina-v4"
+        "peft>=0.15.2,<0.21.0",
+        "torchvision>=0.22.1",
+        "transformers>=4.52.0,<5.0.0"
     ],
     "loader": "JinaV4Wrapper",
     "is_cross_encoder": false
