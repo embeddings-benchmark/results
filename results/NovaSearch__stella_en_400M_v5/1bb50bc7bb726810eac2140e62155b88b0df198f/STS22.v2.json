@@ -1,289 +1,703 @@
 {
+  "dataset_id": "mteb/sts22-crosslingual-sts",
   "dataset_revision": "d31f33a128469b20e357535c39b82fb3c3f6f2bd",
-  "evaluation_time": 92.64355206489563,
-  "kg_co2_emissions": 0.007901216392748808,
-  "mteb_version": "1.18.0",
+  "task_name": "STS22.v2",
+  "mteb_version": "2.28.17",
   "scores": {
     "test": [
       {
-        "cosine_pearson": 0.8023079750238946,
-        "cosine_spearman": 0.8124307679643714,
-        "euclidean_pearson": 0.7982198673382727,
-        "euclidean_spearman": 0.8124307679643714,
-        "hf_subset": "fr",
-        "languages": [
-          "fra-Latn"
-        ],
-        "main_score": 0.8124307679643714,
-        "manhattan_pearson": 0.7998223359546179,
-        "manhattan_spearman": 0.8133207414567611,
-        "pearson": 0.8023079750238946,
-        "spearman": 0.8124307679643714
-      },
-      {
-        "cosine_pearson": 0.7506803275080406,
-        "cosine_spearman": 0.7320350509733775,
-        "euclidean_pearson": 0.7488461053787063,
-        "euclidean_spearman": 0.7320350509733775,
-        "hf_subset": "pl-en",
-        "languages": [
-          "pol-Latn",
-          "eng-Latn"
-        ],
-        "main_score": 0.7320350509733775,
-        "manhattan_pearson": 0.7510286584600905,
-        "manhattan_spearman": 0.7290993777211386,
-        "pearson": 0.7506803275080406,
-        "spearman": 0.7320350509733775
-      },
-      {
-        "cosine_pearson": 0.3393587449421637,
-        "cosine_spearman": 0.38939514601969283,
-        "euclidean_pearson": 0.22673175230568224,
-        "euclidean_spearman": 0.38974755895214996,
-        "hf_subset": "pl",
-        "languages": [
-          "pol-Latn"
-        ],
-        "main_score": 0.38939514601969283,
-        "manhattan_pearson": 0.2278127221529167,
-        "manhattan_spearman": 0.3904943652897896,
-        "pearson": 0.3393587449421637,
-        "spearman": 0.38939514601969283
-      },
-      {
-        "cosine_pearson": 0.6475690201488846,
-        "cosine_spearman": 0.7195254578210453,
-        "euclidean_pearson": 0.6784941319545897,
-        "euclidean_spearman": 0.7195254578210453,
-        "hf_subset": "es-it",
-        "languages": [
-          "spa-Latn",
-          "ita-Latn"
-        ],
-        "main_score": 0.7195254578210453,
-        "manhattan_pearson": 0.6795045993281495,
-        "manhattan_spearman": 0.718209146366941,
-        "pearson": 0.6475690201488846,
-        "spearman": 0.7195254578210453
-      },
-      {
-        "cosine_pearson": 0.6005720200648744,
-        "cosine_spearman": 0.6185731489983968,
-        "euclidean_pearson": 0.597762570234076,
-        "euclidean_spearman": 0.6185731489983968,
-        "hf_subset": "zh",
-        "languages": [
-          "cmn-Hans"
-        ],
-        "main_score": 0.6185731489983968,
-        "manhattan_pearson": 0.5964674941986281,
-        "manhattan_spearman": 0.6172618632301322,
-        "pearson": 0.6005720200648744,
-        "spearman": 0.6185731489983968
-      },
-      {
-        "cosine_pearson": 0.5508544016536402,
-        "cosine_spearman": 0.5824687628743088,
-        "euclidean_pearson": 0.5565342135521837,
-        "euclidean_spearman": 0.5824687628743088,
-        "hf_subset": "zh-en",
-        "languages": [
-          "cmn-Hans",
-          "eng-Latn"
-        ],
-        "main_score": 0.5824687628743088,
-        "manhattan_pearson": 0.5591896389598864,
-        "manhattan_spearman": 0.5868890527017885,
-        "pearson": 0.5508544016536402,
-        "spearman": 0.5824687628743088
-      },
-      {
-        "cosine_pearson": 0.3775600789167687,
-        "cosine_spearman": 0.4096857626508252,
-        "euclidean_pearson": 0.3777868635881204,
-        "euclidean_spearman": 0.4096857626508252,
-        "hf_subset": "ru",
-        "languages": [
-          "rus-Cyrl"
-        ],
-        "main_score": 0.4096857626508252,
-        "manhattan_pearson": 0.37884775585078295,
-        "manhattan_spearman": 0.4098881293968496,
-        "pearson": 0.3775600789167687,
-        "spearman": 0.4096857626508252
-      },
-      {
-        "cosine_pearson": 0.5131132239656322,
-        "cosine_spearman": 0.5745415251471685,
-        "euclidean_pearson": 0.5492274978104962,
-        "euclidean_spearman": 0.5745415251471685,
-        "hf_subset": "tr",
-        "languages": [
-          "tur-Latn"
-        ],
-        "main_score": 0.5745415251471685,
-        "manhattan_pearson": 0.5483870918250315,
-        "manhattan_spearman": 0.5749860351196407,
-        "pearson": 0.5131132239656322,
-        "spearman": 0.5745415251471685
-      },
-      {
-        "cosine_pearson": 0.7628484568148571,
-        "cosine_spearman": 0.8060169663182059,
-        "euclidean_pearson": 0.786163211091292,
-        "euclidean_spearman": 0.8060169663182059,
-        "hf_subset": "es-en",
-        "languages": [
-          "spa-Latn",
-          "eng-Latn"
-        ],
-        "main_score": 0.8060169663182059,
-        "manhattan_pearson": 0.7851408253352732,
-        "manhattan_spearman": 0.8045593590174143,
-        "pearson": 0.7628484568148571,
-        "spearman": 0.8060169663182059
-      },
-      {
-        "cosine_pearson": 0.46694065336980345,
-        "cosine_spearman": 0.6378836391969299,
-        "euclidean_pearson": 0.5027349861905448,
-        "euclidean_spearman": 0.6378836391969299,
-        "hf_subset": "de-fr",
-        "languages": [
-          "deu-Latn",
-          "fra-Latn"
-        ],
-        "main_score": 0.6378836391969299,
-        "manhattan_pearson": 0.5139910033766942,
-        "manhattan_spearman": 0.6407859626905706,
-        "pearson": 0.46694065336980345,
-        "spearman": 0.6378836391969299
-      },
-      {
-        "cosine_pearson": 0.41275027612289567,
-        "cosine_spearman": 0.5098035013832476,
-        "euclidean_pearson": 0.4000755709130506,
-        "euclidean_spearman": 0.5098035013832476,
-        "hf_subset": "de",
-        "languages": [
-          "deu-Latn"
-        ],
-        "main_score": 0.5098035013832476,
-        "manhattan_pearson": 0.3989308843498755,
-        "manhattan_spearman": 0.5088059822902316,
-        "pearson": 0.41275027612289567,
-        "spearman": 0.5098035013832476
-      },
-      {
-        "cosine_pearson": 0.6693514299881219,
-        "cosine_spearman": 0.6745660575771218,
-        "euclidean_pearson": 0.6862027070562671,
-        "euclidean_spearman": 0.6745660575771218,
+        "pearson": 0.673895,
+        "spearman": 0.676162,
+        "cosine_pearson": 0.673895,
+        "cosine_spearman": 0.676162,
+        "manhattan_pearson": 0.667636,
+        "manhattan_spearman": 0.65972,
+        "euclidean_pearson": 0.672233,
+        "euclidean_spearman": 0.6633,
+        "main_score": 0.676162,
         "hf_subset": "en",
         "languages": [
           "eng-Latn"
         ],
-        "main_score": 0.6745660575771218,
-        "manhattan_pearson": 0.6850741710973763,
-        "manhattan_spearman": 0.6715490611430103,
-        "pearson": 0.6693514299881219,
-        "spearman": 0.6745660575771218
+        "mteb_version": "2.28.17"
       },
       {
-        "cosine_pearson": 0.6913400303204064,
-        "cosine_spearman": 0.6915908411001174,
-        "euclidean_pearson": 0.700105792723226,
-        "euclidean_spearman": 0.6915908411001174,
+        "pearson": 0.400534,
+        "spearman": 0.500611,
+        "cosine_pearson": 0.400534,
+        "cosine_spearman": 0.50068,
+        "manhattan_pearson": 0.376733,
+        "manhattan_spearman": 0.496824,
+        "euclidean_pearson": 0.377085,
+        "euclidean_spearman": 0.496917,
+        "main_score": 0.50068,
+        "hf_subset": "de",
+        "languages": [
+          "deu-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.710141,
+        "spearman": 0.701915,
+        "cosine_pearson": 0.710141,
+        "cosine_spearman": 0.701915,
+        "manhattan_pearson": 0.708872,
+        "manhattan_spearman": 0.704442,
+        "euclidean_pearson": 0.709026,
+        "euclidean_spearman": 0.704785,
+        "main_score": 0.701915,
         "hf_subset": "es",
         "languages": [
           "spa-Latn"
         ],
-        "main_score": 0.6915908411001174,
-        "manhattan_pearson": 0.7008697820890988,
-        "manhattan_spearman": 0.6924159296970909,
-        "pearson": 0.6913400303204064,
-        "spearman": 0.6915908411001174
+        "mteb_version": "2.28.17"
       },
       {
-        "cosine_pearson": 0.4581625653768258,
-        "cosine_spearman": 0.4751738483466256,
-        "euclidean_pearson": 0.4767987326542903,
-        "euclidean_spearman": 0.4751738483466256,
+        "pearson": 0.358117,
+        "spearman": 0.398087,
+        "cosine_pearson": 0.358117,
+        "cosine_spearman": 0.398087,
+        "manhattan_pearson": 0.237944,
+        "manhattan_spearman": 0.39325,
+        "euclidean_pearson": 0.239301,
+        "euclidean_spearman": 0.395726,
+        "main_score": 0.398087,
+        "hf_subset": "pl",
+        "languages": [
+          "pol-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.515551,
+        "spearman": 0.559529,
+        "cosine_pearson": 0.515551,
+        "cosine_spearman": 0.559529,
+        "manhattan_pearson": 0.535088,
+        "manhattan_spearman": 0.559427,
+        "euclidean_pearson": 0.533924,
+        "euclidean_spearman": 0.56076,
+        "main_score": 0.559529,
+        "hf_subset": "tr",
+        "languages": [
+          "tur-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.439849,
+        "spearman": 0.441399,
+        "cosine_pearson": 0.439849,
+        "cosine_spearman": 0.441399,
+        "manhattan_pearson": 0.437826,
+        "manhattan_spearman": 0.429388,
+        "euclidean_pearson": 0.437947,
+        "euclidean_spearman": 0.430183,
+        "main_score": 0.441399,
         "hf_subset": "ar",
         "languages": [
           "ara-Arab"
         ],
-        "main_score": 0.4751738483466256,
-        "manhattan_pearson": 0.47473649803213347,
-        "manhattan_spearman": 0.4751927515847928,
-        "pearson": 0.4581625653768258,
-        "spearman": 0.4751738483466256
+        "mteb_version": "2.28.17"
       },
       {
-        "cosine_pearson": 0.28133175350718553,
-        "cosine_spearman": 0.4221871589798942,
-        "euclidean_pearson": 0.322796476774025,
-        "euclidean_spearman": 0.4221871589798942,
-        "hf_subset": "de-pl",
+        "pearson": 0.422149,
+        "spearman": 0.434069,
+        "cosine_pearson": 0.422149,
+        "cosine_spearman": 0.434069,
+        "manhattan_pearson": 0.412584,
+        "manhattan_spearman": 0.43354,
+        "euclidean_pearson": 0.414607,
+        "euclidean_spearman": 0.434741,
+        "main_score": 0.434069,
+        "hf_subset": "ru",
         "languages": [
-          "deu-Latn",
-          "pol-Latn"
+          "rus-Cyrl"
         ],
-        "main_score": 0.4221871589798942,
-        "manhattan_pearson": 0.33619801994569304,
-        "manhattan_spearman": 0.44435891349962603,
-        "pearson": 0.28133175350718553,
-        "spearman": 0.4221871589798942
+        "mteb_version": "2.28.17"
       },
       {
-        "cosine_pearson": 0.6972713415449844,
-        "cosine_spearman": 0.7523811700933869,
-        "euclidean_pearson": 0.7175035462240278,
-        "euclidean_spearman": 0.7523811700933869,
-        "hf_subset": "it",
+        "pearson": 0.590486,
+        "spearman": 0.609983,
+        "cosine_pearson": 0.590486,
+        "cosine_spearman": 0.609983,
+        "manhattan_pearson": 0.582929,
+        "manhattan_spearman": 0.60949,
+        "euclidean_pearson": 0.583676,
+        "euclidean_spearman": 0.609933,
+        "main_score": 0.609983,
+        "hf_subset": "zh",
         "languages": [
-          "ita-Latn"
+          "cmn-Hans"
         ],
-        "main_score": 0.7523811700933869,
-        "manhattan_pearson": 0.7173425882644939,
-        "manhattan_spearman": 0.752377000154884,
-        "pearson": 0.6972713415449844,
-        "spearman": 0.7523811700933869
+        "mteb_version": "2.28.17"
       },
       {
-        "cosine_pearson": 0.7265890082022175,
-        "cosine_spearman": 0.7324670207647144,
-        "euclidean_pearson": 0.7355753717683775,
-        "euclidean_spearman": 0.7324670207647144,
-        "hf_subset": "fr-pl",
+        "pearson": 0.81239,
+        "spearman": 0.819096,
+        "cosine_pearson": 0.81239,
+        "cosine_spearman": 0.819096,
+        "manhattan_pearson": 0.791922,
+        "manhattan_spearman": 0.807436,
+        "euclidean_pearson": 0.792028,
+        "euclidean_spearman": 0.811105,
+        "main_score": 0.819096,
+        "hf_subset": "fr",
         "languages": [
-          "fra-Latn",
-          "pol-Latn"
+          "fra-Latn"
         ],
-        "main_score": 0.7324670207647144,
-        "manhattan_pearson": 0.7186982185343553,
-        "manhattan_spearman": 0.7324670207647144,
-        "pearson": 0.7265890082022175,
-        "spearman": 0.7324670207647144
+        "mteb_version": "2.28.17"
       },
       {
-        "cosine_pearson": 0.6463068478579586,
-        "cosine_spearman": 0.6197421580469183,
-        "euclidean_pearson": 0.6831827342262329,
-        "euclidean_spearman": 0.6197421580469183,
+        "pearson": 0.651317,
+        "spearman": 0.610431,
+        "cosine_pearson": 0.651317,
+        "cosine_spearman": 0.610431,
+        "manhattan_pearson": 0.645116,
+        "manhattan_spearman": 0.585548,
+        "euclidean_pearson": 0.647652,
+        "euclidean_spearman": 0.589701,
+        "main_score": 0.610431,
         "hf_subset": "de-en",
         "languages": [
           "deu-Latn",
           "eng-Latn"
         ],
-        "main_score": 0.6197421580469183,
-        "manhattan_pearson": 0.68746360840992,
-        "manhattan_spearman": 0.6250500717165273,
-        "pearson": 0.6463068478579586,
-        "spearman": 0.6197421580469183
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.771474,
+        "spearman": 0.808599,
+        "cosine_pearson": 0.771474,
+        "cosine_spearman": 0.808599,
+        "manhattan_pearson": 0.769652,
+        "manhattan_spearman": 0.801828,
+        "euclidean_pearson": 0.770155,
+        "euclidean_spearman": 0.801148,
+        "main_score": 0.808599,
+        "hf_subset": "es-en",
+        "languages": [
+          "spa-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.709005,
+        "spearman": 0.751707,
+        "cosine_pearson": 0.709005,
+        "cosine_spearman": 0.751707,
+        "manhattan_pearson": 0.717496,
+        "manhattan_spearman": 0.753044,
+        "euclidean_pearson": 0.71756,
+        "euclidean_spearman": 0.753481,
+        "main_score": 0.751707,
+        "hf_subset": "it",
+        "languages": [
+          "ita-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.736421,
+        "spearman": 0.729321,
+        "cosine_pearson": 0.736421,
+        "cosine_spearman": 0.729321,
+        "manhattan_pearson": 0.733814,
+        "manhattan_spearman": 0.728878,
+        "euclidean_pearson": 0.728085,
+        "euclidean_spearman": 0.715141,
+        "main_score": 0.729321,
+        "hf_subset": "pl-en",
+        "languages": [
+          "pol-Latn",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.625931,
+        "spearman": 0.648075,
+        "cosine_pearson": 0.625931,
+        "cosine_spearman": 0.648075,
+        "manhattan_pearson": 0.618912,
+        "manhattan_spearman": 0.638895,
+        "euclidean_pearson": 0.61781,
+        "euclidean_spearman": 0.634839,
+        "main_score": 0.648075,
+        "hf_subset": "zh-en",
+        "languages": [
+          "cmn-Hans",
+          "eng-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.682271,
+        "spearman": 0.75029,
+        "cosine_pearson": 0.682271,
+        "cosine_spearman": 0.75029,
+        "manhattan_pearson": 0.701117,
+        "manhattan_spearman": 0.747446,
+        "euclidean_pearson": 0.699792,
+        "euclidean_spearman": 0.747775,
+        "main_score": 0.75029,
+        "hf_subset": "es-it",
+        "languages": [
+          "spa-Latn",
+          "ita-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.488357,
+        "spearman": 0.611606,
+        "cosine_pearson": 0.488357,
+        "cosine_spearman": 0.611606,
+        "manhattan_pearson": 0.514216,
+        "manhattan_spearman": 0.637005,
+        "euclidean_pearson": 0.511617,
+        "euclidean_spearman": 0.629004,
+        "main_score": 0.611606,
+        "hf_subset": "de-fr",
+        "languages": [
+          "deu-Latn",
+          "fra-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.312861,
+        "spearman": 0.451749,
+        "cosine_pearson": 0.312861,
+        "cosine_spearman": 0.451749,
+        "manhattan_pearson": 0.337682,
+        "manhattan_spearman": 0.448362,
+        "euclidean_pearson": 0.323992,
+        "euclidean_spearman": 0.437584,
+        "main_score": 0.451749,
+        "hf_subset": "de-pl",
+        "languages": [
+          "deu-Latn",
+          "pol-Latn"
+        ],
+        "mteb_version": "2.28.17"
+      },
+      {
+        "pearson": 0.702389,
+        "spearman": 0.845154,
+        "cosine_pearson": 0.702389,
+        "cosine_spearman": 0.845154,
+        "manhattan_pearson": 0.697665,
+        "manhattan_spearman": 0.845154,
+        "euclidean_pearson": 0.694802,
+        "euclidean_spearman": 0.845154,
+        "main_score": 0.845154,
+        "hf_subset": "fr-pl",
+        "languages": [
+          "fra-Latn",
+          "pol-Latn"
+        ],
+        "mteb_version": "2.28.17"
       }
     ]
   },
-  "task_name": "STS22.v2"
+  "evaluation_time": 184.70125050470233,
+  "kg_co2_emissions": null,
+  "date": 1798547175.647527,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.5658241510391235e-06,
+      "end": 2.7239063940942287,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 2.7239209916442633,
+      "end": 2.7239356581121683,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 2.727570701390505,
+      "end": 6.1432084906846285,
+      "split": "test",
+      "subset": "en"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 6.143229791894555,
+      "end": 9.284870961681008,
+      "split": "test",
+      "subset": "en"
+    },
+    {
+      "name": "Scoring",
+      "start": 9.284930607303977,
+      "end": 9.289513748139143,
+      "split": "test",
+      "subset": "en"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 9.309511128813028,
+      "end": 20.57259290665388,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 20.572682861238718,
+      "end": 31.148844419047236,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Scoring",
+      "start": 31.148880876600742,
+      "end": 31.1598316822201,
+      "split": "test",
+      "subset": "de"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 31.17602940276265,
+      "end": 36.039726631715894,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 36.039784390479326,
+      "end": 40.56447306834161,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Scoring",
+      "start": 40.56450994499028,
+      "end": 40.56826797872782,
+      "split": "test",
+      "subset": "es"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 40.583643455058336,
+      "end": 45.527859043329954,
+      "split": "test",
+      "subset": "pl"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 45.52788223139942,
+      "end": 48.93347477912903,
+      "split": "test",
+      "subset": "pl"
+    },
+    {
+      "name": "Scoring",
+      "start": 48.933488957583904,
+      "end": 48.93660682439804,
+      "split": "test",
+      "subset": "pl"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 48.95075595378876,
+      "end": 54.539388781413436,
+      "split": "test",
+      "subset": "tr"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 54.539420418441296,
+      "end": 59.84873910434544,
+      "split": "test",
+      "subset": "tr"
+    },
+    {
+      "name": "Scoring",
+      "start": 59.84876180253923,
+      "end": 59.85148415528238,
+      "split": "test",
+      "subset": "tr"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 59.86493773199618,
+      "end": 64.58143503777683,
+      "split": "test",
+      "subset": "ar"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 64.58149181865156,
+      "end": 69.19626917503774,
+      "split": "test",
+      "subset": "ar"
+    },
+    {
+      "name": "Scoring",
+      "start": 69.19629375822842,
+      "end": 69.19938040524721,
+      "split": "test",
+      "subset": "ar"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 69.21447574719787,
+      "end": 76.64454464428127,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 76.64457062631845,
+      "end": 83.50089089013636,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Scoring",
+      "start": 83.5009074434638,
+      "end": 83.5045149680227,
+      "split": "test",
+      "subset": "ru"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 83.52212781831622,
+      "end": 97.71872345544398,
+      "split": "test",
+      "subset": "zh"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 97.71874140389264,
+      "end": 111.60709404014051,
+      "split": "test",
+      "subset": "zh"
+    },
+    {
+      "name": "Scoring",
+      "start": 111.60711492225528,
+      "end": 111.61290352977812,
+      "split": "test",
+      "subset": "zh"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 111.62592185288668,
+      "end": 114.82582504861057,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 114.82587330974638,
+      "end": 116.95421075820923,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Scoring",
+      "start": 116.9542349241674,
+      "end": 116.95694351755083,
+      "split": "test",
+      "subset": "fr"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 116.97169635631144,
+      "end": 120.5894374139607,
+      "split": "test",
+      "subset": "de-en"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 120.58945676125586,
+      "end": 123.86456330493093,
+      "split": "test",
+      "subset": "de-en"
+    },
+    {
+      "name": "Scoring",
+      "start": 123.86457888036966,
+      "end": 123.86697381734848,
+      "split": "test",
+      "subset": "de-en"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 123.88370240293443,
+      "end": 132.80950311012566,
+      "split": "test",
+      "subset": "es-en"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 132.80953055806458,
+      "end": 140.79461714439094,
+      "split": "test",
+      "subset": "es-en"
+    },
+    {
+      "name": "Scoring",
+      "start": 140.79463278874755,
+      "end": 140.7982667144388,
+      "split": "test",
+      "subset": "es-en"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 140.81535777822137,
+      "end": 149.83372632972896,
+      "split": "test",
+      "subset": "it"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 149.83374288119376,
+      "end": 158.4869076255709,
+      "split": "test",
+      "subset": "it"
+    },
+    {
+      "name": "Scoring",
+      "start": 158.48692187294364,
+      "end": 158.49115531891584,
+      "split": "test",
+      "subset": "it"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 158.50307796895504,
+      "end": 160.03147033974528,
+      "split": "test",
+      "subset": "pl-en"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 160.0314888469875,
+      "end": 161.11211506836116,
+      "split": "test",
+      "subset": "pl-en"
+    },
+    {
+      "name": "Scoring",
+      "start": 161.1121273599565,
+      "end": 161.1137492209673,
+      "split": "test",
+      "subset": "pl-en"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 161.1267770435661,
+      "end": 165.1152053065598,
+      "split": "test",
+      "subset": "zh-en"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 165.1152252126485,
+      "end": 168.8387795612216,
+      "split": "test",
+      "subset": "zh-en"
+    },
+    {
+      "name": "Scoring",
+      "start": 168.8387993965298,
+      "end": 168.84115885198116,
+      "split": "test",
+      "subset": "zh-en"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 168.8556633349508,
+      "end": 173.83987982943654,
+      "split": "test",
+      "subset": "es-it"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 173.83989596366882,
+      "end": 178.63458199426532,
+      "split": "test",
+      "subset": "es-it"
+    },
+    {
+      "name": "Scoring",
+      "start": 178.63460944220424,
+      "end": 178.63732229731977,
+      "split": "test",
+      "subset": "es-it"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 178.65053282491863,
+      "end": 180.9872858915478,
+      "split": "test",
+      "subset": "de-fr"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 180.98730391077697,
+      "end": 183.15708114020526,
+      "split": "test",
+      "subset": "de-fr"
+    },
+    {
+      "name": "Scoring",
+      "start": 183.1570957377553,
+      "end": 183.1590657569468,
+      "split": "test",
+      "subset": "de-fr"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 183.17114932276309,
+      "end": 183.7571284659207,
+      "split": "test",
+      "subset": "de-pl"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 183.75714452937245,
+      "end": 184.36291809380054,
+      "split": "test",
+      "subset": "de-pl"
+    },
+    {
+      "name": "Scoring",
+      "start": 184.3629275225103,
+      "end": 184.36432896368206,
+      "split": "test",
+      "subset": "de-pl"
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 184.37558644264936,
+      "end": 184.53232022561133,
+      "split": "test",
+      "subset": "fr-pl"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 184.53232874535024,
+      "end": 184.69016295298934,
+      "split": "test",
+      "subset": "fr-pl"
+    },
+    {
+      "name": "Scoring",
+      "start": 184.69017147272825,
+      "end": 184.69149147719145,
+      "split": "test",
+      "subset": "fr-pl"
+    }
+  ]
 }

@@ -1,34 +1,83 @@
 {
+  "dataset_id": "mteb/stackexchange-clustering",
   "dataset_revision": "6cbc1f7b2bc0622f2e39d2c77fa502909748c259",
-  "evaluation_time": 58.25157189369202,
-  "kg_co2_emissions": 0.0017485889088367631,
-  "mteb_version": "1.18.0",
+  "task_name": "StackExchangeClustering.v2",
+  "mteb_version": "2.28.17",
   "scores": {
     "test": [
       {
+        "v_measures": {
+          "Level 0": [
+            0.788306,
+            0.790573,
+            0.792923,
+            0.787797,
+            0.789779,
+            0.793634,
+            0.784802,
+            0.797804,
+            0.789084,
+            0.797669
+          ]
+        },
+        "v_measure": 0.791237,
+        "v_measure_std": 0.004026,
+        "ami_scores": {
+          "Level 0": [
+            0.76488,
+            0.766962,
+            0.769753,
+            0.764279,
+            0.766294,
+            0.77041,
+            0.760821,
+            0.775494,
+            0.765563,
+            0.774837
+          ]
+        },
+        "ami": 0.767929,
+        "ami_std": 0.004436,
+        "main_score": 0.791237,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "main_score": 0.7757900851574056,
-        "v_measure": 0.7757900851574056,
-        "v_measure_std": 0.0026407762612932453,
-        "v_measures": {
-          "Level 0": [
-            0.7755659859466633,
-            0.7762215736195845,
-            0.7797588881619194,
-            0.7705199544935483,
-            0.7775909568520202,
-            0.7727327378211282,
-            0.7758820463960802,
-            0.7780791433158126,
-            0.773757892388808,
-            0.7777916725784911
-          ]
-        }
+        "mteb_version": "2.28.17"
       }
     ]
   },
-  "task_name": "StackExchangeClustering.v2"
+  "evaluation_time": 75.91275897499872,
+  "kg_co2_emissions": null,
+  "date": 1798261336.966424,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.139961674809456e-06,
+      "end": 4.655454660009127,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 4.655464140989352,
+      "end": 62.37576772400644,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 62.377905250003096,
+      "end": 69.47123937599827,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 69.48339255596511,
+      "end": 75.90179308800725,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
