@@ -1,1 +1,44 @@
-{"loader_kwargs": {}, "name": "laion/larger_clap_general", "revision": "ada0c23a36c4e8582805bb38fec3905903f18b41", "release_date": "2023-05-22", "languages": ["eng-Latn"], "n_parameters": 193913882, "memory_usage_mb": 740.0, "max_tokens": Infinity, "embed_dim": 512, "license": "mit", "open_weights": true, "public_training_code": "https://github.com/LAION-AI/CLAP", "public_training_data": "https://laion.ai/blog/laion-audio-630k/", "framework": ["PyTorch"], "reference": "https://huggingface.co/laion/larger_clap_general", "similarity_fn_name": "cosine", "use_instructions": false, "training_datasets": [], "adapted_from": null, "superseded_by": null, "modalities": ["audio", "text"], "is_cross_encoder": null, "citation": null, "contacts": null, "loader": "ClapZeroShotWrapper"}
+{
+    "loader_kwargs": {
+        "device": "cuda"
+    },
+    "name": "laion/larger_clap_general",
+    "revision": "ada0c23a36c4e8582805bb38fec3905903f18b41",
+    "release_date": "2023-05-22",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 193913882,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": 740.0,
+    "max_tokens": Infinity,
+    "embed_dim": 512,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/LAION-AI/CLAP",
+    "public_training_data": "https://github.com/LAION-AI/audio-dataset/tree/main/laion-audio-630k",
+    "framework": [
+        "PyTorch"
+    ],
+    "reference": "https://huggingface.co/laion/larger_clap_general",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "audio",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@inproceedings{wu_large-scale_2023,\n  author = {Wu, Yusong and Chen, Ke and Zhang, Tianyu and Hui, Yuchen and Berg-Kirkpatrick, Taylor and Dubnov, Shlomo},\n  booktitle = {ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},\n  doi = {10.1109/icassp49357.2023.10095969},\n  month = {June},\n  pages = {1\u20135},\n  publisher = {IEEE},\n  title = {Large-Scale Contrastive Language-Audio Pretraining with Feature Fusion and Keyword-to-Caption Augmentation},\n  url = {https://doi.org/10.1109/icassp49357.2023.10095969},\n  year = {2023},\n}\n",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "ClapZeroShotWrapper",
+    "is_cross_encoder": false
+}

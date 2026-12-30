@@ -1,1 +1,48 @@
-{"loader_kwargs": {}, "name": "OpenMuQ/MuQ-MuLan-large", "revision": "8a081dbcf84edd47ea7db3c4ecb8fd1ec1ddacfe", "release_date": "2025-01-01", "languages": ["eng-Latn", "zho-Hans"], "n_parameters": 630000000, "memory_usage_mb": 2530.0, "max_tokens": null, "embed_dim": 512, "license": "cc-by-nc-4.0", "open_weights": true, "public_training_code": "https://github.com/tencent-ailab/MuQ", "public_training_data": "https://github.com/tencent-ailab/MuQ", "framework": ["PyTorch"], "reference": "https://huggingface.co/OpenMuQ/MuQ-MuLan-large", "similarity_fn_name": "dot", "use_instructions": false, "training_datasets": [], "adapted_from": null, "superseded_by": null, "modalities": ["audio", "text"], "is_cross_encoder": null, "citation": null, "contacts": null, "loader": "MuQMuLanWrapper"}
+{
+    "loader_kwargs": {
+        "device": "cuda"
+    },
+    "name": "OpenMuQ/MuQ-MuLan-large",
+    "revision": "8a081dbcf84edd47ea7db3c4ecb8fd1ec1ddacfe",
+    "release_date": "2025-01-01",
+    "languages": [
+        "eng-Latn",
+        "zho-Hans"
+    ],
+    "n_parameters": 630000000,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": null,
+    "memory_usage_mb": 2530.0,
+    "max_tokens": null,
+    "embed_dim": 512,
+    "license": "cc-by-nc-4.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/tencent-ailab/MuQ",
+    "public_training_data": "https://github.com/tencent-ailab/MuQ",
+    "framework": [
+        "PyTorch"
+    ],
+    "reference": "https://huggingface.co/OpenMuQ/MuQ-MuLan-large",
+    "similarity_fn_name": "dot",
+    "use_instructions": false,
+    "training_datasets": [],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "audio",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@article{zhu_muq_2025,\n  author = {Zhu, Haina and Zhou, Yizhi and Chen, Hangting and Yu, Jianwei and Ma, Ziyang and Gu, Rongzhi and Luo, Yi and Tan, Wei and Chen, Xie},\n  doi = {10.1109/taslpro.2025.3602320},\n  issn = {2998-4173},\n  journal = {IEEE Transactions on Audio, Speech and Language Processing},\n  pages = {3653\u20133664},\n  publisher = {Institute of Electrical and Electronics Engineers (IEEE)},\n  title = {MuQ: Self-Supervised Music Representation Learning With Mel Residual Vector Quantization},\n  url = {https://doi.org/10.1109/taslpro.2025.3602320},\n  volume = {33},\n  year = {2025},\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "muq==0.1.0",
+        "transformers<5"
+    ],
+    "loader": "MuQMuLanWrapper",
+    "is_cross_encoder": false
+}

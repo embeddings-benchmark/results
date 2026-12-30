@@ -1,6 +1,7 @@
 {
     "loader_kwargs": {
-        "trust_remote_code": true
+        "trust_remote_code": true,
+        "device": "cuda"
     },
     "name": "Alibaba-NLP/gte-multilingual-base",
     "revision": "ca1791e0bcc104f6db161f27de1340241b13c5a4",
@@ -80,7 +81,9 @@
         "yor-Latn",
         "zho-Hans"
     ],
-    "n_parameters": 305000000,
+    "n_parameters": 305368320,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 192036864,
     "memory_usage_mb": 582.0,
     "max_tokens": 8192.0,
     "embed_dim": 768,
@@ -90,37 +93,47 @@
     "public_training_data": null,
     "framework": [
         "Sentence Transformers",
-        "PyTorch"
+        "PyTorch",
+        "safetensors",
+        "Transformers"
     ],
     "reference": "https://huggingface.co/Alibaba-NLP/gte-multilingual-base",
     "similarity_fn_name": "cosine",
     "use_instructions": false,
     "training_datasets": [
-        "MrTidyRetrieval",
-        "FEVER-NL",
-        "DuRetrieval",
+        "NQ",
+        "HotpotQA",
+        "T2Retrieval",
+        "MIRACLRetrieval",
         "NQ-NL",
+        "MMarcoReranking",
+        "MSMARCO",
         "MIRACLRetrievalHardNegatives",
+        "FEVER",
         "MultiLongDocRetrieval",
         "HotpotQA-NL",
-        "MMarcoReranking",
-        "MIRACLRetrieval",
-        "FEVER",
-        "HotpotQA",
-        "MIRACLReranking",
-        "MSMARCO",
-        "T2Retrieval",
         "mMARCO-NL",
+        "DuRetrieval",
+        "MrTidyRetrieval",
         "CMedQAv2-reranking",
-        "NQ"
+        "FEVER-NL",
+        "MIRACLReranking"
     ],
     "adapted_from": null,
     "superseded_by": null,
     "modalities": [
         "text"
     ],
-    "is_cross_encoder": null,
-    "citation": null,
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@inproceedings{zhang_mgte_2024,\n  address = {Miami, Florida, US},\n  author = {Zhang, Xin and Zhang, Yanzhao and Long, Dingkun and Xie, Wen and Dai, Ziqi and Tang, Jialong and Lin, Huan and Yang, Baosong and Xie, Pengjun and Huang, Fei and Zhang, Meishan and Li, Wenjie and Zhang, Min},\n  booktitle = {Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track},\n  doi = {10.18653/v1/2024.emnlp-industry.103},\n  editor = {Dernoncourt, Franck and Preo{\\c{t}}iuc-Pietro, Daniel and Shimorina, Anastasia},\n  month = {nov},\n  pages = {1393--1412},\n  publisher = {Association for Computational Linguistics},\n  title = {{mGTE}: Generalized Long-Context Text Representation and Reranking Models for Multilingual Text Retrieval},\n  url = {https://aclanthology.org/2024.emnlp-industry.103/},\n  year = {2024},\n}",
     "contacts": null,
-    "loader": "sentence_transformers_loader"
+    "experiment_kwargs": null,
+    "output_dtypes": "float16",
+    "extra_requirements_groups": [
+        "transformers<5"
+    ],
+    "loader": "SentenceTransformerEncoderWrapper",
+    "is_cross_encoder": false
 }

@@ -1,5 +1,7 @@
 {
-    "loader_kwargs": {},
+    "loader_kwargs": {
+        "device": "cuda"
+    },
     "name": "laion/clap2-large-audioxl-s1B",
     "revision": "38a427312cb449e7e07ded2f79c3ccbec3d5c727",
     "release_date": "2026-11-05",
@@ -38,7 +40,7 @@
     "experiment_kwargs": null,
     "output_dtypes": "float32",
     "extra_requirements_groups": [
-        "clap2"
+        "open_clip_torch>=4.2.1,<5"
     ],
     "loader": "Clap2Encoder",
     "is_cross_encoder": false

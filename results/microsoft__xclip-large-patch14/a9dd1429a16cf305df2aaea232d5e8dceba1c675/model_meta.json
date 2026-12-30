@@ -1,1 +1,51 @@
-{"loader_kwargs": {"num_frames": 8}, "name": "microsoft/xclip-large-patch14", "revision": "a9dd1429a16cf305df2aaea232d5e8dceba1c675", "release_date": "2022-08-04", "languages": ["eng-Latn"], "n_parameters": 575673934, "n_active_parameters_override": null, "n_embedding_parameters": 2162688, "memory_usage_mb": 2196.0, "max_tokens": 77.0, "embed_dim": 768, "license": "mit", "open_weights": true, "public_training_code": null, "public_training_data": null, "framework": ["PyTorch", "Transformers"], "reference": "https://huggingface.co/microsoft/xclip-large-patch14", "similarity_fn_name": "cosine", "use_instructions": false, "training_datasets": null, "adapted_from": null, "superseded_by": null, "modalities": ["video", "text"], "model_type": ["dense"], "citation": "\n@article{ni2022expanding,\n  title={Expanding Language-Image Pretrained Models for General Video Recognition},\n  author={Ni, Bolin and Peng, Houwen and Chen, Minghao and Zhang, Songyang and Meng, Gaofeng and Fu, Jianlong and Xiang, Shiming and Ling, Haibin},\n  journal={arXiv preprint arXiv:2208.02816},\n  year={2022}\n}", "contacts": null, "experiment_kwargs": null, "output_dtypes": null, "extra_requirements_groups": null, "loader": "XCLIPModel", "is_cross_encoder": false}
+{
+    "loader_kwargs": {
+        "num_frames": 8,
+        "device": "cuda"
+    },
+    "name": "microsoft/xclip-large-patch14",
+    "revision": "a9dd1429a16cf305df2aaea232d5e8dceba1c675",
+    "release_date": "2022-08-04",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 575673934,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 37945344,
+    "memory_usage_mb": 2196.0,
+    "max_tokens": 77.0,
+    "embed_dim": 768,
+    "license": "mit",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/microsoft/xclip-large-patch14",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [
+        "Kinetics400ZeroShot",
+        "Kinetics400VAZeroShot",
+        "Kinetics400V",
+        "Kinetics400VA"
+    ],
+    "adapted_from": null,
+    "superseded_by": null,
+    "modalities": [
+        "video",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "\n@inbook{ni_expanding_2022,\n  author = {Ni, Bolin and Peng, Houwen and Chen, Minghao and Zhang, Songyang and Meng, Gaofeng and Fu, Jianlong and Xiang, Shiming and Ling, Haibin},\n  booktitle = {Computer Vision \u2013 ECCV 2022},\n  doi = {10.1007/978-3-031-19772-7_1},\n  isbn = {9783031197727},\n  issn = {1611-3349},\n  pages = {1\u201318},\n  publisher = {Springer Nature Switzerland},\n  title = {Expanding Language-Image Pretrained Models for General Video Recognition},\n  url = {https://doi.org/10.1007/978-3-031-19772-7_1},\n  year = {2022},\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": null,
+    "loader": "XCLIPModel",
+    "is_cross_encoder": false
+}

@@ -1,0 +1,48 @@
+{
+    "loader_kwargs": {
+        "device": "cuda"
+    },
+    "name": "timm/PE-Core-L-14-336",
+    "revision": "8eff41b3f687e50a323662c2dda5eb3588c6dd35",
+    "release_date": "2025-04-17",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 671138817,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 50593792,
+    "memory_usage_mb": 2560.0,
+    "max_tokens": 32.0,
+    "embed_dim": 1024,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": "https://github.com/facebookresearch/perception_models",
+    "public_training_data": null,
+    "framework": [
+        "PyTorch",
+        "safetensors"
+    ],
+    "reference": "https://huggingface.co/timm/PE-Core-L-14-336",
+    "similarity_fn_name": "cosine",
+    "use_instructions": false,
+    "training_datasets": [],
+    "adapted_from": "facebook/PE-Core-L14-336",
+    "superseded_by": null,
+    "modalities": [
+        "image",
+        "text"
+    ],
+    "model_type": [
+        "dense"
+    ],
+    "citation": "@inproceedings{bolya_perception_2025,\n  author = {Bolya, Daniel and Huang, Po-Yao and Sun, Peize and Cho, Jang Hyun and Madotto, Andrea and Wei, Chen and Ma, Tengyu and Zhi, Jiale and Rajasegaran, Jathushan and Bangalath, Hanoona and Wang, Junke and Monteiro, Marco and Xu, Hu and Dong, Shiyu and Ravi, Nikhila and Li, Shang-Wen and Dollar, Piotr and Feichtenhofer, Christoph},\n  booktitle = {Advances in Neural Information Processing Systems 38},\n  doi = {10.52202/085713-2036},\n  pages = {67743--67796},\n  publisher = {Neural Information Processing Systems Foundation, Inc. (NeurIPS)},\n  title = {Perception Encoder: The best visual embeddings are not at the output of the network},\n  url = {https://doi.org/10.52202/085713-2036},\n  year = {2025},\n}",
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "open_clip_torch>=2.31.0,<5",
+        "timm>=1.0.18,<1.1.0"
+    ],
+    "loader": "PECoreEncoder",
+    "is_cross_encoder": false
+}
