@@ -1,0 +1,107 @@
+{
+  "dataset_id": "mteb/arxiv-clustering-p2p",
+  "dataset_revision": "0bbdb47bcbe3a90093699aefeed338a0f28a7ee8",
+  "task_name": "ArXivHierarchicalClusteringP2P",
+  "mteb_version": "2.28.20",
+  "scores": {
+    "test": [
+      {
+        "v_measures": {
+          "Level 0": [
+            0.6271,
+            0.617801,
+            0.597709,
+            0.620829,
+            0.599573,
+            0.624515,
+            0.613653,
+            0.646016,
+            0.662131,
+            0.603037
+          ],
+          "Level 1": [
+            0.636631,
+            0.606899,
+            0.577008,
+            0.60495,
+            0.591264,
+            0.576867,
+            0.572806,
+            0.595416,
+            0.598243,
+            0.593391
+          ]
+        },
+        "v_measure": 0.608292,
+        "v_measure_std": 0.02264,
+        "ami_scores": {
+          "Level 0": [
+            0.626059,
+            0.616727,
+            0.596579,
+            0.619755,
+            0.598474,
+            0.623457,
+            0.612581,
+            0.644995,
+            0.661181,
+            0.601928
+          ],
+          "Level 1": [
+            0.632972,
+            0.602971,
+            0.572876,
+            0.601065,
+            0.587209,
+            0.572764,
+            0.568509,
+            0.591401,
+            0.5942,
+            0.589365
+          ]
+        },
+        "ami": 0.605753,
+        "ami_std": 0.023592,
+        "main_score": 0.608292,
+        "hf_subset": "default",
+        "languages": [
+          "eng-Latn"
+        ],
+        "mteb_version": "2.28.20"
+      }
+    ]
+  },
+  "evaluation_time": 103.6467751879245,
+  "kg_co2_emissions": null,
+  "date": 1798590094.656539,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 0.00023069512099027634,
+      "end": 0.5447722440585494,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.5447831843048334,
+      "end": 43.52321739401668,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 43.53131159301847,
+      "end": 45.368932790122926,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 45.37347639165819,
+      "end": 103.62793393526226,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
+}
