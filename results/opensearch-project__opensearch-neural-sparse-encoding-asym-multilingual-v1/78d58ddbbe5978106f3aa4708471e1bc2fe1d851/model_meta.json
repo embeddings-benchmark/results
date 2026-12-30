@@ -1,0 +1,88 @@
+{
+    "loader_kwargs": {
+        "trust_remote_code": true
+    },
+    "name": "opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1",
+    "revision": "78d58ddbbe5978106f3aa4708471e1bc2fe1d851",
+    "release_date": "2026-12-30",
+    "languages": [
+        "ara-Arab",
+        "ben-Beng",
+        "deu-Latn",
+        "eng-Latn",
+        "spa-Latn",
+        "fas-Arab",
+        "fin-Latn",
+        "fra-Latn",
+        "hin-Deva",
+        "ind-Latn",
+        "jpn-Jpan",
+        "kor-Hang",
+        "rus-Cyrl",
+        "swa-Latn",
+        "tel-Telu",
+        "tha-Thai",
+        "yor-Latn",
+        "zho-Hans"
+    ],
+    "n_parameters": 454244712,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 261156864,
+    "memory_usage_mb": 1733.0,
+    "max_tokens": 8192.0,
+    "embed_dim": 30522,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "safetensors",
+        "Transformers"
+    ],
+    "reference": "https://huggingface.co/opensearch-project/opensearch-neural-sparse-encoding-asym-multilingual-v1",
+    "similarity_fn_name": "dot",
+    "use_instructions": false,
+    "training_datasets": [
+        "T2Retrieval",
+        "TRECCOVID",
+        "MSMARCO",
+        "SCIDOCS",
+        "NFCorpus",
+        "DuRetrieval",
+        "FEVER",
+        "QuoraRetrieval",
+        "FiQA2018",
+        "MrTidyRetrieval",
+        "MultiLongDocRetrieval",
+        "ArguAna",
+        "NQ",
+        "T2Reranking",
+        "StatcanDialogueDatasetRetrieval",
+        "WinoGrande",
+        "MIRACLRetrieval",
+        "StackOverflowQA",
+        "HotpotQA",
+        "MMarcoReranking",
+        "ClimateFEVER",
+        "MMarcoRetrieval"
+    ],
+    "adapted_from": "omai-research/milco-300m",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "sparse"
+    ],
+    "citation": null,
+    "contacts": null,
+    "experiment_kwargs": null,
+    "output_dtypes": "float32",
+    "extra_requirements_groups": [
+        "sentence-transformers>=5.0.0"
+    ],
+    "loader": "SparseEncoderWrapper",
+    "is_cross_encoder": false
+}
