@@ -26,7 +26,8 @@
             "Compositionality": "clustering",
             "AudioPairClassification": "retrieval",
             "ImageClustering": "text-matching"
-        }
+        },
+        "device": "cuda"
     },
     "name": "jinaai/jina-embeddings-v5-omni-small",
     "revision": "dfdcc361ec47c69a5afcd81e4bd148abb9d0568e",
@@ -137,12 +138,12 @@
     "model_type": [
         "dense"
     ],
-    "citation": "@misc{akram2026jinaembeddingsv5texttasktargetedembeddingdistillation,\n      title={jina-embeddings-v5-text: Task-Targeted Embedding Distillation},\n      author={Mohammad Kalim Akram and Saba Sturua and Nastia Havriushenko and Quentin Herreros and Michael G\u00fcnther and Maximilian Werk and Han Xiao},\n      year={2026},\n      eprint={2602.15547},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2602.15547},\n}",
+    "citation": "@misc{honicke_jina-embeddings-v5-omni_2026,\n      title={jina-embeddings-v5-omni: Geometry-preserving Embeddings via Locked Aligned Towers},\n      author={Florian H\u00f6nicke and Michael G\u00fcnther and Andreas Koukounas and Mohammad Kalim Akram and Saba Sturua and Han Xiao},\n      year={2026},\n      eprint={2605.08384},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2605.08384},\n}",
     "contacts": null,
     "experiment_kwargs": null,
-    "output_dtypes": "bfloat16",
+    "output_dtypes": "float32",
     "extra_requirements_groups": [
-        "peft"
+        "peft>=0.11.0"
     ],
     "loader": "JinaV5OmniWrapper",
     "is_cross_encoder": false
