@@ -1,0 +1,66 @@
+{
+    "loader_kwargs": {
+        "max_length": 1024
+    },
+    "name": "CarpChoi/ettin-reranker-68m",
+    "revision": "bd7d3678166232f368dd7d0057b9a3a1363cf301",
+    "release_date": "2026-12-30",
+    "languages": [
+        "eng-Latn"
+    ],
+    "n_parameters": 68407809,
+    "n_active_parameters_override": null,
+    "n_embedding_parameters": 25788416,
+    "memory_usage_mb": 130.0,
+    "max_tokens": 4096.0,
+    "embed_dim": null,
+    "license": "apache-2.0",
+    "open_weights": true,
+    "public_training_code": null,
+    "public_training_data": null,
+    "framework": [
+        "Sentence Transformers",
+        "PyTorch",
+        "Transformers",
+        "safetensors",
+        "ONNX"
+    ],
+    "reference": "https://huggingface.co/CarpChoi/ettin-reranker-68m",
+    "similarity_fn_name": null,
+    "use_instructions": null,
+    "training_datasets": [
+        "ArXivHierarchicalClusteringS2S",
+        "MSMARCOHardNegatives",
+        "ArXivHierarchicalClusteringP2P",
+        "COIRCodeSearchNetRetrieval",
+        "CodeSearchNetCCRetrieval",
+        "RedditClusteringP2P.v2",
+        "NQHardNegatives",
+        "HotpotQAHardNegatives.v2",
+        "RedditClustering.v2",
+        "HotpotQA",
+        "MSMARCO",
+        "NanoNQRetrieval",
+        "NanoMSMARCORetrieval",
+        "NanoHotpotQARetrieval",
+        "CodeSearchNetRetrieval",
+        "NQ"
+    ],
+    "adapted_from": "jhu-clsp/ettin-encoder-68m",
+    "superseded_by": null,
+    "modalities": [
+        "text"
+    ],
+    "model_type": [
+        "cross-encoder"
+    ],
+    "citation": null,
+    "contacts": [
+        "carpcai"
+    ],
+    "experiment_kwargs": null,
+    "output_dtypes": null,
+    "extra_requirements_groups": null,
+    "loader": "CrossEncoderWrapper",
+    "is_cross_encoder": true
+}
