@@ -1,34 +1,68 @@
 {
-  "dataset_revision": "1b202ea7bcd0abd5283e628248803e1569257c80",
+  "dataset_revision": "def21cdda438562bf8515d1daa9b47ab6ea6dec6",
   "task_name": "VoiceGenderClustering",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.23",
   "scores": {
     "train": [
       {
         "v_measures": {
           "Level 0": [
-            0.216639,
-            0.223275,
-            0.218032,
-            0.223118,
-            0.223743,
-            0.219557,
-            0.218265,
-            0.220995,
-            0.212201,
-            0.217328
+            0.001616,
+            0.002244,
+            0.001599,
+            0.000973,
+            0.001864,
+            0.000303,
+            0.001182,
+            0.001153,
+            0.003304,
+            0.001257
           ]
         },
-        "v_measure": 0.219315,
-        "v_measure_std": 0.003422,
-        "main_score": 0.219315,
+        "v_measure": 0.001549,
+        "v_measure_std": 0.00077,
+        "ami_scores": {
+          "Level 0": [
+            0.001569,
+            0.002197,
+            0.001552,
+            0.000926,
+            0.001816,
+            0.000256,
+            0.001136,
+            0.001107,
+            0.003257,
+            0.001211
+          ]
+        },
+        "ami": 0.001503,
+        "ami_std": 0.00077,
+        "main_score": 0.001549,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 50.0211079120636,
-  "kg_co2_emissions": null
+  "evaluation_time": 131.72115433495492,
+  "kg_co2_emissions": null,
+  "date": 1793187059.632831,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 9.067007340490818e-06,
+      "end": 101.5015555160353,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 101.5187529490795,
+      "end": 131.69738776399754,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

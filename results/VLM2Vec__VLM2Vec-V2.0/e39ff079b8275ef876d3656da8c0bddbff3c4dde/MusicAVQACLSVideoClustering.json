@@ -1,52 +1,82 @@
 {
   "dataset_revision": "29f50ae80ad4e8c1cfdbc0148aefe6fe050833dd",
   "task_name": "MusicAVQACLSVideoClustering",
-  "mteb_version": "2.14.0",
+  "mteb_version": "2.26.28",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.317841,
-            0.326231,
-            0.326617,
-            0.296619,
-            0.330895,
-            0.333909,
-            0.315573,
-            0.337211,
-            0.335352,
-            0.321103
+            0.334921,
+            0.284727,
+            0.323026,
+            0.313621,
+            0.307291,
+            0.299198,
+            0.294653,
+            0.334296,
+            0.331583,
+            0.307649
           ]
         },
-        "v_measure": 0.324135,
-        "v_measure_std": 0.011523,
+        "v_measure": 0.313097,
+        "v_measure_std": 0.016637,
         "ami_scores": {
           "Level 0": [
-            0.314685,
-            0.32315,
-            0.323527,
-            0.29338,
-            0.327833,
-            0.330851,
-            0.312394,
-            0.334185,
-            0.332311,
-            0.31798
+            0.33187,
+            0.281406,
+            0.319944,
+            0.310459,
+            0.304099,
+            0.295938,
+            0.291397,
+            0.331239,
+            0.328495,
+            0.304491
           ]
         },
-        "ami": 0.32103,
-        "ami_std": 0.011586,
-        "main_score": 0.324135,
+        "ami": 0.309934,
+        "ami_std": 0.016725,
+        "main_score": 0.313097,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.14.0"
+        "mteb_version": "2.26.28"
       }
     ]
   },
-  "evaluation_time": 3873.5642387866974,
+  "evaluation_time": 597.992155173095,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793610623.785107,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.044974386692047e-06,
+      "end": 1.3200726070208475,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.320083788014017,
+      "end": 1.3248865799978375,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 1.3288916350575164,
+      "end": 593.7745830200147,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 593.7885377960047,
+      "end": 597.9737582450034,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

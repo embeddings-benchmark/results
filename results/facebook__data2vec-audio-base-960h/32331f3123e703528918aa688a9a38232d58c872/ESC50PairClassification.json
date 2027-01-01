@@ -1,58 +1,87 @@
 {
-  "dataset_revision": "e3e2a63ffff66b9a9735524551e3818e96af03ee",
+  "dataset_revision": "0e610f3edcc1eb8f21e3806066e8462765c7a30a",
   "task_name": "ESC50PairClassification",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
-        "similarity_accuracy": 0.605,
-        "similarity_accuracy_threshold": 0.905855,
-        "similarity_f1": 0.668716,
-        "similarity_f1_threshold": -0.104264,
-        "similarity_precision": 0.50778,
-        "similarity_recall": 0.979,
-        "similarity_ap": 0.644576,
-        "cosine_accuracy": 0.605,
-        "cosine_accuracy_threshold": 0.905855,
-        "cosine_f1": 0.668716,
-        "cosine_f1_threshold": -0.104264,
-        "cosine_precision": 0.50778,
-        "cosine_recall": 0.979,
-        "cosine_ap": 0.644576,
-        "manhattan_accuracy": 0.6005,
-        "manhattan_accuracy_threshold": 63.639839,
-        "manhattan_f1": 0.66689,
-        "manhattan_f1_threshold": 187.513275,
-        "manhattan_precision": 0.501258,
-        "manhattan_recall": 0.996,
-        "manhattan_ap": 0.64396,
-        "euclidean_accuracy": 0.594,
-        "euclidean_accuracy_threshold": 4.11826,
-        "euclidean_f1": 0.666889,
-        "euclidean_f1_threshold": 16.977085,
-        "euclidean_precision": 0.50025,
-        "euclidean_recall": 1.0,
-        "euclidean_ap": 0.641055,
-        "dot_accuracy": 0.5835,
-        "dot_accuracy_threshold": 42.913326,
-        "dot_f1": 0.668488,
-        "dot_f1_threshold": -6.689966,
-        "dot_precision": 0.507517,
-        "dot_recall": 0.979,
-        "dot_ap": 0.58276,
-        "max_accuracy": 0.605,
-        "max_f1": 0.668716,
-        "max_precision": 0.50778,
-        "max_recall": 1.0,
-        "max_ap": 0.644576,
-        "main_score": 0.644576,
+        "similarity_accuracy": 0.6015,
+        "similarity_f1": 0.671663,
+        "similarity_precision": 0.522198,
+        "similarity_recall": 0.941,
+        "similarity_ap": 0.636606,
+        "cosine_accuracy": 0.6015,
+        "cosine_f1": 0.671663,
+        "cosine_precision": 0.522198,
+        "cosine_recall": 0.941,
+        "cosine_ap": 0.636607,
+        "manhattan_accuracy": 0.6075,
+        "manhattan_f1": 0.668027,
+        "manhattan_precision": 0.506186,
+        "manhattan_recall": 0.982,
+        "manhattan_ap": 0.64318,
+        "euclidean_accuracy": 0.6005,
+        "euclidean_f1": 0.669019,
+        "euclidean_precision": 0.516903,
+        "euclidean_recall": 0.948,
+        "euclidean_ap": 0.638807,
+        "dot_accuracy": 0.5695,
+        "dot_f1": 0.671228,
+        "dot_precision": 0.524479,
+        "dot_recall": 0.932,
+        "dot_ap": 0.56467,
+        "max_accuracy": 0.6075,
+        "max_f1": 0.671663,
+        "max_precision": 0.524479,
+        "max_recall": 0.982,
+        "max_ap": 0.64318,
+        "main_score": 0.64318,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 1194.8459746837616,
-  "kg_co2_emissions": null
+  "evaluation_time": 37.063325280323625,
+  "kg_co2_emissions": null,
+  "date": 1793171719.426619,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 7.27921724319458e-06,
+      "end": 0.8838135385885835,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.8838251298293471,
+      "end": 0.8838286595419049,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.8853894444182515,
+      "end": 18.82051793206483,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 18.820567672140896,
+      "end": 36.899712161161005,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 36.899762488901615,
+      "end": 36.99714564345777,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

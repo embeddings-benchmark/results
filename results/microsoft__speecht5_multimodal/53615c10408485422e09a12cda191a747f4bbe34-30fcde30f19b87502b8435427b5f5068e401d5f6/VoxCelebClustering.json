@@ -1,34 +1,82 @@
 {
-  "dataset_revision": "554ad4367e98b7c6f4d4d9756dc6bbdf345e042e",
+  "dataset_revision": "3155df63aedc31a112c284097fdd7c0316a24ee8",
   "task_name": "VoxCelebClustering",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.003495,
-            0.005055,
-            0.004844,
-            0.004459,
-            0.004344,
-            0.004747,
-            0.006483,
-            0.002843,
-            0.003103,
-            0.003593
+            0.003661,
+            0.000958,
+            0.004067,
+            0.004137,
+            0.000564,
+            0.003125,
+            0.000203,
+            0.002997,
+            0.002327,
+            0.003195
           ]
         },
-        "v_measure": 0.004297,
-        "v_measure_std": 0.001028,
-        "main_score": 0.004297,
+        "v_measure": 0.002523,
+        "v_measure_std": 0.00138,
+        "ami_scores": {
+          "Level 0": [
+            0.003525,
+            0.000821,
+            0.003932,
+            0.004,
+            0.000426,
+            0.002989,
+            6.7e-05,
+            0.002862,
+            0.00219,
+            0.00306
+          ]
+        },
+        "ami": 0.002387,
+        "ami_std": 0.00138,
+        "main_score": 0.002523,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 61.641948223114014,
-  "kg_co2_emissions": null
+  "evaluation_time": 58.39116165599262,
+  "kg_co2_emissions": null,
+  "date": 1793136878.572229,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.039997631683946e-06,
+      "end": 1.1137647950090468,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.1137727730092593,
+      "end": 1.3837566599977436,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 1.3848576029995456,
+      "end": 35.333732829007204,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 35.373964167010854,
+      "end": 58.37732398700609,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

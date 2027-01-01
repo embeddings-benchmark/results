@@ -1,34 +1,68 @@
 {
-  "dataset_revision": "9ad231d349f9d0bddbf20a83d0d7635dccbd2501",
+  "dataset_revision": "5f905f9544d0c78b607639662c88c2ddd1216384",
   "task_name": "VehicleSoundClustering",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.002796,
-            0.003643,
-            0.003778,
-            0.002521,
-            0.004169,
-            0.005281,
-            0.002547,
-            0.005198,
-            0.003057,
-            0.002112
+            0.019682,
+            0.003855,
+            0.005623,
+            0.123458,
+            0.041924,
+            0.018003,
+            0.001816,
+            0.004655,
+            0.002866,
+            0.002184
           ]
         },
-        "v_measure": 0.00351,
-        "v_measure_std": 0.001053,
-        "main_score": 0.00351,
+        "v_measure": 0.022406,
+        "v_measure_std": 0.035742,
+        "ami_scores": {
+          "Level 0": [
+            0.019524,
+            0.003603,
+            0.005426,
+            0.123289,
+            0.041765,
+            0.017838,
+            0.001583,
+            0.004403,
+            0.002619,
+            0.001943
+          ]
+        },
+        "ami": 0.022199,
+        "ami_std": 0.035764,
+        "main_score": 0.022406,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 84.13411331176758,
-  "kg_co2_emissions": null
+  "evaluation_time": 282.13214263902046,
+  "kg_co2_emissions": null,
+  "date": 1793193312.330245,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 8.720089681446552e-06,
+      "end": 266.4455469320528,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 266.4658020780189,
+      "end": 282.1077177260304,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

@@ -1,17 +1,17 @@
 {
   "dataset_revision": "53efa094d18619a4e2bf36123192ec7a01a7d1bf",
   "task_name": "GTZANGenre",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.23",
   "scores": {
     "train": [
       {
         "scores_per_experiment": [
           {
             "accuracy": 0.525,
-            "f1": 0.516389,
-            "f1_weighted": 0.519898,
-            "precision": 0.534127,
-            "precision_weighted": 0.537562,
+            "f1": 0.516594,
+            "f1_weighted": 0.519775,
+            "precision": 0.533135,
+            "precision_weighted": 0.535734,
             "recall": 0.524556,
             "recall_weighted": 0.525,
             "ap": null,
@@ -19,23 +19,23 @@
           },
           {
             "accuracy": 0.505,
-            "f1": 0.477355,
-            "f1_weighted": 0.502017,
-            "precision": 0.489607,
-            "precision_weighted": 0.524057,
-            "recall": 0.488962,
+            "f1": 0.480288,
+            "f1_weighted": 0.499323,
+            "precision": 0.491514,
+            "precision_weighted": 0.522254,
+            "recall": 0.497296,
             "recall_weighted": 0.505,
             "ap": null,
             "ap_weighted": null
           },
           {
-            "accuracy": 0.54,
-            "f1": 0.539787,
-            "f1_weighted": 0.547527,
-            "precision": 0.559968,
-            "precision_weighted": 0.576237,
-            "recall": 0.539795,
-            "recall_weighted": 0.54,
+            "accuracy": 0.545,
+            "f1": 0.545572,
+            "f1_weighted": 0.552075,
+            "precision": 0.566725,
+            "precision_weighted": 0.58121,
+            "recall": 0.545678,
+            "recall_weighted": 0.545,
             "ap": null,
             "ap_weighted": null
           },
@@ -62,23 +62,90 @@
             "ap_weighted": null
           }
         ],
-        "accuracy": 0.525,
-        "f1": 0.511858,
-        "f1_weighted": 0.5225,
-        "precision": 0.523312,
-        "precision_weighted": 0.54306,
-        "recall": 0.523126,
-        "recall_weighted": 0.525,
+        "accuracy": 0.526,
+        "f1": 0.513642,
+        "f1_weighted": 0.522847,
+        "precision": 0.524847,
+        "precision_weighted": 0.543329,
+        "recall": 0.525969,
+        "recall_weighted": 0.526,
         "ap": NaN,
         "ap_weighted": NaN,
-        "main_score": 0.525,
+        "main_score": 0.526,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 123.00232672691345,
-  "kg_co2_emissions": null
+  "evaluation_time": 200.0416689709964,
+  "kg_co2_emissions": null,
+  "date": 1793122202.95419,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.49500691704452e-06,
+      "end": 0.7479651960020419,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.7479879070015159,
+      "end": 0.7479897940065712,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 0.7496254880097695,
+      "end": 197.31908485600434,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 197.4357624490076,
+      "end": 197.8649689610029,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 197.97671086800983,
+      "end": 198.40940727000998,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 198.51939525800117,
+      "end": 198.96021116401243,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 199.07074834599916,
+      "end": 199.49020119600755,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 199.59847260000242,
+      "end": 200.02739481000754,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 197.3191025039996,
+      "end": 200.0274189280026,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

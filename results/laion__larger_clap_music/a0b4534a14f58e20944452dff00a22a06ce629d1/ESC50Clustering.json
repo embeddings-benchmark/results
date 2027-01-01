@@ -1,34 +1,82 @@
 {
-  "dataset_revision": "e3e2a63ffff66b9a9735524551e3818e96af03ee",
+  "dataset_revision": "31ea534771aaf92c116698355e5cdc2ffda4bb6d",
   "task_name": "ESC50Clustering",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "train": [
       {
         "v_measures": {
           "Level 0": [
-            0.324563,
-            0.339187,
-            0.321053,
-            0.340302,
-            0.330155,
-            0.337361,
-            0.323191,
-            0.32397,
-            0.32817,
-            0.333039
+            0.336005,
+            0.331546,
+            0.323647,
+            0.333757,
+            0.332835,
+            0.328754,
+            0.33324,
+            0.332918,
+            0.332351,
+            0.333544
           ]
         },
-        "v_measure": 0.330099,
-        "v_measure_std": 0.006705,
-        "main_score": 0.330099,
+        "v_measure": 0.33186,
+        "v_measure_std": 0.003241,
+        "ami_scores": {
+          "Level 0": [
+            0.321489,
+            0.316638,
+            0.308788,
+            0.318862,
+            0.318122,
+            0.313909,
+            0.318664,
+            0.318233,
+            0.317898,
+            0.318798
+          ]
+        },
+        "ami": 0.31714,
+        "ami_std": 0.003319,
+        "main_score": 0.33186,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 1547.0160856246948,
-  "kg_co2_emissions": null
+  "evaluation_time": 79.18038656190038,
+  "kg_co2_emissions": null,
+  "date": 1793123242.151867,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.252659320831299e-06,
+      "end": 0.29267292749136686,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.2926828246563673,
+      "end": 0.2926843389868736,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 0.29359628912061453,
+      "end": 76.35701811686158,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 76.37430526595563,
+      "end": 79.1663075145334,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

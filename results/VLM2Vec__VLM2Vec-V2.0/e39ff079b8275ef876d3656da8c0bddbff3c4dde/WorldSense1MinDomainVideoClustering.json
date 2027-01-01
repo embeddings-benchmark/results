@@ -1,52 +1,82 @@
 {
   "dataset_revision": "10c7ce0eb32d620f1f685bfedde2724066068a1c",
   "task_name": "WorldSense1MinDomainVideoClustering",
-  "mteb_version": "2.14.0",
+  "mteb_version": "2.26.28",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.424474,
-            0.455773,
-            0.419465,
-            0.40528,
-            0.43304,
-            0.420647,
-            0.413211,
-            0.408135,
-            0.438094,
-            0.413151
+            0.422615,
+            0.442503,
+            0.415516,
+            0.421259,
+            0.407409,
+            0.395981,
+            0.419783,
+            0.452649,
+            0.432163,
+            0.44467
           ]
         },
-        "v_measure": 0.423127,
-        "v_measure_std": 0.014665,
+        "v_measure": 0.425455,
+        "v_measure_std": 0.016719,
         "ami_scores": {
           "Level 0": [
-            0.424022,
-            0.455357,
-            0.419018,
-            0.404825,
-            0.432585,
-            0.420195,
-            0.412754,
-            0.407683,
-            0.437666,
-            0.412697
+            0.422174,
+            0.442078,
+            0.415065,
+            0.420821,
+            0.406954,
+            0.395519,
+            0.419333,
+            0.452225,
+            0.431732,
+            0.444236
           ]
         },
-        "ami": 0.42268,
-        "ami_std": 0.014676,
-        "main_score": 0.423127,
+        "ami": 0.425014,
+        "ami_std": 0.016731,
+        "main_score": 0.425455,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
         ],
-        "mteb_version": "2.14.0"
+        "mteb_version": "2.26.28"
       }
     ]
   },
-  "evaluation_time": 1051.8421249389648,
+  "evaluation_time": 211.3366360659711,
   "kg_co2_emissions": null,
-  "date": null
+  "date": 1793612545.964736,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.71901148557663e-06,
+      "end": 1.0627647109795362,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.0627748619299382,
+      "end": 1.0798304619966075,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 1.0825394089333713,
+      "end": 207.96625862200744,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 207.9779721009545,
+      "end": 211.32210657501128,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

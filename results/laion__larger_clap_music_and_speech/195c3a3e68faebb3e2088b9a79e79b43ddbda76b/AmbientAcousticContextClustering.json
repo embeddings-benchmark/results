@@ -1,34 +1,82 @@
 {
-  "dataset_revision": "360c858462b79492c6b09d5855ec4d59c87497c6",
+  "dataset_revision": "8f4de158d4162de768ebb4dc0594429d785077da",
   "task_name": "AmbientAcousticContextClustering",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.440083,
-            0.428618,
-            0.447906,
-            0.428126,
-            0.427733,
-            0.432877,
-            0.427689,
-            0.433877,
-            0.443477,
-            0.440523
+            0.451212,
+            0.428538,
+            0.427158,
+            0.433151,
+            0.430486,
+            0.436889,
+            0.433682,
+            0.434723,
+            0.418379,
+            0.42278
           ]
         },
-        "v_measure": 0.435091,
-        "v_measure_std": 0.007033,
-        "main_score": 0.435091,
+        "v_measure": 0.4317,
+        "v_measure_std": 0.008438,
+        "ami_scores": {
+          "Level 0": [
+            0.448561,
+            0.425767,
+            0.424366,
+            0.430409,
+            0.427703,
+            0.434161,
+            0.430916,
+            0.432004,
+            0.415559,
+            0.419973
+          ]
+        },
+        "ami": 0.428942,
+        "ami_std": 0.008483,
+        "main_score": 0.4317,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 257.16831398010254,
-  "kg_co2_emissions": null
+  "evaluation_time": 35.783176691271365,
+  "kg_co2_emissions": null,
+  "date": 1793122767.036921,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.359761416912079e-06,
+      "end": 0.4522094363346696,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.45221937261521816,
+      "end": 0.4522207174450159,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 0.4556203158572316,
+      "end": 33.33222087100148,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 33.34100810624659,
+      "end": 35.77055280189961,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

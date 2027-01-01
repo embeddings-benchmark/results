@@ -1,34 +1,68 @@
 {
-  "dataset_revision": "5efdda59d0d185bfe17ada9b54d233349d0e0168",
+  "dataset_revision": "53efa094d18619a4e2bf36123192ec7a01a7d1bf",
   "task_name": "GTZANGenreClustering",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.23",
   "scores": {
     "train": [
       {
         "v_measures": {
           "Level 0": [
-            0.626256,
-            0.628894,
-            0.607102,
-            0.607842,
-            0.623329,
-            0.58753,
-            0.612815,
-            0.60441,
-            0.62216,
-            0.613918
+            0.603988,
+            0.555155,
+            0.589251,
+            0.569921,
+            0.578443,
+            0.606496,
+            0.547431,
+            0.568172,
+            0.577446,
+            0.579459
           ]
         },
-        "v_measure": 0.613426,
-        "v_measure_std": 0.01184,
-        "main_score": 0.613426,
+        "v_measure": 0.577576,
+        "v_measure_std": 0.017981,
+        "ami_scores": {
+          "Level 0": [
+            0.603557,
+            0.554667,
+            0.58879,
+            0.569456,
+            0.577983,
+            0.606067,
+            0.546933,
+            0.567694,
+            0.576987,
+            0.578993
+          ]
+        },
+        "ami": 0.577113,
+        "ami_std": 0.018001,
+        "main_score": 0.577576,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 338.77515602111816,
-  "kg_co2_emissions": null
+  "evaluation_time": 25.935303687117994,
+  "kg_co2_emissions": null,
+  "date": 1793150565.372239,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 7.1125105023384094e-06,
+      "end": 24.32479779049754,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 24.332610150799155,
+      "end": 25.918943027034402,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

@@ -1,58 +1,87 @@
 {
-  "dataset_revision": "e3e2a63ffff66b9a9735524551e3818e96af03ee",
+  "dataset_revision": "0e610f3edcc1eb8f21e3806066e8462765c7a30a",
   "task_name": "ESC50PairClassification",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
-        "similarity_accuracy": 0.9485,
-        "similarity_accuracy_threshold": 0.381283,
-        "similarity_f1": 0.947795,
-        "similarity_f1_threshold": 0.381283,
-        "similarity_precision": 0.960946,
-        "similarity_recall": 0.935,
-        "similarity_ap": 0.987929,
-        "cosine_accuracy": 0.9485,
-        "cosine_accuracy_threshold": 0.381283,
-        "cosine_f1": 0.947795,
-        "cosine_f1_threshold": 0.381283,
-        "cosine_precision": 0.960946,
-        "cosine_recall": 0.935,
-        "cosine_ap": 0.987929,
-        "manhattan_accuracy": 0.95,
-        "manhattan_accuracy_threshold": 20.285669,
-        "manhattan_f1": 0.949648,
-        "manhattan_f1_threshold": 20.285669,
-        "manhattan_precision": 0.956389,
-        "manhattan_recall": 0.943,
-        "manhattan_ap": 0.987821,
-        "euclidean_accuracy": 0.9485,
-        "euclidean_accuracy_threshold": 1.112401,
-        "euclidean_f1": 0.947795,
-        "euclidean_f1_threshold": 1.112401,
-        "euclidean_precision": 0.960946,
-        "euclidean_recall": 0.935,
-        "euclidean_ap": 0.987929,
-        "dot_accuracy": 0.9485,
-        "dot_accuracy_threshold": 0.381283,
-        "dot_f1": 0.947795,
-        "dot_f1_threshold": 0.381283,
-        "dot_precision": 0.960946,
-        "dot_recall": 0.935,
-        "dot_ap": 0.987929,
-        "max_accuracy": 0.95,
-        "max_f1": 0.949648,
-        "max_precision": 0.960946,
-        "max_recall": 0.943,
-        "max_ap": 0.987929,
-        "main_score": 0.987929,
+        "similarity_accuracy": 0.9355,
+        "similarity_f1": 0.934217,
+        "similarity_precision": 0.953174,
+        "similarity_recall": 0.916,
+        "similarity_ap": 0.983466,
+        "cosine_accuracy": 0.9355,
+        "cosine_f1": 0.934217,
+        "cosine_precision": 0.953174,
+        "cosine_recall": 0.916,
+        "cosine_ap": 0.983466,
+        "manhattan_accuracy": 0.9335,
+        "manhattan_f1": 0.930765,
+        "manhattan_precision": 0.970684,
+        "manhattan_recall": 0.894,
+        "manhattan_ap": 0.983397,
+        "euclidean_accuracy": 0.9355,
+        "euclidean_f1": 0.934217,
+        "euclidean_precision": 0.953174,
+        "euclidean_recall": 0.916,
+        "euclidean_ap": 0.983466,
+        "dot_accuracy": 0.9355,
+        "dot_f1": 0.934217,
+        "dot_precision": 0.953174,
+        "dot_recall": 0.916,
+        "dot_ap": 0.983466,
+        "max_accuracy": 0.9355,
+        "max_f1": 0.934217,
+        "max_precision": 0.970684,
+        "max_recall": 0.916,
+        "max_ap": 0.983466,
+        "main_score": 0.983466,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 707.9154675006866,
-  "kg_co2_emissions": null
+  "evaluation_time": 117.58820442669094,
+  "kg_co2_emissions": null,
+  "date": 1793185953.067669,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.209818482398987e-06,
+      "end": 0.8178844563663006,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.8178924052044749,
+      "end": 0.8178950194269419,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.8202614663168788,
+      "end": 59.82112861704081,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 59.821161958388984,
+      "end": 117.53132776822895,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 117.53137732483447,
+      "end": 117.54421116504818,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

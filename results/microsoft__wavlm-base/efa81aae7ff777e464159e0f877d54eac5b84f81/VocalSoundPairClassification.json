@@ -1,58 +1,87 @@
 {
-  "dataset_revision": "beb7fe456e01f1a9959daae8dd507fa7790f4b62",
+  "dataset_revision": "f166121e5e0a71f308f63ec0d610ea0e753de996",
   "task_name": "VocalSoundPairClassification",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
-        "similarity_accuracy": 0.540278,
-        "similarity_accuracy_threshold": 0.764256,
-        "similarity_f1": 0.668539,
-        "similarity_f1_threshold": 0.452455,
-        "similarity_precision": 0.504237,
-        "similarity_recall": 0.991667,
-        "similarity_ap": 0.524447,
-        "cosine_accuracy": 0.540278,
-        "cosine_accuracy_threshold": 0.764256,
-        "cosine_f1": 0.668539,
-        "cosine_f1_threshold": 0.452455,
-        "cosine_precision": 0.504237,
-        "cosine_recall": 0.991667,
-        "cosine_ap": 0.524447,
-        "manhattan_accuracy": 0.55,
-        "manhattan_accuracy_threshold": 108.090538,
-        "manhattan_f1": 0.669152,
-        "manhattan_f1_threshold": 184.972809,
-        "manhattan_precision": 0.503506,
-        "manhattan_recall": 0.997222,
-        "manhattan_ap": 0.525373,
-        "euclidean_accuracy": 0.55,
-        "euclidean_accuracy_threshold": 5.479572,
-        "euclidean_f1": 0.670401,
-        "euclidean_f1_threshold": 8.90255,
-        "euclidean_precision": 0.504923,
+        "similarity_accuracy": 0.611111,
+        "similarity_f1": 0.673597,
+        "similarity_precision": 0.538206,
+        "similarity_recall": 0.9,
+        "similarity_ap": 0.619228,
+        "cosine_accuracy": 0.611111,
+        "cosine_f1": 0.673597,
+        "cosine_precision": 0.538206,
+        "cosine_recall": 0.9,
+        "cosine_ap": 0.619228,
+        "manhattan_accuracy": 0.581944,
+        "manhattan_f1": 0.669145,
+        "manhattan_precision": 0.502793,
+        "manhattan_recall": 1.0,
+        "manhattan_ap": 0.619944,
+        "euclidean_accuracy": 0.595833,
+        "euclidean_f1": 0.669152,
+        "euclidean_precision": 0.503506,
         "euclidean_recall": 0.997222,
-        "euclidean_ap": 0.528265,
-        "dot_accuracy": 0.525,
-        "dot_accuracy_threshold": 34.99052,
-        "dot_f1": 0.666667,
-        "dot_f1_threshold": 20.17794,
-        "dot_precision": 0.500697,
-        "dot_recall": 0.997222,
-        "dot_ap": 0.518425,
-        "max_accuracy": 0.55,
-        "max_f1": 0.670401,
-        "max_precision": 0.504923,
-        "max_recall": 0.997222,
-        "max_ap": 0.528265,
-        "main_score": 0.528265,
+        "euclidean_ap": 0.625152,
+        "dot_accuracy": 0.579167,
+        "dot_f1": 0.670412,
+        "dot_precision": 0.50565,
+        "dot_recall": 0.994444,
+        "dot_ap": 0.564959,
+        "max_accuracy": 0.611111,
+        "max_f1": 0.673597,
+        "max_precision": 0.538206,
+        "max_recall": 1.0,
+        "max_ap": 0.625152,
+        "main_score": 0.625152,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 212.51388096809387,
-  "kg_co2_emissions": null
+  "evaluation_time": 23.059498105198145,
+  "kg_co2_emissions": null,
+  "date": 1793167198.548473,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.695037543773651e-06,
+      "end": 0.5783358700573444,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.5783467935398221,
+      "end": 0.5783495297655463,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.5813742829486728,
+      "end": 11.76086328085512,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 11.760906185023487,
+      "end": 22.944957492873073,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 22.944996640086174,
+      "end": 23.01779814902693,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

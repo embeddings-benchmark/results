@@ -1,58 +1,87 @@
 {
-  "dataset_revision": "beb7fe456e01f1a9959daae8dd507fa7790f4b62",
+  "dataset_revision": "f166121e5e0a71f308f63ec0d610ea0e753de996",
   "task_name": "VocalSoundPairClassification",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
-        "similarity_accuracy": 0.651389,
-        "similarity_accuracy_threshold": 0.52562,
-        "similarity_f1": 0.677237,
-        "similarity_f1_threshold": 0.433047,
-        "similarity_precision": 0.571702,
-        "similarity_recall": 0.830556,
-        "similarity_ap": 0.712232,
-        "cosine_accuracy": 0.651389,
-        "cosine_accuracy_threshold": 0.52562,
-        "cosine_f1": 0.677237,
-        "cosine_f1_threshold": 0.433047,
-        "cosine_precision": 0.571702,
-        "cosine_recall": 0.830556,
-        "cosine_ap": 0.712232,
-        "manhattan_accuracy": 0.656944,
-        "manhattan_accuracy_threshold": 743.585083,
-        "manhattan_f1": 0.678879,
-        "manhattan_f1_threshold": 833.800903,
-        "manhattan_precision": 0.554577,
-        "manhattan_recall": 0.875,
-        "manhattan_ap": 0.711694,
-        "euclidean_accuracy": 0.655556,
-        "euclidean_accuracy_threshold": 33.275894,
-        "euclidean_f1": 0.676892,
-        "euclidean_f1_threshold": 39.007011,
-        "euclidean_precision": 0.535599,
-        "euclidean_recall": 0.919444,
-        "euclidean_ap": 0.714503,
-        "dot_accuracy": 0.65,
-        "dot_accuracy_threshold": 656.108887,
-        "dot_f1": 0.673516,
-        "dot_f1_threshold": 532.428284,
-        "dot_precision": 0.571705,
+        "similarity_accuracy": 0.725,
+        "similarity_f1": 0.742561,
+        "similarity_precision": 0.694915,
+        "similarity_recall": 0.797222,
+        "similarity_ap": 0.788746,
+        "cosine_accuracy": 0.725,
+        "cosine_f1": 0.742561,
+        "cosine_precision": 0.694915,
+        "cosine_recall": 0.797222,
+        "cosine_ap": 0.788746,
+        "manhattan_accuracy": 0.733333,
+        "manhattan_f1": 0.744063,
+        "manhattan_precision": 0.708543,
+        "manhattan_recall": 0.783333,
+        "manhattan_ap": 0.792154,
+        "euclidean_accuracy": 0.726389,
+        "euclidean_f1": 0.744898,
+        "euclidean_precision": 0.688679,
+        "euclidean_recall": 0.811111,
+        "euclidean_ap": 0.790707,
+        "dot_accuracy": 0.718056,
+        "dot_f1": 0.73201,
+        "dot_precision": 0.661435,
         "dot_recall": 0.819444,
-        "dot_ap": 0.707569,
-        "max_accuracy": 0.656944,
-        "max_f1": 0.678879,
-        "max_precision": 0.571705,
-        "max_recall": 0.919444,
-        "max_ap": 0.714503,
-        "main_score": 0.714503,
+        "dot_ap": 0.784628,
+        "max_accuracy": 0.733333,
+        "max_f1": 0.744898,
+        "max_precision": 0.708543,
+        "max_recall": 0.819444,
+        "max_ap": 0.792154,
+        "main_score": 0.792154,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 419.08042454719543,
-  "kg_co2_emissions": null
+  "evaluation_time": 248.15093768481165,
+  "kg_co2_emissions": null,
+  "date": 1793206986.180486,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.375593900680542e-06,
+      "end": 0.9310111124068499,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.9310221280902624,
+      "end": 0.9310251325368881,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.9346023108810186,
+      "end": 124.36808784585446,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 124.36812748853117,
+      "end": 248.02567454613745,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 248.02571418508887,
+      "end": 248.1169998627156,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

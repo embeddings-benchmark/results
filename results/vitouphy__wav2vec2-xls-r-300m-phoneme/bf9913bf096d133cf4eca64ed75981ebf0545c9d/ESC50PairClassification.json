@@ -1,58 +1,87 @@
 {
-  "dataset_revision": "e3e2a63ffff66b9a9735524551e3818e96af03ee",
+  "dataset_revision": "0e610f3edcc1eb8f21e3806066e8462765c7a30a",
   "task_name": "ESC50PairClassification",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
-        "similarity_accuracy": 0.7105,
-        "similarity_accuracy_threshold": 0.973459,
-        "similarity_f1": 0.714353,
-        "similarity_f1_threshold": 0.960675,
-        "similarity_precision": 0.670764,
-        "similarity_recall": 0.764,
-        "similarity_ap": 0.776541,
-        "cosine_accuracy": 0.7105,
-        "cosine_accuracy_threshold": 0.973459,
-        "cosine_f1": 0.714353,
-        "cosine_f1_threshold": 0.960675,
-        "cosine_precision": 0.670764,
-        "cosine_recall": 0.764,
-        "cosine_ap": 0.776541,
-        "manhattan_accuracy": 0.7115,
-        "manhattan_accuracy_threshold": 46.247643,
-        "manhattan_f1": 0.717102,
-        "manhattan_f1_threshold": 54.743698,
-        "manhattan_precision": 0.662151,
-        "manhattan_recall": 0.782,
-        "manhattan_ap": 0.782143,
-        "euclidean_accuracy": 0.7125,
-        "euclidean_accuracy_threshold": 1.920319,
-        "euclidean_f1": 0.717949,
-        "euclidean_f1_threshold": 2.334589,
-        "euclidean_precision": 0.652494,
-        "euclidean_recall": 0.798,
-        "euclidean_ap": 0.780555,
-        "dot_accuracy": 0.591,
-        "dot_accuracy_threshold": 60.728142,
-        "dot_f1": 0.666889,
-        "dot_f1_threshold": 37.80262,
-        "dot_precision": 0.50025,
-        "dot_recall": 1.0,
-        "dot_ap": 0.619234,
-        "max_accuracy": 0.7125,
-        "max_f1": 0.717949,
-        "max_precision": 0.670764,
-        "max_recall": 1.0,
-        "max_ap": 0.782143,
-        "main_score": 0.782143,
+        "similarity_accuracy": 0.697,
+        "similarity_f1": 0.71176,
+        "similarity_precision": 0.637876,
+        "similarity_recall": 0.805,
+        "similarity_ap": 0.7686,
+        "cosine_accuracy": 0.697,
+        "cosine_f1": 0.71176,
+        "cosine_precision": 0.637876,
+        "cosine_recall": 0.805,
+        "cosine_ap": 0.768603,
+        "manhattan_accuracy": 0.7045,
+        "manhattan_f1": 0.713708,
+        "manhattan_precision": 0.648163,
+        "manhattan_recall": 0.794,
+        "manhattan_ap": 0.771586,
+        "euclidean_accuracy": 0.7025,
+        "euclidean_f1": 0.712575,
+        "euclidean_precision": 0.622571,
+        "euclidean_recall": 0.833,
+        "euclidean_ap": 0.769078,
+        "dot_accuracy": 0.577,
+        "dot_f1": 0.666222,
+        "dot_precision": 0.49975,
+        "dot_recall": 0.999,
+        "dot_ap": 0.602364,
+        "max_accuracy": 0.7045,
+        "max_f1": 0.713708,
+        "max_precision": 0.648163,
+        "max_recall": 0.999,
+        "max_ap": 0.771586,
+        "main_score": 0.771586,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 607.1964886188507,
-  "kg_co2_emissions": null
+  "evaluation_time": 62.46981882955879,
+  "kg_co2_emissions": null,
+  "date": 1793130374.486819,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.363486707210541e-06,
+      "end": 0.8765229796990752,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.8765318309888244,
+      "end": 0.8765355218201876,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.881535560823977,
+      "end": 32.05931349378079,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 32.05936771444976,
+      "end": 62.40176353510469,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 62.40180735196918,
+      "end": 62.424302987754345,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

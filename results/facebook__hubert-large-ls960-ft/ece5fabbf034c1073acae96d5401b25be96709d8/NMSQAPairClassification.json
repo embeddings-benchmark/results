@@ -1,58 +1,87 @@
 {
-  "dataset_revision": "39b80eb7f5135c0571db23049a2ba4837b41b0cf",
+  "dataset_revision": "d33eea302d8a64c0a2ee094cf39d77c0814fe87a",
   "task_name": "NMSQAPairClassification",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
-        "similarity_accuracy": 0.526316,
-        "similarity_accuracy_threshold": 0.966668,
-        "similarity_f1": 0.666667,
-        "similarity_f1_threshold": 0.810396,
-        "similarity_precision": 0.5,
-        "similarity_recall": 1.0,
-        "similarity_ap": 0.499955,
-        "cosine_accuracy": 0.526316,
-        "cosine_accuracy_threshold": 0.966668,
-        "cosine_f1": 0.666667,
-        "cosine_f1_threshold": 0.810396,
-        "cosine_precision": 0.5,
-        "cosine_recall": 1.0,
-        "cosine_ap": 0.499955,
-        "manhattan_accuracy": 0.526316,
-        "manhattan_accuracy_threshold": 89.598824,
-        "manhattan_f1": 0.658824,
-        "manhattan_f1_threshold": 174.232697,
-        "manhattan_precision": 0.494118,
+        "similarity_accuracy": 0.561404,
+        "similarity_f1": 0.669323,
+        "similarity_precision": 0.506024,
+        "similarity_recall": 0.988235,
+        "similarity_ap": 0.537049,
+        "cosine_accuracy": 0.561404,
+        "cosine_f1": 0.669323,
+        "cosine_precision": 0.506024,
+        "cosine_recall": 0.988235,
+        "cosine_ap": 0.537049,
+        "manhattan_accuracy": 0.567251,
+        "manhattan_f1": 0.669323,
+        "manhattan_precision": 0.506024,
         "manhattan_recall": 0.988235,
-        "manhattan_ap": 0.486926,
-        "euclidean_accuracy": 0.526316,
-        "euclidean_accuracy_threshold": 3.469027,
-        "euclidean_f1": 0.661224,
-        "euclidean_f1_threshold": 6.135927,
-        "euclidean_precision": 0.50625,
-        "euclidean_recall": 0.952941,
-        "euclidean_ap": 0.488288,
-        "dot_accuracy": 0.532164,
-        "dot_accuracy_threshold": 99.773369,
-        "dot_f1": 0.658824,
-        "dot_f1_threshold": 55.933174,
-        "dot_precision": 0.494118,
+        "manhattan_ap": 0.543252,
+        "euclidean_accuracy": 0.561404,
+        "euclidean_f1": 0.666667,
+        "euclidean_precision": 0.502994,
+        "euclidean_recall": 0.988235,
+        "euclidean_ap": 0.540517,
+        "dot_accuracy": 0.51462,
+        "dot_f1": 0.661417,
+        "dot_precision": 0.497041,
         "dot_recall": 0.988235,
-        "dot_ap": 0.497401,
-        "max_accuracy": 0.532164,
-        "max_f1": 0.666667,
-        "max_precision": 0.50625,
-        "max_recall": 1.0,
-        "max_ap": 0.499955,
-        "main_score": 0.499955,
+        "dot_ap": 0.472154,
+        "max_accuracy": 0.567251,
+        "max_f1": 0.669323,
+        "max_precision": 0.506024,
+        "max_recall": 0.988235,
+        "max_ap": 0.543252,
+        "main_score": 0.543252,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 52.970600605010986,
-  "kg_co2_emissions": null
+  "evaluation_time": 12.032811976969242,
+  "kg_co2_emissions": null,
+  "date": 1793095086.775075,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.56441193819046e-06,
+      "end": 0.7493046261370182,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.7493134923279285,
+      "end": 0.7493148138746619,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.7522699581459165,
+      "end": 4.868562765419483,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 4.868617129512131,
+      "end": 12.00808596238494,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 12.008141743019223,
+      "end": 12.011636927723885,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

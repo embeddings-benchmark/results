@@ -1,58 +1,87 @@
 {
-  "dataset_revision": "beb7fe456e01f1a9959daae8dd507fa7790f4b62",
+  "dataset_revision": "f166121e5e0a71f308f63ec0d610ea0e753de996",
   "task_name": "VocalSoundPairClassification",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
-        "similarity_accuracy": 0.520833,
-        "similarity_accuracy_threshold": 0.798725,
-        "similarity_f1": 0.669785,
-        "similarity_f1_threshold": 0.529821,
-        "similarity_precision": 0.504937,
-        "similarity_recall": 0.994444,
-        "similarity_ap": 0.528349,
-        "cosine_accuracy": 0.520833,
-        "cosine_accuracy_threshold": 0.798725,
-        "cosine_f1": 0.669785,
-        "cosine_f1_threshold": 0.529821,
-        "cosine_precision": 0.504937,
-        "cosine_recall": 0.994444,
-        "cosine_ap": 0.528349,
-        "manhattan_accuracy": 0.526389,
-        "manhattan_accuracy_threshold": 106.195976,
-        "manhattan_f1": 0.667285,
-        "manhattan_f1_threshold": 146.313599,
-        "manhattan_precision": 0.500695,
-        "manhattan_recall": 1.0,
-        "manhattan_ap": 0.537572,
-        "euclidean_accuracy": 0.519444,
-        "euclidean_accuracy_threshold": 3.732947,
-        "euclidean_f1": 0.670391,
-        "euclidean_f1_threshold": 7.949515,
-        "euclidean_precision": 0.504202,
-        "euclidean_recall": 1.0,
-        "euclidean_ap": 0.533135,
-        "dot_accuracy": 0.526389,
-        "dot_accuracy_threshold": 43.793037,
-        "dot_f1": 0.667285,
-        "dot_f1_threshold": 19.498985,
-        "dot_precision": 0.500695,
-        "dot_recall": 1.0,
-        "dot_ap": 0.507422,
-        "max_accuracy": 0.526389,
-        "max_f1": 0.670391,
-        "max_precision": 0.504937,
-        "max_recall": 1.0,
-        "max_ap": 0.537572,
-        "main_score": 0.537572,
+        "similarity_accuracy": 0.604167,
+        "similarity_f1": 0.675026,
+        "similarity_precision": 0.541039,
+        "similarity_recall": 0.897222,
+        "similarity_ap": 0.606519,
+        "cosine_accuracy": 0.604167,
+        "cosine_f1": 0.675026,
+        "cosine_precision": 0.541039,
+        "cosine_recall": 0.897222,
+        "cosine_ap": 0.606519,
+        "manhattan_accuracy": 0.591667,
+        "manhattan_f1": 0.669802,
+        "manhattan_precision": 0.506401,
+        "manhattan_recall": 0.988889,
+        "manhattan_ap": 0.609381,
+        "euclidean_accuracy": 0.584722,
+        "euclidean_f1": 0.671845,
+        "euclidean_precision": 0.516418,
+        "euclidean_recall": 0.961111,
+        "euclidean_ap": 0.607959,
+        "dot_accuracy": 0.556944,
+        "dot_f1": 0.67052,
+        "dot_precision": 0.513274,
+        "dot_recall": 0.966667,
+        "dot_ap": 0.561456,
+        "max_accuracy": 0.604167,
+        "max_f1": 0.675026,
+        "max_precision": 0.541039,
+        "max_recall": 0.988889,
+        "max_ap": 0.609381,
+        "main_score": 0.609381,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 273.18028235435486,
-  "kg_co2_emissions": null
+  "evaluation_time": 14.254508689045906,
+  "kg_co2_emissions": null,
+  "date": 1793189210.824986,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.948116838932037e-06,
+      "end": 0.7185569349676371,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.7185678649693727,
+      "end": 0.7185704438015819,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.7215248961001635,
+      "end": 7.749675551429391,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 7.7497092466801405,
+      "end": 14.213404955342412,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 14.213440825231373,
+      "end": 14.22219866886735,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

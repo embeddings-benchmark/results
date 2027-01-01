@@ -1,34 +1,68 @@
 {
-  "dataset_revision": "5efdda59d0d185bfe17ada9b54d233349d0e0168",
+  "dataset_revision": "53efa094d18619a4e2bf36123192ec7a01a7d1bf",
   "task_name": "GTZANGenreClustering",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.23",
   "scores": {
     "train": [
       {
         "v_measures": {
           "Level 0": [
-            0.641328,
-            0.608332,
-            0.586694,
-            0.591163,
-            0.598361,
-            0.630611,
-            0.632605,
-            0.607026,
-            0.624734,
-            0.653768
+            0.601738,
+            0.625338,
+            0.586682,
+            0.587423,
+            0.638524,
+            0.597818,
+            0.630652,
+            0.625427,
+            0.622142,
+            0.611978
           ]
         },
-        "v_measure": 0.617462,
-        "v_measure_std": 0.021303,
-        "main_score": 0.617462,
+        "v_measure": 0.612772,
+        "v_measure_std": 0.017487,
+        "ami_scores": {
+          "Level 0": [
+            0.601292,
+            0.624928,
+            0.586222,
+            0.586971,
+            0.638132,
+            0.59737,
+            0.630249,
+            0.625021,
+            0.621726,
+            0.611555
+          ]
+        },
+        "ami": 0.612347,
+        "ami_std": 0.017509,
+        "main_score": 0.612772,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 422.0730652809143,
-  "kg_co2_emissions": null
+  "evaluation_time": 133.71340974897612,
+  "kg_co2_emissions": null,
+  "date": 1793189186.742708,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 9.834999218583107e-06,
+      "end": 117.81234364199918,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 117.83325565699488,
+      "end": 133.68901333305985,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

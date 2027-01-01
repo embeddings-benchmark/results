@@ -1,34 +1,68 @@
 {
   "dataset_revision": "f7558b7e2e984ab1680f405174798512cb8d4854",
   "task_name": "VoxPopuliAccentClustering",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.106345,
-            0.11107,
-            0.106865,
-            0.107828,
-            0.100609,
-            0.106632,
-            0.109406,
-            0.102739,
-            0.110761,
-            0.109653
+            0.120681,
+            0.126771,
+            0.124668,
+            0.113936,
+            0.102692,
+            0.115294,
+            0.119586,
+            0.116891,
+            0.114138,
+            0.104808
           ]
         },
-        "v_measure": 0.107191,
-        "v_measure_std": 0.003216,
-        "main_score": 0.107191,
+        "v_measure": 0.115947,
+        "v_measure_std": 0.00733,
+        "ami_scores": {
+          "Level 0": [
+            0.118617,
+            0.124717,
+            0.122631,
+            0.111877,
+            0.100601,
+            0.113243,
+            0.117524,
+            0.114818,
+            0.112061,
+            0.102723
+          ]
+        },
+        "ami": 0.113881,
+        "ami_std": 0.007343,
+        "main_score": 0.115947,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 65.17628264427185,
-  "kg_co2_emissions": null
+  "evaluation_time": 19.59692668542266,
+  "kg_co2_emissions": null,
+  "date": 1793150434.942707,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 6.579793989658356e-06,
+      "end": 17.72665252070874,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 17.76479046884924,
+      "end": 19.574814904481173,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

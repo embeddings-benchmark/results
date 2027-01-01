@@ -1,34 +1,68 @@
 {
-  "dataset_revision": "360c858462b79492c6b09d5855ec4d59c87497c6",
+  "dataset_revision": "8f4de158d4162de768ebb4dc0594429d785077da",
   "task_name": "AmbientAcousticContextClustering",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.378767,
-            0.371836,
-            0.384524,
-            0.347107,
-            0.373374,
-            0.385641,
-            0.370163,
-            0.378585,
-            0.379465,
-            0.368586
+            0.361442,
+            0.352027,
+            0.380342,
+            0.35867,
+            0.371298,
+            0.359373,
+            0.358375,
+            0.370695,
+            0.374635,
+            0.362681
           ]
         },
-        "v_measure": 0.373805,
-        "v_measure_std": 0.010449,
-        "main_score": 0.373805,
+        "v_measure": 0.364954,
+        "v_measure_std": 0.00838,
+        "ami_scores": {
+          "Level 0": [
+            0.358267,
+            0.348789,
+            0.377278,
+            0.355458,
+            0.368154,
+            0.356186,
+            0.355202,
+            0.367576,
+            0.371416,
+            0.359498
+          ]
+        },
+        "ami": 0.361782,
+        "ami_std": 0.008415,
+        "main_score": 0.364954,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 67.49450898170471,
-  "kg_co2_emissions": null
+  "evaluation_time": 8.909863255918026,
+  "kg_co2_emissions": null,
+  "date": 1793150336.922569,
+  "evaluation_phases": [
+    {
+      "name": "Encoding",
+      "start": 7.614493370056152e-06,
+      "end": 6.21606822591275,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 6.224785218946636,
+      "end": 8.89428747445345,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

@@ -1,48 +1,151 @@
 {
   "dataset_revision": "d5caa98a10a41dd8890a343a631fdbaacc747108",
   "task_name": "GunshotTriangulation",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "train": [
       {
-        "accuracy": 0.794118,
-        "f1": 0.787653,
-        "f1_weighted": 0.793983,
         "scores_per_experiment": [
           {
             "accuracy": 0.833333,
-            "f1": 0.847222,
-            "f1_weighted": 0.83642
+            "f1": 0.818269,
+            "f1_weighted": 0.836752,
+            "precision": 0.854167,
+            "precision_weighted": 0.87037,
+            "recall": 0.818452,
+            "recall_weighted": 0.833333,
+            "ap": null,
+            "ap_weighted": null
           },
           {
-            "accuracy": 0.833333,
-            "f1": 0.796474,
-            "f1_weighted": 0.829416
+            "accuracy": 0.666667,
+            "f1": 0.668939,
+            "f1_weighted": 0.68266,
+            "precision": 0.757143,
+            "precision_weighted": 0.730159,
+            "recall": 0.633333,
+            "recall_weighted": 0.666667,
+            "ap": null,
+            "ap_weighted": null
           },
           {
-            "accuracy": 0.833333,
-            "f1": 0.812771,
-            "f1_weighted": 0.829726
+            "accuracy": 0.722222,
+            "f1": 0.734799,
+            "f1_weighted": 0.725763,
+            "precision": 0.747024,
+            "precision_weighted": 0.759921,
+            "recall": 0.75,
+            "recall_weighted": 0.722222,
+            "ap": null,
+            "ap_weighted": null
           },
           {
-            "accuracy": 0.647059,
-            "f1": 0.657792,
-            "f1_weighted": 0.654698
+            "accuracy": 0.705882,
+            "f1": 0.680952,
+            "f1_weighted": 0.692437,
+            "precision": 0.679167,
+            "precision_weighted": 0.691176,
+            "recall": 0.7,
+            "recall_weighted": 0.705882,
+            "ap": null,
+            "ap_weighted": null
           },
           {
-            "accuracy": 0.823529,
-            "f1": 0.824008,
-            "f1_weighted": 0.819655
+            "accuracy": 0.764706,
+            "f1": 0.755556,
+            "f1_weighted": 0.750327,
+            "precision": 0.804167,
+            "precision_weighted": 0.80098,
+            "recall": 0.775,
+            "recall_weighted": 0.764706,
+            "ap": null,
+            "ap_weighted": null
           }
         ],
-        "main_score": 0.794118,
+        "accuracy": 0.738562,
+        "f1": 0.731703,
+        "f1_weighted": 0.737588,
+        "precision": 0.768333,
+        "precision_weighted": 0.770521,
+        "recall": 0.735357,
+        "recall_weighted": 0.738562,
+        "ap": NaN,
+        "ap_weighted": NaN,
+        "main_score": 0.738562,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 198.2025384902954,
-  "kg_co2_emissions": null
+  "evaluation_time": 7.778877048753202,
+  "kg_co2_emissions": null,
+  "date": 1793151552.354936,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.012618541717529e-06,
+      "end": 0.597415866330266,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.5974243460223079,
+      "end": 0.5974276559427381,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding training samples",
+      "start": 0.5989648923277855,
+      "end": 2.445933109149337,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (0/10)",
+      "start": 2.4679811047390103,
+      "end": 3.27449787594378,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (1/10)",
+      "start": 3.295201763510704,
+      "end": 4.488761858083308,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (2/10)",
+      "start": 4.502154376357794,
+      "end": 5.302354254759848,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (3/10)",
+      "start": 5.32681885547936,
+      "end": 6.125462315045297,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Running experiment (4/10)",
+      "start": 6.149848943576217,
+      "end": 7.760684843175113,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 2.4459734363481402,
+      "end": 7.760713167488575,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

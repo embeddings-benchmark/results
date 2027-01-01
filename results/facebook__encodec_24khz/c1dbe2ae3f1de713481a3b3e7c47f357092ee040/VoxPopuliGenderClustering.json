@@ -1,27 +1,43 @@
 {
-  "dataset_revision": "70031eb5affcb0805e448fdf0b2dbbfc05f0aa8f",
+  "dataset_revision": "310a01e178584866d5d15f89541da9fac235df7d",
   "task_name": "VoxPopuliGenderClustering",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "train": [
       {
         "v_measures": {
           "Level 0": [
-            0.0,
-            0.000162,
-            7e-06,
-            0.000112,
-            0.0,
-            0.0,
-            5.9e-05,
-            1e-06,
-            0.000341,
-            7.8e-05
+            0.001108,
+            0.002165,
+            0.001179,
+            0.002081,
+            0.000465,
+            0.000917,
+            0.000976,
+            0.001416,
+            0.001134,
+            0.00174
           ]
         },
-        "v_measure": 7.6e-05,
-        "v_measure_std": 0.000103,
-        "main_score": 7.6e-05,
+        "v_measure": 0.001318,
+        "v_measure_std": 0.000509,
+        "ami_scores": {
+          "Level 0": [
+            0.001064,
+            0.002121,
+            0.001135,
+            0.002037,
+            0.000421,
+            0.000873,
+            0.000932,
+            0.001372,
+            0.001089,
+            0.001696
+          ]
+        },
+        "ami": 0.001274,
+        "ami_std": 0.000509,
+        "main_score": 0.001318,
         "hf_subset": "default",
         "languages": [
           "eng-Latn",
@@ -29,10 +45,42 @@
           "spa-Latn",
           "pol-Latn",
           "deu-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 250.02796339988708,
-  "kg_co2_emissions": null
+  "evaluation_time": 135.23771176999435,
+  "kg_co2_emissions": null,
+  "date": 1793163564.200728,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.880960427224636e-06,
+      "end": 0.703806834993884,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.7038174719782546,
+      "end": 0.7581013549352065,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 0.7595553119899705,
+      "end": 47.24065163789783,
+      "split": "train",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 47.2484245179221,
+      "end": 135.21605642000213,
+      "split": "train",
+      "subset": "default"
+    }
+  ]
 }

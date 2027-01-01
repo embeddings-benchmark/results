@@ -1,34 +1,82 @@
 {
   "dataset_revision": "eb78950d473b87812357c207bae9c36779383e09",
   "task_name": "MusicGenreClustering",
-  "mteb_version": "2.4.2",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
         "v_measures": {
           "Level 0": [
-            0.554006,
-            0.531752,
-            0.543273,
-            0.560352,
-            0.526348,
-            0.528655,
-            0.5454,
-            0.534899,
-            0.54313,
-            0.520978
+            0.541451,
+            0.534599,
+            0.557918,
+            0.528523,
+            0.521728,
+            0.535618,
+            0.541598,
+            0.531849,
+            0.531947,
+            0.522866
           ]
         },
-        "v_measure": 0.538879,
-        "v_measure_std": 0.01191,
-        "main_score": 0.538879,
+        "v_measure": 0.53481,
+        "v_measure_std": 0.009976,
+        "ami_scores": {
+          "Level 0": [
+            0.541019,
+            0.53416,
+            0.557499,
+            0.52808,
+            0.521278,
+            0.535169,
+            0.541161,
+            0.531403,
+            0.531504,
+            0.522412
+          ]
+        },
+        "ami": 0.534368,
+        "ami_std": 0.009985,
+        "main_score": 0.53481,
         "hf_subset": "default",
         "languages": [
-          "eng-Latn"
-        ]
+          "zxx-Zxxx"
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 236.4135901927948,
-  "kg_co2_emissions": null
+  "evaluation_time": 48.269858597777784,
+  "kg_co2_emissions": null,
+  "date": 1793163090.681917,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 5.882233381271362e-06,
+      "end": 1.3785869106650352,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 1.3785977801308036,
+      "end": 1.3786027561873198,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding",
+      "start": 1.379540673457086,
+      "end": 45.965588016435504,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 45.97903583943844,
+      "end": 48.25509124714881,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

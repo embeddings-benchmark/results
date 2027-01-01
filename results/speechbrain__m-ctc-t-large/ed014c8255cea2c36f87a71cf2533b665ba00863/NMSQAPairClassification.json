@@ -1,7 +1,7 @@
 {
   "dataset_revision": "d33eea302d8a64c0a2ee094cf39d77c0814fe87a",
   "task_name": "NMSQAPairClassification",
-  "mteb_version": "2.6.5",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
@@ -9,40 +9,79 @@
         "similarity_f1": 0.669421,
         "similarity_precision": 0.515924,
         "similarity_recall": 0.952941,
-        "similarity_ap": 0.589789,
+        "similarity_ap": 0.587128,
         "cosine_accuracy": 0.567251,
         "cosine_f1": 0.669421,
         "cosine_precision": 0.515924,
         "cosine_recall": 0.952941,
-        "cosine_ap": 0.589789,
-        "manhattan_accuracy": 0.561404,
+        "cosine_ap": 0.587128,
+        "manhattan_accuracy": 0.555556,
         "manhattan_f1": 0.669421,
         "manhattan_precision": 0.515924,
         "manhattan_recall": 0.952941,
-        "manhattan_ap": 0.585761,
-        "euclidean_accuracy": 0.578947,
+        "manhattan_ap": 0.582646,
+        "euclidean_accuracy": 0.573099,
         "euclidean_f1": 0.666667,
         "euclidean_precision": 0.516129,
         "euclidean_recall": 0.941176,
-        "euclidean_ap": 0.585071,
-        "dot_accuracy": 0.561404,
+        "euclidean_ap": 0.582978,
+        "dot_accuracy": 0.567251,
         "dot_f1": 0.669421,
         "dot_precision": 0.515924,
         "dot_recall": 0.952941,
-        "dot_ap": 0.581167,
-        "max_accuracy": 0.578947,
+        "dot_ap": 0.579145,
+        "max_accuracy": 0.573099,
         "max_f1": 0.669421,
         "max_precision": 0.516129,
         "max_recall": 0.952941,
-        "max_ap": 0.589789,
-        "main_score": 0.589789,
+        "max_ap": 0.587128,
+        "main_score": 0.587128,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 209.9643006324768,
-  "kg_co2_emissions": null
+  "evaluation_time": 22.254150545224547,
+  "kg_co2_emissions": null,
+  "date": 1793218567.028335,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 4.678033292293549e-06,
+      "end": 0.6856873594224453,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.6856970619410276,
+      "end": 0.6857019839808345,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.6885701110586524,
+      "end": 8.11269405670464,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 8.112738313153386,
+      "end": 22.226284400559962,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 22.226319255307317,
+      "end": 22.230692808516324,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }

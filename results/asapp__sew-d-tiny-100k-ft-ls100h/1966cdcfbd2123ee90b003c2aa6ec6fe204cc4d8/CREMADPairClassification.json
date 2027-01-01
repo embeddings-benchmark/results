@@ -1,58 +1,87 @@
 {
-  "dataset_revision": "5a172780c79bbddb9b326a2c830447c550a216a4",
+  "dataset_revision": "20701cbd51bf282719674c9f38ec91e698b62e48",
   "task_name": "CREMADPairClassification",
-  "mteb_version": "1.38.33",
+  "mteb_version": "2.26.23",
   "scores": {
     "test": [
       {
-        "similarity_accuracy": 0.536887,
-        "similarity_accuracy_threshold": 0.918807,
-        "similarity_f1": 0.666906,
-        "similarity_f1_threshold": 0.444676,
-        "similarity_precision": 0.500404,
+        "similarity_accuracy": 0.533791,
+        "similarity_f1": 0.667026,
+        "similarity_precision": 0.500539,
         "similarity_recall": 0.999461,
-        "similarity_ap": 0.540088,
-        "cosine_accuracy": 0.536887,
-        "cosine_accuracy_threshold": 0.918807,
-        "cosine_f1": 0.666906,
-        "cosine_f1_threshold": 0.444676,
-        "cosine_precision": 0.500404,
+        "similarity_ap": 0.532192,
+        "cosine_accuracy": 0.533791,
+        "cosine_f1": 0.667026,
+        "cosine_precision": 0.500539,
         "cosine_recall": 0.999461,
-        "cosine_ap": 0.540088,
-        "manhattan_accuracy": 0.536887,
-        "manhattan_accuracy_threshold": 42.667965,
-        "manhattan_f1": 0.666907,
-        "manhattan_f1_threshold": 94.3433,
-        "manhattan_precision": 0.500743,
-        "manhattan_recall": 0.998115,
-        "manhattan_ap": 0.540112,
-        "euclidean_accuracy": 0.538638,
-        "euclidean_accuracy_threshold": 2.857791,
-        "euclidean_f1": 0.666847,
-        "euclidean_f1_threshold": 5.945057,
-        "euclidean_precision": 0.50122,
-        "euclidean_recall": 0.995961,
-        "euclidean_ap": 0.540067,
-        "dot_accuracy": 0.522079,
-        "dot_accuracy_threshold": 43.32859,
-        "dot_f1": 0.666727,
-        "dot_f1_threshold": 15.700504,
-        "dot_precision": 0.500202,
-        "dot_recall": 0.999461,
-        "dot_ap": 0.516031,
-        "max_accuracy": 0.538638,
-        "max_f1": 0.666907,
-        "max_precision": 0.50122,
-        "max_recall": 0.999461,
-        "max_ap": 0.540112,
-        "main_score": 0.540112,
+        "cosine_ap": 0.532192,
+        "manhattan_accuracy": 0.530022,
+        "manhattan_f1": 0.666906,
+        "manhattan_precision": 0.500337,
+        "manhattan_recall": 0.999731,
+        "manhattan_ap": 0.53094,
+        "euclidean_accuracy": 0.529483,
+        "euclidean_f1": 0.666906,
+        "euclidean_precision": 0.500337,
+        "euclidean_recall": 0.999731,
+        "euclidean_ap": 0.530473,
+        "dot_accuracy": 0.506058,
+        "dot_f1": 0.666547,
+        "dot_precision": 0.499933,
+        "dot_recall": 0.999731,
+        "dot_ap": 0.499783,
+        "max_accuracy": 0.533791,
+        "max_f1": 0.667026,
+        "max_precision": 0.500539,
+        "max_recall": 0.999731,
+        "max_ap": 0.532192,
+        "main_score": 0.532192,
         "hf_subset": "default",
         "languages": [
           "eng-Latn"
-        ]
+        ],
+        "mteb_version": "2.26.23"
       }
     ]
   },
-  "evaluation_time": 777.0810358524323,
-  "kg_co2_emissions": null
+  "evaluation_time": 319.0347815870773,
+  "kg_co2_emissions": null,
+  "date": 1793175901.995618,
+  "evaluation_phases": [
+    {
+      "name": "Data loading",
+      "start": 6.185960955917835e-06,
+      "end": 0.7888713559368625,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Dataset transform",
+      "start": 0.7888870689785108,
+      "end": 0.7888913640053943,
+      "split": "",
+      "subset": ""
+    },
+    {
+      "name": "Encoding samples 1",
+      "start": 0.7926056929863989,
+      "end": 159.91565814893693,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Encoding samples 2",
+      "start": 159.91571799095254,
+      "end": 318.68386658490635,
+      "split": "test",
+      "subset": "default"
+    },
+    {
+      "name": "Scoring",
+      "start": 318.68392905499786,
+      "end": 318.85391523397993,
+      "split": "test",
+      "subset": "default"
+    }
+  ]
 }
